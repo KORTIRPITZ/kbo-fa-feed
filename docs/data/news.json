@@ -1,12 +1,314 @@
 {
- "updated": "2026-12-05T03:29+09:00",
+ "updated": "2026-12-05T10:18+09:00",
  "count": 800,
- "added": 72,
+ "added": 70,
  "naver": false,
  "errors": [
-  "bing \"박치국\" FA: not well-formed (invalid token): line 1, column 41"
+  "bing FA 계약 KBO: not well-formed (invalid token): line 1, column 41",
+  "bing FA 보상선수: not well-formed (invalid token): line 1, column 41",
+  "bing \"원태인\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"배정대\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"박치국\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"양의지\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"최지훈\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"한유섬\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"박승욱\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"이재원\" FA: not well-formed (invalid token): line 1, column 41"
  ],
  "items": [
+  {
+   "title": "원태인 8년 310억은 어떰?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19476041",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:18+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 240억 계약하고 50퍼디씨해주는거 진짜에여?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19476030",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:17+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 440억???? 44억이 아니고??",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19476019",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:17+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "쓱이 병신인게 구자욱은 308억인데 최지훈 4년 67억 ㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19476001",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:15+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱",
+    "최지훈"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "느그들이 처음부터 200억초반만 불렀어도 구자욱 남음ㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475993",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:15+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "타)원태인 4 240에 잡고 팀에 다른 FA생기면 싸게 남아달라 안할거지?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475983",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:14+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱이 최대금액인거 꼴보기 싫어서 원태인에 309억 슛!!",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475991",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:14+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "[속보] 원태인, 충격 이적! 삼성도 NC도 아니..",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475986",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:14+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "NC",
+    "삼성"
+   ]
+  },
+  {
+   "title": "근데 쓱은 구자욱 308억줄정도면",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475992",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:14+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "[원태인 4년 440억에 삼성잔류!]",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475973",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:13+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "이팀이 구자욱에 8년 280억 제시했다는거 구라면 개추 ㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475972",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:13+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구원 다 놓치고 전병우 5년 80억 !",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475959",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:12+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "전병우"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 6년 310억이면 찬성?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475952",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:11+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱이 푼돈으로 잔류하면 모두가 행복해진다는 말에",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475922",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:09+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 4년200억? ㅋㅋㅋㅋㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475906",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:08+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 결국 호구계약하네",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475878",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T10:06+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱이나원태인 둘중하나는 비fa잡아놨어야되는거지",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475621",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T09:45+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "프런트탓도 큰게 구자욱 비fa로 6년200정도만 해줬어도 안갔다..",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19475141",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-05T08:58+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
   {
    "title": "근데 형들 원태인 ㅋㅋ이적하길 바라는거같다?",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19473330",
@@ -165,6 +467,62 @@
     "전병우"
    ],
    "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "'FA 포기인가' LG가 이렇게 조용한 때가 있었나…홍창기-박동원, 이별 준비하고 있는 걸까",
+   "url": "https://osen.co.kr/article/G1112919426",
+   "source": "OSEN",
+   "kind": "기사",
+   "published": "2026-12-05T01:00+09:00",
+   "summary": "올 겨울 프로야구 FA 시장은 구자욱의 308억 원 계약 충격이 여전하다. SSG 랜더스는 구자욱과 8년 308억 원 FA 계약으로 야구계를 뒤흔들었다. 역대 FA 최고액, 우리 나이로 42세 시즌까지 연 평균 38억5000만원의 초대형 계약이다. 계",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱",
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "LG",
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "308억 원의 사나이 '구자욱'이 삼성에 남긴 기록 4",
+   "url": "https://www.esquirekorea.co.kr/article/1914381",
+   "source": "에스콰이어 코리아",
+   "kind": "기사",
+   "published": "2026-12-05T01:00+09:00",
+   "summary": "8년 총액 308억 원. 삼성 라이온즈의 간판스타 구자욱이 한국 프로야구 역사상 가장 큰 규모의 계약을 맺으며 SSG 랜더스로 향합니다. 지난 3일 SSG는 구자욱과 계약금 150억 원, 연봉 129억 원, 옵션 29억 원에 달하는 FA 계약을 체결했",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "'외야 최대어' 구자욱 빠진 FA 시장…홍창기, 반사이익 누릴까",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%99%B8%EC%95%BC-%EC%B5%9C%EB%8C%80%EC%96%B4-%EA%B5%AC%EC%9E%90%EC%9A%B1-%EB%B9%A0%EC%A7%84-fa-%EC%8B%9C%EC%9E%A5-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EB%B0%98%EC%82%AC%EC%9D%B4%EC%9D%B5-%EB%88%84%EB%A6%B4%EA%B9%8C/ar-AA2iSMx5",
+   "source": "스포츠한국 on MSN",
+   "kind": "기사",
+   "published": "2026-12-04T21:30+09:00",
+   "summary": "[스포츠한국 심규현 기자] 지난 3일, 프로야구계는 큰 충격에 빠졌다. FA 최대어 구자욱이 역대 최고액인 308억원에 SSG 랜더스 유니폼을 입었기 때문이다.많은 구단이 노린 구자욱의 행선지가 SSG로 정해지면서 외야 보강을 노린 다른 구단은 다른 ",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱",
+    "홍창기"
+   ],
+   "teams": [
+    "LG",
+    "SSG",
     "삼성"
    ]
   },
@@ -363,6 +721,58 @@
    ]
   },
   {
+   "title": "구자욱 8년 308억 SSG 이적, KBO 역대 FA 최고액 경신과 원태인 몸값 전망",
+   "url": "https://www.2news.co.kr/news/articleView.html?idxno=34816",
+   "source": "2news",
+   "kind": "기사",
+   "published": "2026-12-04T18:31+09:00",
+   "summary": "프로야구 프리에이전트(FA) 시장의 기준점이 10년 만에 100억 원에서 300억 원으로 재편됐다. 2016년 최형우가 KBO리그 최초로 100억 원 계약을 체결한 이후 강산이 한 번 변하는 사이 구자욱이 8년 총액 308억 원이라는 초대형 계약을 맺",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "100억 시대 연 최형우, 구자욱은 300억 시대…10년 새 달라진 FA 시장",
+   "url": "https://www.fnnews.com/news/202612050701344813",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-04T18:01+09:00",
+   "summary": "(서울=뉴스1) 서장원 기자 = 2016년 최형우(삼성 라이온즈)가 프로야구 최초로 프리에이전트(FA) 계약 총액 100억 원 시대를 연 지 10년이 흘렀다. 강산이 한 번 변하는 사이 구자욱(SSG 랜더스)이 총액 300억 원 시대를 열어젖혔다.",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱 떠나보낸 박진만 감독 \"예상하지 못한 일…부담 이겨내고 잘하길\"",
+   "url": "https://www.fnnews.com/news/202612050601303704",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-04T17:02+09:00",
+   "summary": "FA 시장 최대어 구자욱, SSG와 8년 308억원 역대 최고 대우 계약 내년 시즌 외야 구상…\"박승규·김지찬·김성윤으로 꾸려야\" [서울=뉴시스]김희준 기자 = 함께 한국시리즈 우승의 기쁨을 누린지 한 달도 되지 않아 '우승 주장' 구자욱을 떠나보낸 ",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
    "title": "칰] 전병우잡고, 보상선수 누구들 잡을지나 예상해라.",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19458277",
    "source": "디시 삼성 갤러리",
@@ -407,6 +817,28 @@
     "전병우"
    ],
    "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "'구자욱 308억 쇼크'→FA 홍창기 전격 이적 가능성 주목, 두산 \"외부 FA 계속 주시, 가능성 열려 있다\"",
+   "url": "https://www.mt.co.kr/sports/2026/12/05/2026120415155815508",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-04T15:25+09:00",
+   "summary": "두산은 올 시즌 내부 FA로 양의지와 정수빈, 그리고 박치국이 FA 시장에 나왔다. 두산의 프랜차이즈 스타인 정수빈과 박치국 모두 두산이 필요로 하는 중요한 자원이다. 두산은 그동안 팀을 위해 헌신했던 선수들을 위해 늘 섭섭지 않은 대우를 해왔던 대표",
+   "via": "bing_news",
+   "collected": "2026-12-05T10:18+09:00",
+   "players": [
+    "구자욱",
+    "홍창기",
+    "박치국",
+    "양의지",
+    "정수빈"
+   ],
+   "teams": [
+    "LG",
+    "두산",
     "삼성"
    ]
   },
@@ -478,13 +910,13 @@
   },
   {
    "title": "숨 가쁘게 움직인 SSG, 구자욱·내부 FA에 401억 투자…이제 '정중동'",
-   "url": "https://www.newsis.com/view/NISX20261204_0003895486",
-   "source": "뉴시스",
+   "url": "https://www.fnnews.com/news/202612041004377196",
+   "source": "파이낸셜뉴스",
    "kind": "기사",
-   "published": "2026-12-04T11:01+09:00",
-   "summary": "[서울=뉴시스]김희준 기자 = 이번 겨울 스토브리그에서 숨 가쁘게 움직인 프로야구 SSG 랜더스가 이제 '관망세'로 돌아선다.SSG는 이번 FA 시장을 뜨겁게 달군 주인공이었다. 내부 FA와의 계약을 조속히 마무리한 뒤 최대어 구자욱까지 붙잡았다. F",
+   "published": "2026-12-04T11:04+09:00",
+   "summary": "김희준 기자 = 이번 겨울 스토브리그에서 숨 가쁘게 움직인 프로야구 SSG 랜더스가 이제 '관망세'로 돌아선다. SSG는 이번 FA 시장을 뜨겁게 달군 주인공이었다. 내부 FA와의 계약을 조속히 마무리한 뒤 최대어 구자욱까지 붙잡았다.",
    "via": "bing_news",
-   "collected": "2026-12-05T03:29+09:00",
+   "collected": "2026-12-05T10:18+09:00",
    "players": [
     "구자욱"
    ],
@@ -4530,13 +4962,13 @@
   },
   {
    "title": "'FA 미계약' 박동원-홍창기, 임찬규와 무슨 이야기 나눴나…'낭만 투수'의 조심스러운 입장→\"서로 연락 잘 하고 있어, 중요한 계약 ...",
-   "url": "https://www.xportsnews.com/article/2224235",
-   "source": "엑스포츠뉴스",
+   "url": "https://sports.news.nate.com/view/20261130n00576",
+   "source": "네이트 스포츠",
    "kind": "기사",
-   "published": "2026-11-30T02:31+09:00",
-   "summary": "(엑스포츠뉴스 잠실, 이우진 기자) 올 시즌 프로 데뷔 이후 처음으로 다승왕의 영예를 안은 LG 트윈스의 '낭만 투수' 임찬규(34)가 자유계약선수(FA) 신분인 동료 박동원(36)과 홍창기(33)의 거취에 대해 조심스러운 입장을 드러냈다.두 선수와 ",
+   "published": "2026-11-30T02:34+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : (엑스포츠뉴스 잠실, 이우진 기자) 올 시즌 프로 데뷔 이후 처음으로 다승왕의 영예를 안은 LG 트윈스의 '낭만 투수' 임찬규(34)가 자유계약선수(FA) 신분인 동료 박동원(36)과 홍창기(33)의 거취에 대해",
    "via": "bing_news",
-   "collected": "2026-11-30T11:38+09:00",
+   "collected": "2026-12-05T10:18+09:00",
    "players": [
     "박동원",
     "홍창기"
@@ -12888,420 +13320,6 @@
    ],
    "teams": [
     "SSG"
-   ]
-  },
-  {
-   "title": "최악의 시즌 보낸 홍창기, 그러나 무기는 여전했다…그래서 판단이 더 어렵다",
-   "url": "https://sports.khan.co.kr/article/202611221505003",
-   "source": "스포츠경향",
-   "kind": "기사",
-   "published": "2026-11-22T16:05+09:00",
-   "summary": "하필이면 자유계약선수(FA) 자격을 얻는 해에 ‘커리어 로우’를 기록했다. 내년이면 34세가 되는 데다 FA A등급으로 보호선수 20인 외 1명을 내줘야 한다. 이래저래 부담이 작지 않다. 그러나 예년의 ...",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "LG"
-   ]
-  },
-  {
-   "title": "SSG, 문승원까지 15억 원 계약…FA ‘집토끼’ 93억 원에 전원 단속",
-   "url": "https://sports.donga.com/sports/article/all/20261122/135067273/1",
-   "source": "스포츠동아",
-   "kind": "기사",
-   "published": "2026-11-22T15:36+09:00",
-   "summary": "[스포츠동아 장은상 기자] SSG 랜더스가 베테랑 투수 문승원(37)과도 프리에이전트(FA) 계약을 체결하며 이번 시장서 ‘집토끼’ 단속에 모두 성공했다. SSG는 22일 “문승원과 계약기간 2+1년, 총액 15억 원(계약금 5억 원·연봉 7억5000",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "FA 구자욱 에이전트 없이 홀로 서울 호텔에? '소문 파다'... \"삼성 떠난다는 생각을 한 적은 없었다\" 4년 전 발언 재소환 이유",
-   "url": "https://www.mt.co.kr/sports/2026/11/23/2026112300194831760",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-11-22T15:09+09:00",
-   "summary": "당연히 삼성 팬들은 '영원한 프랜차이즈 스타' 구자욱의 잔류를 원하고 있다. 4년 전인 지난 2022년 2월, 삼성 구단은 29세였던 구자욱과 비(非) FA 다년 계약을 맺었다. 당시 다년 계약 체결 후 구자욱은 \"삼성을 떠난다는 생각을 한 적은 없었",
-   "via": "bing_news",
-   "collected": "2026-11-23T08:32+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "할머니 기일에 맞춘 계약…SSG 원클럽맨 문승원, 2+1년 15억원 잔류! 내부 FA 3명 모두 붙잡았다",
-   "url": "https://www.spochoo.com/news/articleView.html?idxno=132295",
-   "source": "스포츠춘추",
-   "kind": "기사",
-   "published": "2026-11-22T14:02+09:00",
-   "summary": "[더게이트]\"개인적으로 할머니 기일에 맞춰 계약을 체결하고 싶은 마음이 있었다.\"SSG 랜더스 투수 문승원이 생애 첫 FA 계약서에 사인한 날짜에는 특별한 사연이 담겨 있었다. 신인 시절 마무리 캠프 도중 세상을 떠난 할머니의 기일에 맞춰 계약하고 싶",
-   "via": "bing_news",
-   "collected": "2026-12-05T03:29+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "SSG, 베테랑 투수 문승원과 2+1년 FA 계약…총액 15억원",
-   "url": "https://www.kyeonggi.com/article/20261122580066",
-   "source": "경기일보",
-   "kind": "기사",
-   "published": "2026-11-22T13:48+09:00",
-   "summary": "SSG 랜더스가 베테랑 투수 문승원과 자유계약선수(FA) 계약을 체결하며 동행을 이어간다. SSG는 문승원과 계약기간 2+1년, 총액 15억원(계약금 5억원·연봉 7억5천만원·옵션 2억5천만원)에 FA 계약을 맺었다고 22일 밝혔다. 2012년 신인드",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "'원클럽맨' 문승원, SSG와 2+1년 '총액 15억' FA 계약 체결…\"어느 보직이든 팀 위해 헌신하겠다\"",
-   "url": "https://www.xportsnews.com/article/2221889",
-   "source": "엑스포츠뉴스",
-   "kind": "기사",
-   "published": "2026-11-22T13:36+09:00",
-   "summary": "(엑스포츠뉴스 이우진 기자) SSG 랜더스의 베테랑 우완 투수 문승원이 원소속팀과 자유계약선수(FA) 계약을 체결하며 동행을 이어간다.SSG는 22일 \"문승원과 계약기간 2+1년, 총액 15억원(계약금 5억원, 연봉 7억5000만원, 옵션 2억5000",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "SSG 문승원, 2+1년 총액 15억 원 FA 계약…원클럽맨 이어간다",
-   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3041646",
-   "source": "기호일보",
-   "kind": "기사",
-   "published": "2026-11-22T13:20+09:00",
-   "summary": "프로야구 SSG랜더스가 22일 투수 문승원과 2+1년 총액 15억 원에 자유계약선수 (FA) 계약을 체결했다. 문승원은 이번 계약으로 SK와이번스 (현 SSG) 시절부터 이어온 원클럽맨 생활을 계속하게 됐다.",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "둘다 놓치고 분노의 전병우 30억 계약할듯",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19316274",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T12:31+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T19:19+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "“정상 도전에 힘 보태고파”…문승원, 2+1년 총액 15억 원에 SSG 잔류 [공식발표]",
-   "url": "https://www.mk.co.kr/news/sports/12215435",
-   "source": "매일경제",
-   "kind": "기사",
-   "published": "2026-11-22T12:14+09:00",
-   "summary": "문승원이 SSG랜더스와의 동행을 이어간다. SSG는 “문승원과 계약기간 2+1년, 총액 15억 원(계약금 5억 원, 연봉 7.5억 원, 옵션 2.5억 원)에 FA 계약을 체결했다”고 22일 밝혔다. 2012년 신인드래프트 1라운드(전체 8순위)로 SK",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "레인저스 김민수, 이적 3개월 만에 도움으로 첫 공격포인트",
-   "url": "https://www.newsis.com/view/NISX20261122_0003878008",
-   "source": "뉴시스",
-   "kind": "기사",
-   "published": "2026-11-22T11:57+09:00",
-   "summary": "[서울=뉴시스]안경남 기자 = 스코틀랜드 프로축구 레인저스에서 뛰는 공격수 김민수가 입단 3개월 만에 도움으로 첫 공격포인트를 작성했다.김민수는 22일(한국 시간) 스코틀랜드 마더웰의 퍼 파크에서 열린 2026~2027시즌 스코틀랜드 프리미어십 14라",
-   "via": "bing_news",
-   "collected": "2026-11-23T12:59+09:00",
-   "players": [
-    "김민수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "SSG 문승원과 FA 계약 완료",
-   "url": "https://www.sportsseoul.com/news/read/1651398",
-   "source": "스포츠서울",
-   "kind": "기사",
-   "published": "2026-11-22T11:54+09:00",
-   "summary": "[스포츠서울 | 김동영 기자] SSG가 '집토끼' 단속을 끝냈다. 내부 프리에이전트(FA) 오태곤(35)-최지훈(29)에 이어 문승원(37)까지 눌러 앉혔다. SSG는 22일 \"문승원과 계약기간 2+1년, 총액 15억원(계약금 5억원, 연봉 7억500",
-   "via": "bing_news",
-   "collected": "2026-11-30T21:22+09:00",
-   "players": [
-    "문승원",
-    "오태곤",
-    "최지훈"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "문승원, 2+1년 총액 15억 원에 잔류... SSG, 내부 FA 다 잡았다",
-   "url": "https://www.hankookilbo.com/news/article/A2026112210310002017",
-   "source": "한국일보",
-   "kind": "기사",
-   "published": "2026-11-22T11:52+09:00",
-   "summary": "① SSG는 22일 문승원과 2+1년 총액 15억 원에 FA 계약을 맺었다고 밝혔습니다. ② 문승원은 올 시즌 62경기에서 2승 2패 2세이브 17홀드 평균자책점 3.45를 기록했습니다. ③ SSG는 최지훈과 오태곤 계약에 이어 문승원까지 잡으면서 내",
-   "via": "bing_news",
-   "collected": "2026-11-30T11:38+09:00",
-   "players": [
-    "문승원",
-    "오태곤",
-    "최지훈"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "사사방 방금 뜸 ”구자욱 타팀 이적 절대 없다”",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315845",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:35+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "'집토끼 3인 초고속 사수' 무서운 SSG, 'FA 최대어' 구자욱 영입전 채비 끝냈다",
-   "url": "https://www.mt.co.kr/sports/2026/11/22/2026112210174673276",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-11-22T11:35+09:00",
-   "summary": "SSG 랜더스가 프리에이전트(FA) 시장 개장 1주일도 되지 않아 내부 FA 단속을 완벽하게 매듭지었다. 집토끼를 모두 붙잡은 SSG의 시선은 이제 FA 시장의 최대어 구자욱(33·삼성 라이온즈)으로 향하고 있는 것으로 풀이된다. SSG 랜더스는 22",
-   "via": "bing_news",
-   "collected": "2026-11-23T02:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "집토끼 4인방 지켜낸 SSG, 외부 FA도 참전할까",
-   "url": "https://www.msn.com/ko-kr/news/other/%EC%A7%91%ED%86%A0%EB%81%BC-4%EC%9D%B8%EB%B0%A9-%EC%A7%80%EC%BC%9C%EB%82%B8-ssg-%EC%99%B8%EB%B6%80-fa%EB%8F%84-%EC%B0%B8%EC%A0%84%ED%95%A0%EA%B9%8C/ar-AA2hXKzf",
-   "source": "오마이스타 on MSN",
-   "kind": "기사",
-   "published": "2026-11-22T11:33+09:00",
-   "summary": "프로야구 SSG 랜더스가 2026 FA(자유계약선수)시장에서 초반부터 활발한 움직임으로 주목받고 있다. 팀의 핵심자원으로 꼽히는 외국인 투수와 내부 FA들과의 계약을 벌써 완료했다.SSG는 22일 공식채널을 통하여 우완 투수 문승원 2+1년에 15억 ",
-   "via": "bing_news",
-   "collected": "2026-11-23T12:59+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "구글 검색 선호 출처로 추가",
-   "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003287225",
-   "source": "오마이스타",
-   "kind": "기사",
-   "published": "2026-11-22T11:33+09:00",
-   "summary": "프로야구 SSG 랜더스가 2026 FA(자유계약선수)시장에서 초반부터 활발한 움직임으로 주목받고 있다. 팀의 핵심자원으로 꼽히는 외국인 투수와 내부 FA들과의 계약을 벌써 완료했다.SSG는 22일 공식채널을 통하여 우완 투수 문승원 2+1년에 15억 ",
-   "via": "bing_news",
-   "collected": "2026-11-30T21:22+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "SSG :구자욱 영입 총력",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315797",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:29+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[오피셜] ssg 구자욱 영입채비 끝났다.gisa",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315776",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:26+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 진짜 8년 240억 주면 민심 어떻게됨?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315763",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:24+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "[오피셜] SSG, 오태곤-최지훈에 이어 문승원까지 2+1년 15억원에 잡으며 ‘집토끼’ 모두 단속...이제 구자욱 영입전 나설까",
-   "url": "https://www.segye.com/newsView/20261122503807",
-   "source": "세계일보",
-   "kind": "기사",
-   "published": "2026-11-22T11:24+09:00",
-   "summary": "프로야구 SSG가 베테랑 우완 문승원까지 잡으며 ‘집토끼’를 모두 단속하는 데 성공했다. 이제 외부 FA 영입에 나설지 관심을 모은다. SSG는 22일 “문승원과 계약기간 2+1년, 총액 15억원(계약금 5억원, 연봉 7억5000만원, 옵션 2억500",
-   "via": "bing_news",
-   "collected": "2026-11-30T11:38+09:00",
-   "players": [
-    "구자욱",
-    "문승원",
-    "오태곤",
-    "최지훈"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "fa시장에서 전병우가 구자욱, 원태인보다 인기 많은게 신기하네",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315758",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:23+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "원태인",
-    "전병우",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "[공식발표] '와 미쳤다' 93억에 내부 FA 전원 단속 성공! 37살 베테랑 왜 15억에 붙잡았나 \"헌신+경기운영능력 최우선 평가\"",
-   "url": "https://biz.chosun.com/sports/baseball/2026/11/22/GE3DGNRYMI2WEMZRGAZTQMZSHA/",
-   "source": "조선비즈",
-   "kind": "기사",
-   "published": "2026-11-22T11:23+09:00",
-   "summary": "SSG 랜더스는 22일 \"문승원과 계약기간 2+1년 총액 15억 원 (계약금 5억 원, 연봉 7.5억 원, 옵션 2.5억 원)에 FA 계약을 체결했다. 2012년 입단 후 SSG에서 선수 생활을 이어온 문승원은 원클럽맨으로서 구단과의 여정을 이어간다\"",
-   "via": "bing_news",
-   "collected": "2026-12-03T01:25+09:00",
-   "players": [
-    "문승원"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "구자욱 잔류 암시 스토리 올림",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315748",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:22+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 원태인 해외 오퍼 기다리느라 늦어지는거임",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315735",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:20+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "지금 구자욱 원태인 늦어지는게 해외때문이잖아",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19315721",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-11-22T11:18+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-11-22T11:36+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
    ]
   }
  ]
