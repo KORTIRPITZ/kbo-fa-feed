@@ -1,13 +1,282 @@
 {
- "updated": "2026-12-13T16:57+09:00",
+ "updated": "2026-12-14T08:43+09:00",
  "count": 800,
- "added": 85,
+ "added": 86,
  "naver": false,
- "errors": [
-  "bing \"원태인\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"양의지\" FA: not well-formed (invalid token): line 1, column 41"
- ],
+ "errors": [],
  "items": [
+  {
+   "title": "너네 원태인은 구자욱이 남았으면 이적 아니었음?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584811",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T07:41+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱300억 맞춰줄것도 아니었으면서",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584764",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T03:27+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱 이적이 충격인게 전성기 이승엽이 sk이적한거라고 봐야지??",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584759",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T03:18+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱 이적 소식에 몰려든 삼성팬들",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584556",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T00:25+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "스벅불매사유:구자욱 이적 ㅋㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584553",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T00:24+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱 이적해서 너무 좋다",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584550",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T00:23+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "정용진은 또 똥볼찬거임 구자욱 영입 마케팅 효과는 없음",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584533",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-14T00:20+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 본인 첫 제시금액이랑 칩 최종 계약이랑 차이 크다고 했음",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584197",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-13T22:57+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "한화, 박상원과 27억 FA 계약…최재훈 협상 남아",
+   "url": "https://news.jkn.co.kr/post/1163025",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-13T20:48+09:00",
+   "summary": "한화 이글스가 11일 자유계약선수(FA) 투수 박상원과 최대 4년 총액 27억 원에 잔류 계약을 맺었다. 계약 조건은 2+2년에 계약금 4억 원, 연봉 총액 13억 원, 인센티브 10억 원이다. 박상원은 2017년 2차 3라운드 전체 25순위로 한화에",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "박상원",
+    "최재훈"
+   ],
+   "teams": [
+    "한화"
+   ]
+  },
+  {
+   "title": "원태인 이새끼들 한달전만 해도 억까한게 웃김",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583778",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-13T20:25+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "FA 반환점도 안 돌았는데… KBO 최초 1000억원 돌파 눈앞",
+   "url": "https://www.fnnews.com/news/202612131856350552",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-13T19:56+09:00",
+   "summary": "포문은 구자욱이 열었다. 지난 3일 SSG와 8년 총액 308억 원이라는 KBO리그 역대 최고액 계약을 체결하며 야구계에 큰 충격을 안겼다. 바통을 이어받은 원태인 역시 원소속팀 삼성 라이온즈와 4년 총액 195억 원에 사인하며 잔류를 선택했다. 역대",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "언봉 10억차이 포기한 원태인 앞에 개자욱은 돈미새 맞는데?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583609",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-13T19:01+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "S급 FA 몸값은 천정부지, 외인 몸값은 ‘상한제’…불편합니다",
+   "url": "https://sports.khan.co.kr/article/202612140800006",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-13T19:00+09:00",
+   "summary": "이번 스토브리그에서 KIA는 하나의 퀴즈를 풀었다. 외국인선수 보수 총액 상한선을 지키며 올해 특급 활약을 한 외국인선수 셋을 그대로 잔류시켜야 했다. KBO는 외국인선수 셋의 400만 달러 총액 상한제를 ...",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [],
+   "teams": [
+    "KIA"
+   ]
+  },
+  {
+   "title": "프로야구 ‘쩐의 전쟁’⋯사상 첫 FA 1000억원 시대 보인다",
+   "url": "https://www.kmib.co.kr/article/20261213501074",
+   "source": "국민일보",
+   "kind": "기사",
+   "published": "2026-12-13T18:00+09:00",
+   "summary": "3년 연속 1000만 관중 시대를 연 KBO리그에서 ‘쩐의 전쟁’이 펼쳐지고 있다. 1999년 자유계약선수(FA) 제도 도입 후 처음으로 단일 시즌 FA 총액 1000억원 시대도 가시권에 들어왔다. 13일 기준 올해 FA 대상자 22명 중 10명이 계",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "구자욱과 상반되는 믈브 레전드 (통산 630홈런)의 FA 계약",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583371",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-13T17:27+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "그래도 전병우 잔류해서 이제 김영웅 사용법 정립됨",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583362",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-13T17:22+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "전병우"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "최재훈, 한화와 미계약…FA 포수 시장에 남은 두 명",
+   "url": "https://news.jkn.co.kr/post/1163321",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-13T17:16+09:00",
+   "summary": "한화 이글스 포수 최재훈이 2027년 KBO 자유계약선수(FA) 시장에 남아 있다. 12월 13일 현재 원소속팀 한화와 계약에 합의하지 못했으며, FA 포수 가운데 미계약 선수는 최재훈과 박동원 두 명이다.",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "박동원",
+    "최재훈"
+   ],
+   "teams": [
+    "LG",
+    "한화"
+   ]
+  },
   {
    "title": "구자욱 쓱 이적 비하인드 스토리(전 동아일보 스포츠부장)",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583221",
@@ -138,6 +407,80 @@
    ]
   },
   {
+   "title": "LG 역사 바꾼 4년 전 65억 계약, 이번에는 대박 어렵나?…박동원 거취에 쏠리는 시선",
+   "url": "https://www.xportsnews.com/article/2228746",
+   "source": "엑스포츠뉴스",
+   "kind": "기사",
+   "published": "2026-12-13T13:26+09:00",
+   "summary": "(엑스포츠뉴스 김지수 기자) LG 트윈스에서 '국가대표 포수'로 거듭났던 박동원이 커리어 두 번째 FA 권리 행사에서는 빠르게 도장을 찍지 못하고 있다.LG는 올해 주축 선수들의 부상과 부진 여파로 준플레이오프에서 가을야구 여정을 멈췄다. 2년 연속 ",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG"
+   ]
+  },
+  {
+   "title": "역대급 돈잔치⋯ 프로야구 FA 1000억 시대 보인다",
+   "url": "https://www.kmib.co.kr/article/20261213501455",
+   "source": "국민일보",
+   "kind": "기사",
+   "published": "2026-12-13T12:12+09:00",
+   "summary": "3년 연속 1000만 관중 시대를 연 KBO리그에서 ‘쩐의 전쟁’이 펼쳐지고 있다. 1999년 자유계약선수(FA) 제도 도입 후 처음으로 단일 시즌 FA 총액 1000억원 시대도 가시권에 들어왔다. 13일 기준 올해 FA 대상자 22명 중 10명이 계",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "구자욱, SSG와 8년 308억 FA 계약…계약금 150억에 옵션 29억 더한 구조",
+   "url": "https://www.wikitree.co.kr/articles/1182795",
+   "source": "위키트리",
+   "kind": "기사",
+   "published": "2026-12-13T11:07+09:00",
+   "summary": "구자욱이 SSG 랜더스와 8년 총액 308억 원에 FA 계약을 맺었다. 계약금 150억 원이 절반 가까이를 차지하는 KBO 리그 역대 최대 규모의 FA 계약이다. SSG 선수단은 구자욱을 ‘우승을 위한 마지막 퍼즐’로 부르며 환영했다.",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "한국 복귀 왜 거부했나→이유 밝혀졌다! 韓 20승 MVP, 여전히 미국서 관심 폭발 \"영입 고려할만한 가성비 FA\"",
+   "url": "https://sports.news.nate.com/view/20261214n00664",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-13T11:00+09:00",
+   "summary": "한눈에 보는 오늘 : 해외야구 - 뉴스 : [OSEN=이후광 기자] 이래서 KBO리그 복귀를 거부했구나. 미국 매체 \\‘스포츠일러스트레이티드(SI)\\’는 지난 12일(이하 한국시간) \\‘시카고 화이트삭스가 영입을 고려할만한 가성비 FA 3명\\’이라는 ",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "KIA, FA 홍창기 4년 100억원 영입…보상 절차 돌입",
+   "url": "https://news.jkn.co.kr/post/1162015",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-13T10:21+09:00",
+   "summary": "KIA 타이거즈가 FA 외야수 홍창기를 4년 총액 100억 원에 영입하며 테이블 세터진 보강을 마쳤다. KIA는 홍창기의 뛰어난 출루 능력과 수비력을 앞세워 득점 생산력을 극대화할 계획이며, 조만간 전 소속팀 LG 트윈스와 보상 절차에 돌입할 예정이다",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
+   ]
+  },
+  {
    "title": "구자욱 관심 껐는데 왜 자꾸 오는거냐",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19581857",
    "source": "디시 삼성 갤러리",
@@ -215,23 +558,6 @@
     "구자욱"
    ],
    "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱, SSG와 8년 308억 FA 계약…계약금 150억에 옵션 29억 더한 구조",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EA%B5%AC%EC%9E%90%EC%9A%B1-ssg%EC%99%80-8%EB%85%84-308%EC%96%B5-fa-%EA%B3%84%EC%95%BD-%EA%B3%84%EC%95%BD%EA%B8%88-150%EC%96%B5%EC%97%90-%EC%98%B5%EC%85%98-29%EC%96%B5-%EB%8D%94%ED%95%9C-%EA%B5%AC%EC%A1%B0/ar-AA2jr2V6",
-   "source": "위키트리 on MSN",
-   "kind": "기사",
-   "published": "2026-12-13T02:06+09:00",
-   "summary": "구자욱이 SSG 랜더스와 8년 총 308억 원의 FA 계약을 체결했다. SSG는 그를 '우승을 위한 마지막 퍼즐'로 환영하며, 구자욱은 두 번의 우승을 목표로 다짐했다.",
-   "via": "bing_news",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
     "삼성"
    ]
   },
@@ -431,6 +757,23 @@
    ]
   },
   {
+   "title": "구자욱 잃은 삼성, 외야 거포 대신 젊은 좌완 택했다…‘최근 2년간 96경기’ 박시후 보상선수 지명",
+   "url": "https://www.spochoo.com/news/articleView.html?idxno=132933",
+   "source": "스포츠춘추",
+   "kind": "기사",
+   "published": "2026-12-12T22:20+09:00",
+   "summary": "[더게이트]간판타자 구자욱을 떠나보낸 삼성 라이온즈가 타선 보강 대신 마운드 강화를 택했다. 장타력을 갖춘 베테랑 외야수 대신 성장판이 남아있는 20대 좌완 투수를 영입해 불펜 뎁스를 더욱 두껍게 보강했다.삼성은 11일 FA 자격을 얻어 SSG 랜더스",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
    "title": "걍 이거만 봐도 순리는 원태인 잔류였음",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19580751",
    "source": "디시 삼성 갤러리",
@@ -477,6 +820,23 @@
    ],
    "teams": [
     "한화"
+   ]
+  },
+  {
+   "title": "구자욱 떠난 삼성, 보상선수로 SSG 박시후 지명",
+   "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893341",
+   "source": "한스경제",
+   "kind": "기사",
+   "published": "2026-12-12T17:45+09:00",
+   "summary": "| 서울=한스경제 신희재 기자 | 프로야구 삼성 라이온즈가 주장 구자욱(33)의 보상선수로 박시후(25)를 택했다.삼성은 11일 \"자유계약선수(FA)를 통해 SSG 랜더스로 이적한 구자욱의 보상선수로 왼손 투수 박시후를 선택했다. 삼성은 보상선수 외 ",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
    ]
   },
   {
@@ -625,6 +985,23 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "‘오버페이는 없다’ 합리적으로 박상원 잡은 한화, 다음 과제는 최재훈",
+   "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945233",
+   "source": "스포츠한국",
+   "kind": "기사",
+   "published": "2026-12-12T10:45+09:00",
+   "summary": "[스포츠한국 심규현 기자] 최근 몇 년간 FA 시장에서 과감한 투자를 연일 이어온 한화 이글스가 다소 합리적인 가격으로 내부 FA 박상원을 잡았다. 한화의 이제 다음 목표는 최재훈이 될 예정이다. 한화는 11일 “우완 불펜 박상원과 2년 기본에 2년을",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
+    "박상원",
+    "최재훈"
+   ],
+   "teams": [
+    "한화"
    ]
   },
   {
@@ -805,23 +1182,6 @@
     "LG",
     "두산",
     "삼성"
-   ]
-  },
-  {
-   "title": "'오버페이는 없다' 합리적으로 박상원 잡은 한화, 다음 과제는 최재훈",
-   "url": "https://sports.news.nate.com/view/20261212n01566",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-12T00:59+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [스포츠한국 심규현 기자]최근 몇 년간 FA 시장에서 과감한 투자를 연일 이어온 한화 이글스가 다소 합리적인 가격으로 내부 FA 박상원을 잡았다. 한화의 이제 다음 목표는 최재훈이 될 예정이다.박상원. ⓒ한화이글",
-   "via": "bing_news",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "박상원",
-    "최재훈"
-   ],
-   "teams": [
-    "한화"
    ]
   },
   {
@@ -2624,6 +2984,23 @@
    "collected": "2026-12-11T05:21+09:00",
    "players": [
     "김호령",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
+   ]
+  },
+  {
+   "title": "오스틴, 'FA 100억' 홍창기 KIA행에 뭉클한 작별 인사…한글로 전한 진심 \"보고 싶을 거야, 친구야!\"",
+   "url": "https://www.xportsnews.com/article/2227862",
+   "source": "엑스포츠뉴스",
+   "kind": "기사",
+   "published": "2026-12-10T19:18+09:00",
+   "summary": "(엑스포츠뉴스 이우진 기자) LG 트윈스의 외국인 에이스 오스틴 딘(33)이 정든 LG를 떠나 KIA 타이거즈로 향하는 동료 홍창기(33)에게 가슴 뭉클한 작별 인사를 건넸다.특히 오스틴은 지난 4시즌 동안 LG에서 한솥밥을 먹으며 두 차례 한국시리즈",
+   "via": "bing_news",
+   "collected": "2026-12-14T08:43+09:00",
+   "players": [
     "홍창기"
    ],
    "teams": [
@@ -12976,421 +13353,6 @@
    ],
    "teams": [
     "NC",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "노시환이 연 300억원 시대, 구자욱이 기록 경신…남은 FA 시장 변수 되나",
-   "url": "https://sports.khan.co.kr/article/202612031610003",
-   "source": "스포츠경향",
-   "kind": "기사",
-   "published": "2026-12-03T17:12+09:00",
-   "summary": "구자욱이 SSG와 맺은 8년 총액 308억원 계약은 KBO리그 FA 시장에 중요한 사건으로 남을 만한 규모다. 구자욱의 영입전에서 원소속팀 삼성이 가장 유리할 것이라는 전망을 뒤엎고, 청라돔 시대를 대비하는 ...",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 308억 계약에 원태인·홍창기 몸값도 뛴다…연평균 38억5000만원 구자욱, FA 시장 새 기준",
-   "url": "https://news.jkn.co.kr/post/1142805",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-03T17:08+09:00",
-   "summary": "구자욱이 SSG와 8년 총액 308억원에 계약하며 2027년 FA 시장의 새로운 기준을 세웠다. 연평균 금액이 38억5000만원에 이르면서 같은 A등급 대어인 원태인과 홍창기의 협상에도 영향을 줄 전망이다.",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성 떠난 구자욱, SSG와 8년 308억원 계약…KBO FA 역대 최고액..",
-   "url": "https://news.jkn.co.kr/post/1142782",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-03T17:04+09:00",
-   "summary": "외야수 구자욱이 SSG 랜더스와 8년 총액 308억원에 자유계약선수(FA) 계약을 맺으며 KBO리그 FA 역대 최고액 기록을 새로 썼다. 올 시즌 타격 2관왕과 한국시리즈 최우수선수(MVP)에 오른 구자욱은 삼성 라이온즈를 떠나 SSG의 청라돔 시대 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱, 인천으로⋯SSG와 8년 308억원 ‘KBO 역대 최고액’",
-   "url": "https://www.kmib.co.kr/article/20261203501037",
-   "source": "국민일보",
-   "kind": "기사",
-   "published": "2026-12-03T17:01+09:00",
-   "summary": "구자욱(33)이 44년 프로야구 역사에 남을 초대형 계약의 주인공이 됐다. 자유계약선수(FA)와 비FA 다년 계약을 통틀어 역대 최고액을 경신하며 대구(삼성 라이온즈)를 떠나 인천(SSG 랜더스)에 새 둥지를 튼다. SSG는 3일 “구자욱과 8년 총액",
-   "via": "bing_news",
-   "collected": "2026-12-04T18:47+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[오피셜] '축하합니다!' FA 풀린 두산 베어스 베테랑 중견수 정수빈, 2026 페어플레이상 수상",
-   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553754543",
-   "source": "스포탈코리아",
-   "kind": "기사",
-   "published": "2026-12-03T17:00+09:00",
-   "summary": "페어플레이상은 KBO 정규시즌에서 스포츠 정신에 입각한 진지한 경기 태도와 판정 승복으로 타의 모범이 되어 KBO 리그 이미지 향상에 기여한 선수에게 시상되며 지난 2001년에 제정되었다. 정수빈은 개인 첫 번째 페어플레이상을 수상하게 됐으며, 두산 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T18:47+09:00",
-   "players": [
-    "정수빈"
-   ],
-   "teams": [
-    "두산"
-   ]
-  },
-  {
-   "title": "“11월 26일 처음 만났다” 구자욱 깜짝 SSG행 비하인드, 알고 보니…",
-   "url": "https://www.wikitree.co.kr/articles/1180145",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-03T16:58+09:00",
-   "summary": "이어 \"SSG는 11월 26일 구자욱 선수를 처음 만났고 당시에는 금액 제안은 없었다\"라며 \"11월 30일 두 번째 만남부터 본격적인 협상에 들어가 청라 시대의 비전 등 선수 설득에 들어갔고 12월 1일 구체적인 계약 조건을 전달했으며 2일 대략적인 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T18:47+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[속보] 구자욱, 삼성 떠나 SSG과 '8년 308억 원' 초대형 FA 계약",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771389",
-   "source": "국제뉴스",
-   "kind": "기사",
-   "published": "2026-12-03T16:51+09:00",
-   "summary": "프로야구 자유계약선수(FA) 시장의 최대어로 꼽히던 외야수 구자욱이 원소속팀 삼성 라이온즈를 떠나 SSG 랜더스와 계약 기간 8년, 총액 308억 원의 초대형 계약을 체결하며 KBO리그 역대 최고액 기록을 새로 썼다.SSG 랜더스 구단은 3일 오후 외",
-   "via": "bing_news",
-   "collected": "2026-12-04T18:47+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[비하인드] 전격 FA 시장 철수 선언! \"구자욱 8년 308억이 끝\"... 삼성 복귀 없이 '우승 전력' SSG서 사실상 은퇴 확정",
-   "url": "https://www.mt.co.kr/sports/2026/12/03/2026120315042535004",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-12-03T16:50+09:00",
-   "summary": "프리에이전트(FA) 구자욱(33)이 결국 삼성 라이온즈를 떠나 SSG 랜더스(SSG)로 유니폼을 입는다. SSG는 구자욱을 영입하면서 단숨에 우승 전력으로 도약했다. SSG는 상세한 계약 과정 및 뒷이야기를 야구팬들에게 공개한 뒤 \"이번 비시즌에 더 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 갓맙다! → 이러면 원태인도 300억인가. 홍창기도 싱글벙글",
-   "url": "https://www.sportschosun.com/baseball/2026-12-03/202612030100023420001452",
-   "source": "스포츠조선",
-   "kind": "기사",
-   "published": "2026-12-03T16:45+09:00",
-   "summary": "구자욱이 S급의 몸값을 확 올렸다. 역대 정상급 선수들의 FA 몸값은 연간 20억원에서 30억원 수준에 형성됐다. 2023시즌 양의지가 4+2년 152억원, 2026시즌 강백호가 4년 100억원에 이적했다.",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "홍창기",
-    "양의지"
-   ],
-   "teams": [
-    "LG",
-    "두산",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[오피셜] 구자욱 308억 초대박! SSG와 8년 계약…\"삼성서 보낸 모든 순간 소중히 간직하겠다\"",
-   "url": "https://www.xportsnews.com/article/2225557",
-   "source": "엑스포츠뉴스",
-   "kind": "기사",
-   "published": "2026-12-03T16:37+09:00",
-   "summary": "(엑스포츠뉴스 김지수 기자) SSG 랜더스가 KBO리그 역사상 역대 최고 금액을 투자, 구자욱을 품게 됐다.SSG는 3일 오후 공식 보도자료를 통해 \"외야수 구자욱과 계약기간 8년, 총액 308억 원(계약금 150억 원, 연봉 129억 원, 옵션 29",
-   "via": "bing_news",
-   "collected": "2026-12-05T03:29+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성 떠나는 구자욱…8년 총액 308억에 SSG 유니폼 입는다",
-   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294153",
-   "source": "굿모닝경제",
-   "kind": "기사",
-   "published": "2026-12-03T16:36+09:00",
-   "summary": "SSG 랜더스는 3일 FA 구자욱과 계약기간 8년, 총액 308억원에 계약을 체결했다고 발표했다. 세부 계약 조건은 계약금 150억원, 연봉 129억원, 옵션 29억원이다. 옵션을 제외한 보장 금액만 279억원에 달하는 초대형 계약이다. 이번 스토브리",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "FA 최대어 구자욱, SSG와 8년 308억원 계약…KBO ‘역대 최고’",
-   "url": "https://www.hani.co.kr/arti/sports/baseball/1290381.html",
-   "source": "한겨레",
-   "kind": "기사",
-   "published": "2026-12-03T16:29+09:00",
-   "summary": "스토브리그 최대어 구자욱(33)이 대구를 떠나 인천으로 간다. 몸값은 8년 총액 308억원, KBO리그 역사상 가장 큰 계약이다. 에스에스지(SSG) 랜더스는 3일 “구자욱과 계약기간 8년, 계약금 150억원, 연봉 129억원, 옵션 29억원 등 총액",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱의 인천 상륙 작전...역대 최대규모 308억원 초대형 FA계약 터뜨렸다",
-   "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/03/20261203500185",
-   "source": "서울신문",
-   "kind": "기사",
-   "published": "2026-12-03T16:25+09:00",
-   "summary": "SSG가 3일 FA 외야수 구자욱과 8년 총액 308억 원 계약을 맺었다. 계약금 150억 원, 연봉 129억 원, 옵션 29억 원으로 역대 최대 규모다. 구자욱은 삼성에서 15년을 보낸 뒤 SSG로 이적했고, 3억 원 이상 기부도 예고했다.",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 소식 접한 이종열 단장 \"원태인 열심히 잡으려고 노력\" 외부 FA 보강은 \"현재로선 없다\"",
-   "url": "https://sports.news.nate.com/view/20261203n27169",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-03T16:23+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [스타뉴스 | 박수진 기자] 3일 SSG 이적에 합의한 구자욱. /사진=SSG 랜더스이종열 단장. /사진=삼성 라이온즈프랜차이즈 스타 구자욱(33)을 SSG 랜더스로 떠나보낸 삼성 라이온즈가 후속 스토브리그 행보",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱, FA 대박 터뜨렸다… 308억원에 SSG行",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2026890",
-   "source": "매일일보",
-   "kind": "기사",
-   "published": "2026-12-03T16:20+09:00",
-   "summary": "SSG 구단은 3일 구자욱과 계약기간 8년, 계약금 150억원, 연봉 129억원, 옵션 29억원 등 총액 308억원에 FA 계약을 체결했다고 발표했다. 2012년 신인드래프트 2라운드 (전체 12순위)로 삼성 라이온즈에 입단한 구자욱은 2015년 1군",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘FA 최대어’ 구자욱, SSG 랜더스와 8년 308억원 계약",
-   "url": "https://www.kyeonggi.com/article/20261203580291",
-   "source": "경기일보",
-   "kind": "기사",
-   "published": "2026-12-03T16:18+09:00",
-   "summary": "FA 최대어 구자욱의 행선지가 SSG랜더스로 정해졌다. SSG랜더스는 외야수 구자욱과 계약기간 8년, 총액 308억원(계약금 150억원, 연봉 129억원, 옵션 29억원)에 FA 계약을 맺었다고 3일 밝혔다. 이번 계약은 KBO리그 역사상 최대 규모의",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘8년 308억원’ KBO 역대 최고액 경신…구자욱, 삼성 떠나 SSG행",
-   "url": "https://www.kukinews.com/article/view/kuk202612030173",
-   "source": "쿠키뉴스",
-   "kind": "기사",
-   "published": "2026-12-03T16:07+09:00",
-   "summary": "구자욱이 SSG 랜더스로 이적한다. 구단 제공 프로야구 SSG 랜더스가 KBO리그 역대 최대 규모의 FA 계약을 맺으며 리그 정상급 외야수 구자욱을 품었다. SSG는 3일 자유계약선수(FA) 구자욱과 계약기간 8년, 총액 308억원에 계약을 체결했다고",
-   "via": "bing_news",
-   "collected": "2026-12-05T03:29+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "FA 최대어 구자욱, SSG 유니폼 입는다…8년 총액 308억원 '역대 최고 대우'(종합)",
-   "url": "https://www.fnnews.com/news/202612031505543973",
-   "source": "파이낸셜뉴스",
-   "kind": "기사",
-   "published": "2026-12-03T16:05+09:00",
-   "summary": "김희준 기자 = 프로야구 SSG 랜더스가 이번 겨울 프리에이전트(FA) 시장의 최대어로 손꼽힌 구자욱을 품었다. SSG는 3일 구자욱과 계약기간 8년, 총액 308억원에 FA 계약을 체결했다고 발표했다. 계약금 150억원, 연봉 129억원, 옵션 29",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "\"KBO 사상 최고 308억\"…'FA 최대어' 구자욱, SSG와 8년 계약",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=230720",
-   "source": "청년일보",
-   "kind": "기사",
-   "published": "2026-12-03T16:01+09:00",
-   "summary": "【 청년일보 】 자유계약선수(FA) 시장 최대어로 꼽힌 외야수 구자욱(33)이 한국프로야구(KBO) 사상 최고 금액인 8년 총액 308억원에 도장을 찍으며 SSG 유니폼으로 갈아입는다. SSG 구단은 3일 구자욱과 계약 기간 8년 조건으로 계약금 15",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱, 8년 총액 308억 원에 SSG행…KBO 역대 최고액 계약",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876209",
-   "source": "SBS 뉴스",
-   "kind": "기사",
-   "published": "2026-12-03T15:52+09:00",
-   "summary": "프로야구 자유계약선수(FA) 시장 최대어 외야수 구자욱(33)이 KBO 역대 최고액인 8년 총액 308억 원으로 SSG 유니폼을 입습니다. SSG 구단은 오늘(3일) 구자욱과 계약기간 8년, 계약금 150억 원, 연봉 129억 원, 옵션 29억 원 등",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "FA 최대어 구자욱, SSG와 8년 총액 308억원 초대형 계약",
-   "url": "https://www.segye.com/newsView/20261203512303",
-   "source": "세계일보",
-   "kind": "기사",
-   "published": "2026-12-03T15:52+09:00",
-   "summary": "구자욱, SSG와 8년 총액 308억원 초대형 계약 ...",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "프로야구 SSG, 'FA 최대어' 구자욱과 8년 308억원 계약…KBO리그 역대 최고액",
-   "url": "https://www.ajunews.com/view/20261203144604898",
-   "source": "아주경제",
-   "kind": "기사",
-   "published": "2026-12-03T15:49+09:00",
-   "summary": "프로야구 SSG 랜더스가 자유계약선수(FA) 시장 최대어로 꼽힌 외야수 구자욱을 KBO리그 역대 최고 대우로 영입했다. SSG는 3일 구자욱과 계약 기간 8년, 총액 308억원에 FA 계약을 체결했다고 발표했다. 세부 조건은 계약금 150억원, 연봉 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘충격’ 구자욱, SSG와 8년 총액 308억 원에 FA 계약 체결 [공식발표]",
-   "url": "https://www.mk.co.kr/news/sports/12225143",
-   "source": "매일경제",
-   "kind": "기사",
-   "published": "2026-12-03T15:48+09:00",
-   "summary": "정들었던 삼성 라이온즈를 떠나 SSG랜더스로 향한다. 구자욱(33)의 이야기다. SSG는 “구자욱과 계약기간 8년, 총액 308억 원(계약금 150억 원, 연봉 129억 원, 옵션 29억 원)에 자유선수(FA) 계약을 체결했다”고 3일 밝혔다. 지난 ",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "SSG, FA 최대어 구자욱 품었다…8년 총액 308억원 초대형 계약",
-   "url": "https://www.newsis.com/view/NISX20261203_0003894486",
-   "source": "뉴시스",
-   "kind": "기사",
-   "published": "2026-12-03T15:47+09:00",
-   "summary": "[서울=뉴시스]김희준 기자 = 프로야구 SSG 랜더스가 이번 겨울 프리에이전트(FA) 시장의 최대어로 손꼽힌 구자욱을 품었다. SSG는 3일 구자욱과 계약기간 8년, 총액 308억원에 FA 계약을 체결했다고 발표했다. 계약금 150억원, 연봉 129억",
-   "via": "bing_news",
-   "collected": "2026-12-04T03:26+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
     "SSG",
     "삼성"
    ]
