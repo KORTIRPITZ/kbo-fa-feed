@@ -1,12 +1,122 @@
 {
- "updated": "2026-12-18T08:47+09:00",
+ "updated": "2026-12-18T11:49+09:00",
  "count": 800,
- "added": 48,
+ "added": 58,
  "naver": false,
- "errors": [
-  "bing \"김성현\" FA: not well-formed (invalid token): line 1, column 41"
- ],
+ "errors": [],
  "items": [
+  {
+   "title": "구자욱은 이제 308억이라는 거대한 짐을 안고 뛰어야함.",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595158",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T11:20+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인은 NPB가면 냉정하게 5선발은 커녕",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595128",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T10:59+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "당장 원태인 연봉이 일본 토종 선발 NPB 1위임 ㅋㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595100",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T10:44+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 50억줄거면 후라도도 50억주던가",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595085",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T10:31+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인 195억받았다니까 지금 곽빈 안우진은",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595082",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T10:28+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "원태인같은게 4년 195억보고 기가차드라",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595077",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-18T10:24+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "아직 갈 길 먼 김호령 FA 협상... 홀로서기의 한계일까",
+   "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003295333",
+   "source": "오마이스타",
+   "kind": "기사",
+   "published": "2026-12-18T03:49+09:00",
+   "summary": "에이전트 없이 홀로 자유계약선수(FA) 시장에 나온 김호령(34, 우투우타)의 협상이 좀처럼 속도를 내지 못하고 있다. 원소속팀 KIA 타이거즈와 첫 대면 협상까지 한 달이 걸렸지만, 정작 계약 조건은 테이블에 오르지 않았다. 다른 구단들의 ...",
+   "via": "bing_news",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA"
+   ]
+  },
   {
    "title": "야 근데 사실상 우리 fa 삼인방 중 이종열>>>>>>>> 구자욱 원태인",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19594936",
@@ -26,18 +136,84 @@
   },
   {
    "title": "'아무리 GG 포수 있다지만' FA 최재훈, 장기전 불가피? 한화도 베테랑은 필요한데",
-   "url": "https://www.mt.co.kr/sports/2026/12/18/202612180646777589O",
-   "source": "머니투데이",
+   "url": "https://www.osen.co.kr/article/G1112924900",
+   "source": "OSEN",
    "kind": "기사",
-   "published": "2026-12-17T19:14+09:00",
-   "summary": "[OSEN=조은혜 기자] 프로야구 한화 이글스의 안방을 지켜온 베테랑 포수 최재훈의 두 번째 FA 계약이 좀처럼 속도를 내지 못하고 있다. 2017년 트레이드를 통해 한화 유니폼을 입은 최재훈은 2021시즌 종료 후 첫 FA 자격을 얻었다.",
+   "published": "2026-12-18T01:00+09:00",
+   "summary": "한화 역시 최재훈의 필요성을 외면하기는 어렵다. 허인서가 주전 포수로 도약해 신인왕과 골든글러브를 동시에 거머쥐며 눈부신 성장세를 보였지만, 이제 막 첫 풀타임 시즌을 치른 만큼 베테랑의 뒷받침이 필요하다는 판단이다. 조건만 맞는다면 최재훈과 동행을 ",
    "via": "bing_news",
-   "collected": "2026-12-18T08:47+09:00",
+   "collected": "2026-12-18T11:49+09:00",
    "players": [
     "최재훈"
    ],
    "teams": [
     "한화"
+   ]
+  },
+  {
+   "title": "‘대박’ 정수빈 두산 점퍼 입었다! 종신 베어스 암시인가→‘FA 선언’ 18년 원클럽맨 잔류 여부 ‘촉각’",
+   "url": "https://www.osen.co.kr/article/G1112924612",
+   "source": "OSEN",
+   "kind": "기사",
+   "published": "2026-12-18T01:00+09:00",
+   "summary": "정수빈은 예비 FA 시즌인 올해 142경기 타율 2할5푼3리 118안타 7홈런 52타점 64득점 20도루에 머물렀다. 그러나 그는 기록 그 이상의 상징성을 갖고 있다. 두산에서만 1953경기를 뛴 베어스의 살아있는 역사이며, 구단에 남은 사실상 유일한",
+   "via": "bing_news",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "정수빈"
+   ],
+   "teams": [
+    "두산"
+   ]
+  },
+  {
+   "title": "'308억 구자욱 영입→FA 철수' 잘 지키는 게 전력강화, SSG '부상 관리 전담부서'까지 꾸렸다",
+   "url": "https://www.mt.co.kr/sports/2026/12/18/2026121808063440465",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-17T22:01+09:00",
+   "summary": "100점짜리 후반기를 보내며 기대감을 끌어올렸고 308억원 스타 구자욱까지 영입하며 단숨에 우승 후보로 뛰어오른 SSG 랜더스 이젠 어떻게 완전체를 잘 지켜낼지에 골몰하고 있다. 후반기 승률 2위를 기록했음에도 가을야구가 무산되며 일찌감치 시즌을 마감",
+   "via": "bing_news",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "'FA 큰손' KT가 이렇게 조용하다니... 6명 중 이제 1명 계약, 크리스마스가 분수령 \"사인 앤드 트레이드도 생각 있다\"",
+   "url": "https://www.mt.co.kr/sports/2026/12/18/2026121810291468432",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-17T21:35+09:00",
+   "summary": "지난겨울 프리에이전트(FA) 시장에서 가장 적극적으로 움직였던 KT 위즈가 올겨울에는 좀처럼 속도를 내지 않고 있다. 내부 FA 6명 중 이제 한 명과 계약을 마쳤을 뿐이다. KT는 지난 14일 내야수 김상수(36)와 계약기간 2+1년, 최대 총액 1",
+   "via": "bing_news",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "김상수"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "보상선수 세 번 모두 상위지명 출신 투수였다! '100억 FA' 홍창기 떠난 LG, 이번에도 같은 선택 내릴까",
+   "url": "https://www.mt.co.kr/sports/2026/12/18/2026121809342315273",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-17T20:49+09:00",
+   "summary": "안방마님을 떠나보냈을 때도, 중심타자를 잃었을 때도 LG 트윈스의 선택은 투수였다. 그것도 모두 아마추어 시절부터 높은 평가를 받았던 상위 지명 출신이었다. 리그 최고의 출루 능력을 자랑했던 리드오프 홍창기(33·KIA 타이거즈)를 떠나보낸 이번 겨울",
+   "via": "bing_news",
+   "collected": "2026-12-18T11:49+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
    ]
   },
   {
@@ -214,22 +390,6 @@
    ],
    "teams": [
     "삼성"
-   ]
-  },
-  {
-   "title": "‘대박’ 정수빈 두산 점퍼 입었다! 종신 베어스 암시인가→‘FA 선언’ 18년 원클럽맨 잔류 여부 ‘촉각’",
-   "url": "https://www.mt.co.kr/sports/2026/12/18/202612171647779759O",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-12-17T11:12+09:00",
-   "summary": "[OSEN=이후광 기자] 얼마 전 시상식에서 자신을 무소속이라고 말해 두산 베어스 팬들에 충격을 안겼던 정수빈이 공식 석상에 두산 점퍼를 입고 등장했다. 사진 한 장이 공개됐을 뿐인데 베어스 잔류 의지를 보인 게 아니냐는 팬들의 목소리가 여기저기서 쏟",
-   "via": "bing_news",
-   "collected": "2026-12-18T00:55+09:00",
-   "players": [
-    "정수빈"
-   ],
-   "teams": [
-    "두산"
    ]
   },
   {
@@ -13088,174 +13248,6 @@
     "원태인"
    ],
    "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인, 삼성과 4년 최대 195억원⋯KBO 연평균 최고액",
-   "url": "https://www.etoday.co.kr/news/view/2657347",
-   "source": "이투데이",
-   "kind": "기사",
-   "published": "2026-12-06T02:26+09:00",
-   "summary": "프로야구 삼성 라이온즈가 자유계약선수 (FA) 원태인을 붙잡았다. 원태인은 4년 최대 195억원에 삼성에 남으며 KBO리그 역대 연평균 최고액과 투수 계약 최고액을 새로 썼다.",
-   "via": "bing_news",
-   "collected": "2026-12-06T16:50+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "펨코 썰쟁이) 구자욱한테 한 태도면 내부FA 아무도 안남을듯",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19499603",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-06T02:19+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-06T03:14+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "정해영 등 3人 입대…KIA, 외부 FA 영입 신호탄 쏠까",
-   "url": "https://www.namdonews.com/news/articleView.html?idxno=931401",
-   "source": "남도일보",
-   "kind": "기사",
-   "published": "2026-12-06T02:15+09:00",
-   "summary": "삼성 라이온즈의 프랜차이즈 스타였던 외야수 구자욱은 지난 3일 8년 최대 308억원이라는 초대형 계약을 맺고 SSG 랜더스로 떠났다. 여기에 투수 최대어로 평가받았던 원태인도 6일 원소속팀 삼성과 4년 최대 195억원에 계약을 체결했다.",
-   "via": "bing_news",
-   "collected": "2026-12-06T16:50+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "KIA",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱·페덱 놓친 삼성, '푸른 피의 에이스' 원태인 붙잡았다...역대 투수 최고액 계약",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=732448",
-   "source": "경북도민일보",
-   "kind": "기사",
-   "published": "2026-12-06T01:47+09:00",
-   "summary": "삼성은 6일 원태인과 계약 기간 4년에 계약금 100억원, 연봉 80억원, 인센티브 15억원을 합쳐 총액 195억원에 계약했다. 원태인의 이번 계약은 류현진이 2024년 메이저리그에서 한화로 복귀할 때 맺은 8년 170억원보다 25억원 더 많은 KBO",
-   "via": "bing_news",
-   "collected": "2026-12-06T16:50+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성",
-    "한화"
-   ]
-  },
-  {
-   "title": "30억을 전병우에 붓지말고 김지찬에 보태라고 단장아",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19498787",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-06T01:46+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-06T03:14+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "전병우 30억이면 다음 계약때 너도 나도 그 이상 부를거 아님?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19498749",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-06T01:45+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-06T03:14+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "젤 이해안되는거 전병우 30억 ?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19498697",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-06T01:43+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-06T03:14+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "롯데, 구자욱 308억에 시장 달아오르는데 외부 FA 영입 없이 사실상 철수 수순",
-   "url": "https://www.wikitree.co.kr/articles/1180791",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-06T01:35+09:00",
-   "summary": "프로야구 롯데 자이언츠가 FA (자유계약선수) 시장에서 사실상 철수 수순을 밟고 있다. OSEN에 따르면 롯데는 외부 영입으로 변수를 만들기보다 내실을 다지는 쪽으로 노선을 정했다. 구자욱의 역대 최고액 계약으로 시장이 달아오르는 사이 롯데는 다시 한",
-   "via": "bing_news",
-   "collected": "2026-12-06T16:50+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "롯데",
-    "삼성"
-   ]
-  },
-  {
-   "title": "전병우가 몇억 더 까고 삼성 남겠다는건 ㄹㅇ 신기하지않냐",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19498276",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-06T01:27+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-06T03:14+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "홍창기 FA 시장 가치 반등 구자욱 놓친 구단 대안 부상",
-   "url": "https://www.kpopstarz.co.kr/post/187685",
-   "source": "kpopstarz.co.kr",
-   "kind": "기사",
-   "published": "2026-12-06T01:27+09:00",
-   "summary": "2026시즌 부진으로 가치가 하락했던 외야수 홍창기가 시장 상황 변화와 ABS존 조정 논의에 힘입어 FA 시장에서 다시 주목받고 있다. 최근 구자욱 영입에 실패한 구단들이 대안으로 홍창기를 고려하면서 그의 계약 규모가 과거 제시받았던 다년계약 수준까지",
-   "via": "bing_news",
-   "collected": "2026-12-06T16:50+09:00",
-   "players": [
-    "구자욱",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
     "삼성"
    ]
   }
