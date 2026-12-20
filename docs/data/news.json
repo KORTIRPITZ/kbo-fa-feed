@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-20T06:58+09:00",
+ "updated": "2026-12-20T09:46+09:00",
  "count": 800,
- "added": 65,
+ "added": 53,
  "naver": false,
- "errors": [],
+ "errors": [
+  "bing FA 계약 KBO: not well-formed (invalid token): line 1, column 41",
+  "bing \"전병우\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"김태군\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"김호령\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"정수빈\" FA: not well-formed (invalid token): line 1, column 41"
+ ],
  "items": [
   {
    "title": "구자욱은 자발적으로 이적한게 아니다.",
@@ -38,6 +44,25 @@
    ]
   },
   {
+   "title": "FA ‘1000억 시대’ 반갑지 않다, '구자욱, 원태인, 홍창기' 3명에만 603억원…양극화 너무 심하다",
+   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EB%B0%98%EA%B0%91%EC%A7%80-%EC%95%8A%EB%8B%A4-%EA%B5%AC%EC%9E%90%EC%9A%B1-%EC%9B%90%ED%83%9C%EC%9D%B8-%ED%99%8D%EC%B0%BD%EA%B8%B0-3%EB%AA%85%EC%97%90%EB%A7%8C-603%EC%96%B5%EC%9B%90-%EC%96%91%EA%B7%B9%ED%99%94-%EB%84%88%EB%AC%B4-%EC%8B%AC%ED%95%98%EB%8B%A4/ar-AA2jWkUA",
+   "source": "MHN스포츠 on MSN",
+   "kind": "기사",
+   "published": "2026-12-19T22:06+09:00",
+   "summary": "(MHN 이상희 기자) 한국프로야구(KBO) 자유계약선수(FA) 시장이 사상 처음으로 1000억 원 돌파를 눈앞에 두고 있다. 하지만 계약 내용을 들여다보면 KBO 전체의 시장 가치가 상승했다기보다는 일부 스타 선수들의 몸값만 폭발적으로 증가한 결과에",
+   "via": "bing_news",
+   "collected": "2026-12-20T09:46+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "홍창기"
+   ],
+   "teams": [
+    "LG",
+    "삼성"
+   ]
+  },
+  {
    "title": "구자욱 계약이 오버페이면 원태인은 걍 존나 패닉바잉이지 ㅋㅋㅋ",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19598894",
    "source": "디시 삼성 갤러리",
@@ -52,6 +77,23 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "박민이었다···KIA의 ‘유격수 김도영’ 직진 신호",
+   "url": "https://sports.khan.co.kr/article/202612200749003",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-19T18:49+09:00",
+   "summary": "프로야구 LG는 지난 19일 이번 FA 시장에서 KIA로 이적한 홍창기 보상선수로 내야수 박민을 지명했다. 박민은 A등급 FA 홍창기를 영입한 KIA가 LG에 제시한 보호선수 20인 밖의 한 명이었다. 당초 ...",
+   "via": "bing_news",
+   "collected": "2026-12-20T09:46+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
    ]
   },
   {
@@ -831,6 +873,28 @@
    ]
   },
   {
+   "title": "타율 0.214인데 A등급이라니... '67억 최지훈→44억 정수빈' 31세 FA 배정대 몸값은 얼마일까",
+   "url": "https://www.starnewskorea.com/sports/2026/12/18/2026121815022164926",
+   "source": "스타뉴스",
+   "kind": "기사",
+   "published": "2026-12-18T17:10+09:00",
+   "summary": "수비 좋은 중견수의 가치는 어느 정도일까. 최지훈(29·SSG 랜더스)에 이어 정수빈(36·두산 베어스)까지 원소속팀에 잔류하면서 프리에이전트(FA) 시장에 남은 김호령(34)과 배정대(31)의 거취에도 관심이 쏠린다. 두산은 18일 정수빈과 계약기간",
+   "via": "bing_news",
+   "collected": "2026-12-20T09:46+09:00",
+   "players": [
+    "배정대",
+    "김호령",
+    "정수빈",
+    "최지훈"
+   ],
+   "teams": [
+    "KIA",
+    "KT",
+    "SSG",
+    "두산"
+   ]
+  },
+  {
    "title": "LG, 홍창기 보상선수로 내야수 박민 지명… “안정적인 수비 강점”",
    "url": "https://www.sportsworldi.com/newsView/20261218511453",
    "source": "스포츠월드",
@@ -1409,28 +1473,6 @@
    "collected": "2026-12-18T17:58+09:00",
    "players": [],
    "teams": []
-  },
-  {
-   "title": "타율 0.214인데 A등급이라니... 67억 최지훈→44억 정수빈 31세 FA 배정대 몸값은 얼마일까",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%ED%83%80%EC%9C%A8-0-214%EC%9D%B8%EB%8D%B0-a%EB%93%B1%EA%B8%89%EC%9D%B4%EB%9D%BC%EB%8B%88-67%EC%96%B5-%EC%B5%9C%EC%A7%80%ED%9B%88-44%EC%96%B5-%EC%A0%95%EC%88%98%EB%B9%88-31%EC%84%B8-fa-%EB%B0%B0%EC%A0%95%EB%8C%80-%EB%AA%B8%EA%B0%92%EC%9D%80-%EC%96%BC%EB%A7%88%EC%9D%BC%EA%B9%8C/ar-AA2jPRAv",
-   "source": "스타뉴스 on MSN",
-   "kind": "기사",
-   "published": "2026-12-18T08:10+09:00",
-   "summary": "수비 좋은 중견수의 가치는 어느 정도일까. 최지훈(29·SSG 랜더스)에 이어 정수빈(36·두산 베어스)까지 원소속팀에 잔류하면서 프리에이전트(FA) 시장에 남은 김호령(34)과 배정대(31)의 거취에도 관심이 쏠린다. 두산은 18일 정수빈과 계약기간",
-   "via": "bing_news",
-   "collected": "2026-12-20T03:55+09:00",
-   "players": [
-    "배정대",
-    "김호령",
-    "정수빈",
-    "최지훈"
-   ],
-   "teams": [
-    "KIA",
-    "KT",
-    "SSG",
-    "두산"
-   ]
   },
   {
    "title": "눈물로 떠났던 구자욱, 5월 11일 대구 돌아온다…FA 이적생들의 '친정 더비'는 언제?",
@@ -13223,39 +13265,6 @@
    "collected": "2026-12-07T01:44+09:00",
    "players": [
     "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인이 40억 깠다는것도",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517772",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:23+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "A단장이 밝힌 원태인 FA 협상의 진실...\"오로지 팬 만을 이야기 하더라, 돈으로 어찌 해볼 수준이 아니었다\"",
-   "url": "https://www.msn.com/ko-kr/news/other/a%EB%8B%A8%EC%9E%A5%EC%9D%B4-%EB%B0%9D%ED%9E%8C-%EC%9B%90%ED%83%9C%EC%9D%B8-fa-%ED%98%91%EC%83%81%EC%9D%98-%EC%A7%84%EC%8B%A4-%EC%98%A4%EB%A1%9C%EC%A7%80-%ED%8C%AC-%EB%A7%8C%EC%9D%84-%EC%9D%B4%EC%95%BC%EA%B8%B0-%ED%95%98%EB%8D%94%EB%9D%BC-%EB%8F%88%EC%9C%BC%EB%A1%9C-%EC%96%B4%EC%B0%8C-%ED%95%B4%EB%B3%BC-%EC%88%98%EC%A4%80%EC%9D%B4-%EC%95%84%EB%8B%88%EC%97%88%EB%8B%A4/ar-AA2iZEhS",
-   "source": "MHN스포츠 on MSN",
-   "kind": "기사",
-   "published": "2026-12-07T01:08+09:00",
-   "summary": "영입 후보로 한 번도 거론되지 않은 A구단, 조건 제시하고 실제 협상까지 구자욱 떠난 뒤 열린 협상, 원태인은 첫날부터 삼성 팬들 걱정했다 삼성이 조건을 높이면 더 쓸 계획이었다…원태인은 그 카드를 꺼내지 않았다 (MHN 정철우 기자) 원태인을 데려가",
-   "via": "bing_news",
-   "collected": "2026-12-07T13:11+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
    ],
    "teams": [
     "삼성"
