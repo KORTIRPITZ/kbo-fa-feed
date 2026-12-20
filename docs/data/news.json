@@ -1,16 +1,375 @@
 {
- "updated": "2026-12-20T09:46+09:00",
+ "updated": "2026-12-20T14:44+09:00",
  "count": 800,
- "added": 53,
+ "added": 73,
  "naver": false,
- "errors": [
-  "bing FA 계약 KBO: not well-formed (invalid token): line 1, column 41",
-  "bing \"전병우\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"김태군\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"김호령\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"정수빈\" FA: not well-formed (invalid token): line 1, column 41"
- ],
+ "errors": [],
  "items": [
+  {
+   "title": "구자욱 8년 308억이면 박성한은 10년 400억은되지 ㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19600079",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T14:35+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "접 이새끼들은 원태인 가격만 올리고 fa시장 빠진거냐?",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599817",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T13:18+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "전병우 30억 제안썰은 말이안되지",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599731",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T12:44+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "전병우"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "전병우에게 30억 제안한 구단이 아마도 여기였을꺼라는 예측이 나옴",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599703",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T12:33+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "전병우"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "AAV 50억으로 원태인 샀다고 조롱하는 망천갤",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599646",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T12:09+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "네임드 FA는 박동원밖에 안 남았네 ㅋㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599529",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-20T11:13+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG"
+   ]
+  },
+  {
+   "title": "키움, FA 외야수 김호령 4년 총액 55억 원에 영입",
+   "url": "https://www.msn.com/ko-kr/sports/basketball/%ED%82%A4%EC%9B%80-fa-%EC%99%B8%EC%95%BC%EC%88%98-%EA%B9%80%ED%98%B8%EB%A0%B9-4%EB%85%84-%EC%B4%9D%EC%95%A1-55%EC%96%B5-%EC%9B%90%EC%97%90-%EC%98%81%EC%9E%85/ar-AA2jXEJ8",
+   "source": "포커스투데이 on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T05:38+09:00",
+   "summary": "프로야구 키움 히어로즈가 자유계약선수(FA) 시장에서 외야수 김호령을 품에 안으며 공수 양면에 걸친 전력 보강에 나섰다.키움은 20일 김호령과 계약기간 4년, 총액 55억 원(계약금 15억 원, 연봉 20억 원, 옵션 20억 원)의 조건으로 FA 계약",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "프로야구 FA 22명 중 13명 계약…9명은 아직 협상 진행 중",
+   "url": "https://www.msn.com/ko-kr/news/other/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa-22%EB%AA%85-%EC%A4%91-13%EB%AA%85-%EA%B3%84%EC%95%BD-9%EB%AA%85%EC%9D%80-%EC%95%84%EC%A7%81-%ED%98%91%EC%83%81-%EC%A7%84%ED%96%89-%EC%A4%91/ar-AA2jXfkS",
+   "source": "톱스타뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T05:37+09:00",
+   "summary": "2027년 프로야구 FA 자격을 얻은 22명 가운데 20일 기준 13명이 계약을 마쳤고 9명은 협상이 진행 중이다. 구자욱의 SSG 이적, 원태인·양의지·최지훈 등 주요 FA들의 잔류와 구단별 계약 현황을 정리했다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "양의지",
+    "최지훈"
+   ],
+   "teams": [
+    "SSG",
+    "두산",
+    "삼성"
+   ]
+  },
+  {
+   "title": "프로야구 FA 22명 중 미계약자는 9명…성탄 선물 언제쯤",
+   "url": "https://www.msn.com/ko-kr/sports/soccer/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa-22%EB%AA%85-%EC%A4%91-%EB%AF%B8%EA%B3%84%EC%95%BD%EC%9E%90%EB%8A%94-9%EB%AA%85-%EC%84%B1%ED%83%84-%EC%84%A0%EB%AC%BC-%EC%96%B8%EC%A0%9C%EC%AF%A4/ar-AA2jYgJ4",
+   "source": "연합뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T05:28+09:00",
+   "summary": "계약한 13명 중 구자욱·홍창기·김호령 3명만 이적 (서울=연합뉴스) 장현구 기자 = 20일 현재 프로야구 자유계약선수(FA) 시장에 나온 22명의 선수 중 13명이 둥지를 틀었고, 9명은 협상 중이다. FA 신청과 승인을 거쳐 2027년 FA 선수로",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "구자욱",
+    "김호령",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "[오피셜] FA 중견수 김호령, 55억 원에 키움행…총액의 36%나 되는 옵션엔 무엇이 담겼을까",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%98%A4%ED%94%BC%EC%85%9C-fa-%EC%A4%91%EA%B2%AC%EC%88%98-%EA%B9%80%ED%98%B8%EB%A0%B9-55%EC%96%B5-%EC%9B%90%EC%97%90-%ED%82%A4%EC%9B%80%ED%96%89-%EC%B4%9D%EC%95%A1%EC%9D%98-36-%EB%82%98-%EB%90%98%EB%8A%94-%EC%98%B5%EC%85%98%EC%97%94-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%8B%B4%EA%B2%BC%EC%9D%84%EA%B9%8C/ar-AA2jXdhR",
+   "source": "MHN스포츠 on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T04:39+09:00",
+   "summary": "구단 역대 외부 FA 최고액 계약, 그러나 보장 금액은 35억 원 생애 첫 두 자릿수 홈런과 156개의 삼진, 공격력에 대한 검증은 진행형 수비에 특화된 김호령의 옵션은 어떻게 구성됐을까…계약 종료 후 공개도 의미 있을 듯 (MHN 정철우 기자) 키움",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "'KIA→키움' 김호령 55억 FA 계약 뒷이야기… 18일 첫 만남서 최대한의 계약 조건 제시+구단 직원 '직접' 응원가 불렀다",
+   "url": "https://www.msn.com/ko-kr/news/other/kia-%ED%82%A4%EC%9B%80-%EA%B9%80%ED%98%B8%EB%A0%B9-55%EC%96%B5-fa-%EA%B3%84%EC%95%BD-%EB%92%B7%EC%9D%B4%EC%95%BC%EA%B8%B0-18%EC%9D%BC-%EC%B2%AB-%EB%A7%8C%EB%82%A8%EC%84%9C-%EC%B5%9C%EB%8C%80%ED%95%9C%EC%9D%98-%EA%B3%84%EC%95%BD-%EC%A1%B0%EA%B1%B4-%EC%A0%9C%EC%8B%9C-%EA%B5%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EC%A7%81%EC%A0%91-%EC%9D%91%EC%9B%90%EA%B0%80-%EB%B6%88%EB%A0%80%EB%8B%A4/ar-AA2jXeKG",
+   "source": "엑스포츠뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T03:07+09:00",
+   "summary": "(엑스포츠뉴스 이우진 기자) KBO리그 키움 히어로즈가 외야수 김호령(34)의 마음을 사로잡기 위해 기울였던 남다른 노력이 공개됐다. 특히 키움은 김호령과의 첫 만남에서 구단이 제시할 수 있는 최대한의 계약 조건을 제안한 것은 물론, 김호령의 기존 응",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "초대박 최하위 키움 크게 질렀다... 김호령 55억 FA 계약 포스트시즌 진출에 힘을 보태고 싶다",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%B4%88%EB%8C%80%EB%B0%95-%EC%B5%9C%ED%95%98%EC%9C%84-%ED%82%A4%EC%9B%80-%ED%81%AC%EA%B2%8C-%EC%A7%88%EB%A0%80%EB%8B%A4-%EA%B9%80%ED%98%B8%EB%A0%B9-55%EC%96%B5-fa-%EA%B3%84%EC%95%BD-%ED%8F%AC%EC%8A%A4%ED%8A%B8%EC%8B%9C%EC%A6%8C-%EC%A7%84%EC%B6%9C%EC%97%90-%ED%9E%98%EC%9D%84-%EB%B3%B4%ED%83%9C%EA%B3%A0-%EC%8B%B6%EB%8B%A4/ar-AA2jXr9p",
+   "source": "OSEN on MSN",
+   "kind": "기사",
+   "published": "2026-12-20T02:05+09:00",
+   "summary": "최하위 키움 히어로즈가 FA를 영입했다.키움은20일외야수 김호령과 계약기간 4년, 총액 55억 원(계약금 15억 원, 연봉 20억 원, 옵션 20억 원)에 FA 계약을 체결했다고 공식 발표했다.군산상고와 동국대를 졸업한..",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "\"구자욱 연 평균 금액은 두산이 더 많았다\"…두산, FA 시장 패자? 할 수 있는 최선 다했기에 미련 없다",
+   "url": "https://sports.news.nate.com/view/20261220n02833",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-20T01:00+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : (MHN 정철우 기자) 두산 베어스는 이번 스토브리그에서 승자보다는 패자로 불린 시간이 더 길었다. 내부 프리에이전트(FA) 단속에는 잇달아 성공하며 기존 전력을 지켜내고 있지만 정작 공을 들였던 외부 FA 영입",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "두산",
+    "삼성"
+   ]
+  },
+  {
+   "title": "최하위 탈출에 사활 건 키움 \"김호령 외 다른 FA도 오퍼했었다→전력 보강 노력 일환, 꼭 필요한 선수\"",
+   "url": "https://sports.news.nate.com/view/20261220n06668",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-20T01:00+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [스타뉴스 | 박수진 기자] 김호령. /사진=키움 히어로즈KIA 중견수 김호령이 27일 인천SSG랜더스필드에서 SSG랜더스와 KIA타이거즈의 경기 5회말 SSG 1번타자 박성한의 잘맞은 타구를 슬라이딩캐치해내고 ",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "SSG",
+    "키움"
+   ]
+  },
+  {
+   "title": "[프로야구] 키움, FA 외야수 김호령과 4년 총액 55억원에 계약",
+   "url": "https://www.newspim.com/news/view/20261220000021",
+   "source": "뉴스핌",
+   "kind": "기사",
+   "published": "2026-12-20T01:00+09:00",
+   "summary": "[서울=뉴스핌] 박상욱 기자 = 키움 히어로즈가 구단 역대 외부 자유계약선수(FA) 최고액을 투자해 국가대표급 수비력을 갖춘 외야수 김호령(34)을 품었다.키움 구단은 20일 FA 김호령과 계약 기간 4년, 최대 총액 55억원에 계약했다고 공식 발표했",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "김호령까지 품었다…'폭풍 영입' 키움, 4년 연속 최하위 마침표 찍을까",
+   "url": "https://www.newsis.com/view/NISX20261220_0003916374",
+   "source": "뉴시스",
+   "kind": "기사",
+   "published": "2026-12-20T00:48+09:00",
+   "summary": "[서울=뉴시스]박윤서 기자 = 올겨울 프로야구 키움 히어로즈가 예년과 달리 적극적인 전력 보강 행보를 보이고 있다. 빼어난 수비력을 갖춘 중견수 김호령까지 영입하면서 내년 시즌 최하위 탈출에 대한 의지를 불태웠다.최근 몇 년간 키움은 FA 시장에서 투",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "고척돔 외야를 호령하라! 키움, 4년 55억 원에 김호령과 FA 계약",
+   "url": "https://www.mk.co.kr/news/sports/12238558",
+   "source": "매일경제",
+   "kind": "기사",
+   "published": "2026-12-20T00:38+09:00",
+   "summary": "키움히어로즈가 FA 영입으로 외야를 보강한다. 키움 구단은 20일 야수 김호령(34)과 계약기간 4년, 총액 55억 원에 FA 계약을 체결했다고 발표했다. 계약금 15억, 연봉 20억, 옵션 20억 원이 포함된 ...",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "구자욱·홍창기 이적…2027년 FA 13명 계약 완료",
+   "url": "https://news.jkn.co.kr/post/1180567",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-20T00:36+09:00",
+   "summary": "2027년 프로야구 자유계약선수(FA) 시장에서 승인 선수 22명 가운데 13명이 12월 20일 현재 계약을 마쳤다. 구자욱과 홍창기, 김호령 등 3명은 다른 구단으로 옮겼고, 원태인과 양의지는 각각 삼성과 두산에 남았다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "김호령",
+    "홍창기",
+    "양의지"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "두산",
+    "삼성"
+   ]
+  },
+  {
+   "title": "김호령 키움으로 이적, 4년 총액 55억원 계약…외야 수비 강화",
+   "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97163",
+   "source": "미디어파인",
+   "kind": "기사",
+   "published": "2026-12-20T00:34+09:00",
+   "summary": "2015년 KIA 타이거즈에 입단해 12시즌을 활약한 김호령은 통산 타율 0.250, 39홈런, 229타점, 75도루를 기록했다. 올해는 데뷔 이후 최다인 141경기에 출전해 타율 0.267, 140안타, 13홈런, 68타점을 올렸다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "키움 히어로즈, FA 외야수 김호령과 4년 총액 55억원에 계약",
+   "url": "https://www.kado.net/news/articleView.html?idxno=2092556",
+   "source": "강원도민일보",
+   "kind": "기사",
+   "published": "2026-12-20T00:26+09:00",
+   "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다. 프로야구 키움 히어로즈가 폭넓은 외야 수비 범위를 자랑하는 외야수 김호령(34)을 영입했다. 키움 구단은 20일 자유계약선수(FA) 김호령과 계약 기간 4년에 계약금 15억원, 연봉 20억원, 옵션 20억",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "키움, FA 외야수 김호령 영입…4년 55억 원",
+   "url": "https://www.yna.co.kr/view/MYH20261220007200038",
+   "source": "연합뉴스",
+   "kind": "기사",
+   "published": "2026-12-20T00:25+09:00",
+   "summary": "KIA에서만 12시즌을 뛴 김호령은 올 시즌 141경기에서 타율 2할 6푼 7리·13홈런을 기록했으며, 폭넓은 수비 범위로 외야 안정감을 더해줄 자원으로 꼽힙니다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
   {
    "title": "구자욱은 자발적으로 이적한게 아니다.",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19599169",
@@ -25,6 +384,23 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "'17일 연락→19일 사인' 고작 이틀 만에 '큠호령' 어떻게 가능했나? \"계약 조건 두고 줄다리기 안 했다\"",
+   "url": "https://www.mt.co.kr/sports/2026/12/20/202612201058776669O",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-19T23:12+09:00",
+   "summary": "[OSEN=조은혜 기자] 프로야구 키움 히어로즈가 FA 외야수 김호령을 영입했다. 구단 내부적으로 영입을 결정한 뒤 계약까지 걸린 시간은 단 이틀. 빠른 결단만큼이나 김호령의 마음을 사로잡기 위한 키움의 정성도 남달랐다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
    ]
   },
   {
@@ -60,6 +436,40 @@
    "teams": [
     "LG",
     "삼성"
+   ]
+  },
+  {
+   "title": "키움, 이렇게까지 김호령에 진심이었나···‘구단 최대 규모’ 4년 55억 원, 첫 대면 협상 다음날 계약서 사인",
+   "url": "https://sports.khan.co.kr/article/202612201051003",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-19T21:51+09:00",
+   "summary": "키움이 외야수 김호령(34)과 자유계약선수(FA) 계약을 체결했다. 선수들의 몸값이 치솟은 올해 스토브리그에서 키움이 경쟁에 뒤처지리라는 예상이 있었으나, 키움은 최대 55억 원을 투자하며 김호령을 데려왔다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
+   "title": "'4년 55억' 떠나는 김호령이 KIA 팬들에게 \"힘들 때도 응원 덕에 꾸준히 야구 할 수 있었습니다\" [인터뷰]",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025928",
+   "source": "SPOTV NEWS",
+   "kind": "기사",
+   "published": "2026-12-19T21:45+09:00",
+   "summary": "[스포티비뉴스=박승환 기자] 거절할 수 없는 규모의 제안이 들어왔고, 김호령(키움 히어로즈)의 마음을 사로잡았다. 하지만 떠나는 상황에서도 KIA 타이거즈 팬들을 향한 고마운 마음은 빼놓지 않았다. 키움은 20일 \"외야수 김호령과 계약기간 4년, 총액",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
    ]
   },
   {
@@ -1196,22 +1606,6 @@
    ],
    "teams": [
     "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "AAV 50억으로 원태인 샀다고 조롱하는 망천갤",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19595237",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-18T12:33+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-18T17:58+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
     "삼성"
    ]
   },
@@ -2542,6 +2936,23 @@
    "collected": "2026-12-17T18:18+09:00",
    "players": [],
    "teams": []
+  },
+  {
+   "title": "‘임정우·윤지웅’ 성공 사례는 투수뿐, LG 그러면 이번에도? ‘100억 FA’ 홍창기 보상선수 누구일까, 역시 마운드 보강이 답일까",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553790396",
+   "source": "스포탈코리아",
+   "kind": "기사",
+   "published": "2026-12-16T18:52+09:00",
+   "summary": "KIA는 지난 10일 홍창기와 4년 총액 100억 원에 FA 계약을 체결했다고 알렸다. 이후 12일 계약이 KBO에 정식으로 공시됐고, LG는 A등급인 홍창기가 이적하면서 KIA로부터 보상금과 함께 보상선수를 선택할 권리를 얻었다.",
+   "via": "bing_news",
+   "collected": "2026-12-20T14:44+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
+   ]
   },
   {
    "title": "홍창기 떠나보낸 LG, 또 보상선수로 투수 선택할까",
@@ -12869,402 +13280,6 @@
    "players": [
     "원태인",
     "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인 4년뒤에 잡을라면 최소 200억 부터네 ㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19519204",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T06:15+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "홍창기 6년 100억 박동원 4년 80억 비다년fa 거절했었다네",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19519194",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T06:10+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "박동원",
-    "홍창기"
-   ],
-   "teams": [
-    "LG"
-   ]
-  },
-  {
-   "title": "KIA, 김태군과 3년 총액 25억원 FA 계약…전상현은 56억원 비FA 계약",
-   "url": "https://www.sisunnews.co.kr/news/articleView.html?idxno=251204",
-   "source": "시선뉴스",
-   "kind": "기사",
-   "published": "2026-12-07T06:00+09:00",
-   "summary": "프로야구 KIA 타이거즈가 포수 김태군(37)과 3년 총액 25억 원의 자유계약선수(FA) 계약을 체결했다. 투수 전상현(30)과도 4년 총액 56억 원의 비FA 다년 계약을 맺으며 구단 역대 최고액을 경신했다.KIA는 7일 광주-기아 챔피언스필드에서",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "김태군"
-   ],
-   "teams": [
-    "KIA"
-   ]
-  },
-  {
-   "title": "작은 바람 원태인 인스타 재계약에 채수빈이 좋아요",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19519129",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T05:44+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "KIA 김태군 3년 총액 25억원 계약…FA 안방 잔류",
-   "url": "https://news.jkn.co.kr/post/1149890",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-07T05:10+09:00",
-   "summary": "KIA 타이거즈가 자유계약선수 포수 김태군과 3년 총액 25억 원에 계약했다. 안정적인 수비와 리드 능력을 갖춘 김태군은 이번 계약으로 팀의 통합 우승을 이끈 경험을 살려 앞으로도 안방 전력을 책임질 예정이다.",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "김태군"
-   ],
-   "teams": [
-    "KIA"
-   ]
-  },
-  {
-   "title": "'아!' 결국 역대급 FA '패닉 바이' 쏟아지나→'308억·195억 과열된 시장' 또 다른 초대박 주인공 예고",
-   "url": "https://www.mt.co.kr/sports/2026/12/07/2026120619111740795",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-12-07T05:09+09:00",
-   "summary": "이번 프리에이전트(FA) 시장에서 사실상 S급 자원으로 분류됐던 구자욱(33)과 원태인(26)의 최종 행선지가 정해졌다. 이제 다음 '초대박' 주인공은 누가 될 것인가 먼저 구자욱은 계약기간 8년, 총액 308억 원(계약금 150억 원, 연봉 129억",
-   "via": "bing_news",
-   "collected": "2026-12-11T05:21+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "다년때 구원 둘다 1차 삐진것 맞음 구자욱 fa때 1차제안 삐지고",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19518912",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T04:42+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "이번 fa사건은 둘다 잘못한것임 구자욱 프런트",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19518900",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T04:37+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "KIA, 김태군과 3년 총액 25억 원 FA 계약",
-   "url": "https://kjmbc.co.kr/NewsArticle/1549093",
-   "source": "광주문화방송",
-   "kind": "기사",
-   "published": "2026-12-07T04:37+09:00",
-   "summary": "KIA 타이거즈가 베테랑 포수 김태군과 계약 기간 3년에 총액 25억 원의 FA 계약을 체결했습니다.지난 2008년 LG에서 프로에 데뷔한 김태군은 NC와 삼성을 거쳐 2023년 KIA에 합류했으며, 올 시즌 88경기에 출전해 ...",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "김태군"
-   ],
-   "teams": [
-    "KIA",
-    "LG",
-    "NC",
-    "삼성"
-   ]
-  },
-  {
-   "title": "이게 되네… 구자욱 떠나보낸 삼성, 놀랍게도 ‘이 선수’ 재영입 성공했다",
-   "url": "https://www.wikitree.co.kr/articles/1181123",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-07T04:35+09:00",
-   "summary": "단기 계약이었지만 오러클린은 선발진의 빈자리를 꾸준히 메웠다. 2026시즌 17경기에 선발로 나와 5승 5패, 평균자책점 4.86을 기록했다. 삼성은 전반기에 순위 1위까지 올랐고, 구단은 그가 여기에 힘을 보탰다고 평가했다.",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "불붙은 FA시장…다음은 ‘출루왕 출신’ 홍창기",
-   "url": "https://www.sedaily.com/article/20123677",
-   "source": "서울경제",
-   "kind": "기사",
-   "published": "2026-12-07T04:26+09:00",
-   "summary": "남은 FA 자원들 중 가장 큰 관심을 받는 선수는 홍창기다. 당초 홍창기의 이번 FA 시장 전망은 어두웠다. 2025년 부상으로 51경기 출전에 그치며 연봉이 6억 5000만 원에서 5억 2000만 원으로 삭감됐던 홍창기는 올해 ‘예비 FA 프리미엄’",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "LG"
-   ]
-  },
-  {
-   "title": "[공식] ‘마무리 다음은 포수!’ KIA, 김태군과 3년 총액 25억원 FA 계약…“잔류 최우선으로 생각”",
-   "url": "https://www.sportsseoul.com/news/read/1654855",
-   "source": "스포츠서울",
-   "kind": "기사",
-   "published": "2026-12-07T03:49+09:00",
-   "summary": "[스포츠서울 | 김동영 기자] KIA가 전상현(30) 비(非)프리에이전트(FA) 다년계약에 이어 FA 계약도 한 건 마쳤다. 김태군(37)을 잡았다. KIA는 \"7일 오후 광주-기아 챔피언스 필드에서 김태군과 계약 기간 3년에 계약금 10억원 포함 총",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "김태군"
-   ],
-   "teams": [
-    "KIA"
-   ]
-  },
-  {
-   "title": "'308억 FA' 핼쑥해진 구자욱 \"비판도 날 너무 사랑해 주셨기에…\"",
-   "url": "https://www.news1.kr/sports/baseball/6378448",
-   "source": "뉴스1",
-   "kind": "기사",
-   "published": "2026-12-07T03:40+09:00",
-   "summary": "SSG와 '308억원'에 FA 계약…일구상 최고타자상 수상\"비난과 조롱 얼마든지 받아들일 수 있어…잘해야 한다는 생각뿐\" SSG 랜더스와 308억 원이라는 초대형 프리에이전트(FA) 계약을 맺은 뒤 첫 공식 석상에서 만난 구자욱은 이전보다 핼쑥해져 있",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "오늘 전병우 계약 뜨냐",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19518529",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T03:15+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T07:59+09:00",
-   "players": [
-    "전병우"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "초대형 계약 구자욱... FA 계절 야구팬의 마음사용법",
-   "url": "https://www.msn.com/ko-kr/sports/football/%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%84%EC%95%BD-%EA%B5%AC%EC%9E%90%EC%9A%B1-fa-%EA%B3%84%EC%A0%88-%EC%95%BC%EA%B5%AC%ED%8C%AC%EC%9D%98-%EB%A7%88%EC%9D%8C%EC%82%AC%EC%9A%A9%EB%B2%95/ar-AA2iZCuc",
-   "source": "오마이스타 on MSN",
-   "kind": "기사",
-   "published": "2026-12-07T02:48+09:00",
-   "summary": "FA(자유계약선수) 명단이 발표되고 이런저런 전망과 소식들이 전해지기 시작하면, 야구팬들도 손에서 일이 겉도는 시간을 보내게 된다. 어쩌면 늘 걸림돌이 되어 거슬리던 어느 팀의 어느 선수가 우리 팀으로 건너와 두 배의 기쁨이 될 수도 있다는 ...",
-   "via": "bing_news",
-   "collected": "2026-12-07T13:11+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "KIA, 전상현과 4년 56억 원 계약…구단 비FA 최고액",
-   "url": "https://kjmbc.co.kr/NewsArticle/1549074",
-   "source": "광주문화방송",
-   "kind": "기사",
-   "published": "2026-12-07T02:41+09:00",
-   "summary": "KIA 타이거즈가 불펜의 핵심 투수인 전상현과 4년, 총액 56억 원에 다년 계약을 체결했습니다.계약 조건은 연봉 52억 원과 인센티브 4억 원으로, 지난 2023년 김태군에 이어 구단 역대 두 번째 비FA 다년 계약이자 ...",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "김태군"
-   ],
-   "teams": [
-    "KIA"
-   ]
-  },
-  {
-   "title": "SSG 구자욱 첫 공식석상에서 울컥…박진만 감독의 따뜻한 한마디 “고생했고 고맙다”[지형준의 Behind]",
-   "url": "https://www.koreadaily.com/article/20261207013211925",
-   "source": "미주중앙일보",
-   "kind": "기사",
-   "published": "2026-12-07T02:31+09:00",
-   "summary": "비록 유니폼은 갈아입었지만 옛 스승과 단장의 따뜻한 축하와 격려에 구자욱은 울컥했다. SSG 랜더스로 이적한 구자욱이 7일 서울 강남구 청담동 리베라호텔에서 열린 2026 뉴트리디데이 일구상 시상식에 참석해 최고 ...",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "'계약금만 둘이 250억' 구자욱·원태인 계약 끝났다…홍창기·김호령의 시간 오나→대어 놓친 팀들, 준척급 FA에 눈 돌릴까",
-   "url": "https://www.xportsnews.com/article/2226654",
-   "source": "엑스포츠뉴스",
-   "kind": "기사",
-   "published": "2026-12-07T02:20+09:00",
-   "summary": "(엑스포츠뉴스 김지수 기자) 드디어 '구·원'의 시간이 끝났다. 스토브리그를 뜨겁게 달궜던 최대어 두 명의 거취가 결정된 가운데 준척급 선수들의 계약도 속도를 낼 가능성이 높아졌다.삼성 라이온즈는 지난 6일 내부 FA였던 투수 원태인과 계약기간 4년,",
-   "via": "bing_news",
-   "collected": "2026-12-08T00:30+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "김호령",
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인 이적썰 ㄷㄷ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517986",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:43+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "쥐)삼성팬 여러분들 구자욱 이적으로 많이 황망하시죠?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517970",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:41+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인 계약 관련 썰 하나 풀고감",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517949",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:38+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "쓱) 원태인이 삼성이 너무 좋았으면 비FA했겠지 병신들아 ㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517929",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:37+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인은 그렇게 돈 안 쓰는 기아가 240억 지름ㅋㅋㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517931",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:37+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인은 낭만이 아니라 목숨값으로 40억을 포기한거지 ㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19517810",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-07T01:25+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-07T01:44+09:00",
-   "players": [
-    "원태인"
    ],
    "teams": [
     "삼성"
