@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T00:32+09:00",
+ "updated": "2026-12-24T05:54+09:00",
  "count": 800,
- "added": 77,
+ "added": 58,
  "naver": false,
  "errors": [],
  "items": [
@@ -99,6 +99,37 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
+   "url": "https://www.yna.co.kr/view/AKR20261223134300007",
+   "source": "연합뉴스",
+   "kind": "기사",
+   "published": "2026-12-23T16:50+09:00",
+   "summary": "(서울=연합뉴스) 프로야구 NC 다이노스는 유격수 김주원과 연봉 252억원, 옵션 58억원을 합쳐 10년간 310억원에 달하는 비 (非) 자유계약선수 (FA) 다년계약을 체결했다고 23일 밝혔다. 2026.12.23 [NC 다이노스 제공. 재판매 및 ",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "1000억원대 FA시장 눈 앞인데...거꾸로 가는 LG",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20261223500186",
+   "source": "서울Pn",
+   "kind": "기사",
+   "published": "2026-12-23T16:49+09:00",
+   "summary": "프로야구 FA 시장이 15명 계약, 총액 998억원으로 1000억원대 진입을 앞뒀다. 그러나 LG는 외부 영입에 소극적이었고 홍창기와 박동원을 떠나보냈다. 염경엽 감독은 스프링캠프까지 경쟁을 지켜본 뒤 다음 시즌 구상을 정할 예정이다.",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "LG"
    ]
   },
   {
@@ -357,6 +388,23 @@
    ]
   },
   {
+   "title": "구자욱 넘은 김주원",
+   "url": "https://www.kmib.co.kr/article/20261223502017",
+   "source": "국민일보",
+   "kind": "기사",
+   "published": "2026-12-23T12:03+09:00",
+   "summary": "프로야구가 44년 역사상 최고의 ‘쩐의 전쟁’ 시대를 맞았다. NC 다이노스가 유격수 김주원(24)에게 310억원을 투자하며 종전 역대 최고 계약 규모를 20일 만에 경신했다. 초대형 계약 경쟁이 이어지는 가운데 자유계약선수(FA) 시장도 누적액 최고",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "NC",
+    "삼성"
+   ]
+  },
+  {
    "title": "원태인 영입 실패→김주원 다년계약? 순서가 달랐다 \"10월부터 협의, 오해 없게 해주셨다\"",
    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026445",
    "source": "SPOTV NEWS",
@@ -476,6 +524,25 @@
    ]
   },
   {
+   "title": "구자욱·홍창기·박동원… 연이은 충격 FA, 프로야구 판도 흔들까",
+   "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=897465",
+   "source": "한스경제",
+   "kind": "기사",
+   "published": "2026-12-23T09:30+09:00",
+   "summary": "| 서울=한스경제 신희재 기자 | 프로야구가 비시즌 자유계약선수(FA) 시장에서 연이은 대형 이적으로 팬들의 관심을 한 몸에 받고 있다. KBO리그를 대표하는 스타들이 수십, 수백억원대 계약으로 팀을 옮기는 사례가 속출해 새 시즌 판도에도 큰 변화가 ",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [
+    "구자욱",
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "LG",
+    "삼성"
+   ]
+  },
+  {
    "title": "원태인 1년에 50억 받는데",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19605700",
    "source": "디시 삼성 갤러리",
@@ -489,20 +556,6 @@
    ],
    "teams": [
     "삼성"
-   ]
-  },
-  {
-   "title": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=735262",
-   "source": "경북도민일보",
-   "kind": "기사",
-   "published": "2026-12-23T09:23+09:00",
-   "summary": "한화는 올해 2월 노시환과 11년간 총액 307억원이라는 역대 FA와 비FA를 통틀어 최대 규모의 다년 계약을 발표하면서 노시환이 2026시즌 후 포스팅시스템을 거쳐 미국프로야구 메이저리그 (MLB)에 도전할 수 있도록 보장했다.",
-   "via": "bing_news",
-   "collected": "2026-12-24T00:32+09:00",
-   "players": [],
-   "teams": [
-    "한화"
    ]
   },
   {
@@ -849,23 +902,6 @@
    ]
   },
   {
-   "title": "1000억원대 FA시장 눈 앞인데...거꾸로 가는 LG",
-   "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/23/20261223500186",
-   "source": "서울신문",
-   "kind": "기사",
-   "published": "2026-12-23T02:49+09:00",
-   "summary": "프로야구 FA 시장이 15명 계약, 총액 998억원으로 1000억원대 진입을 앞뒀다. 그러나 LG는 외부 영입에 소극적이었고 홍창기와 박동원을 떠나보냈다. 염경엽 감독은 스프링캠프까지 경쟁을 지켜본 뒤 다음 시즌 구상을 정할 예정이다.",
-   "via": "bing_news",
-   "collected": "2026-12-23T16:53+09:00",
-   "players": [
-    "박동원",
-    "홍창기"
-   ],
-   "teams": [
-    "LG"
-   ]
-  },
-  {
    "title": "'원태인 영입전 참패→310억 쾌척' 역대 최고액 썼으나 보강은 없다…돌파구 어떻게 찾을까",
    "url": "https://www.sportschosun.com/baseball/2026-12-23/202612230100137060010218",
    "source": "스포츠조선",
@@ -1037,25 +1073,6 @@
     "구자욱"
    ],
    "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱·홍창기·박동원… 연이은 충격 FA, 프로야구 판도 흔들까",
-   "url": "https://www.msn.com/ko-kr/sports/basketball/%EA%B5%AC%EC%9E%90%EC%9A%B1-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EB%B0%95%EB%8F%99%EC%9B%90-%EC%97%B0%EC%9D%B4%EC%9D%80-%EC%B6%A9%EA%B2%A9-fa-%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-%ED%8C%90%EB%8F%84-%ED%9D%94%EB%93%A4%EA%B9%8C/ar-AA2k9tgj",
-   "source": "한스경제 on MSN",
-   "kind": "기사",
-   "published": "2026-12-23T00:30+09:00",
-   "summary": "| 서울=한스경제 신희재 기자 | 프로야구가 비시즌 자유계약선수(FA) 시장에서 연이은 대형 이적으로 팬들의 관심을 한 몸에 받고 있다. KBO리그를 대표하는 스타들이 수십, 수백억원대 계약으로 팀을 옮기는 사례가 속출해 새 시즌 판도에도 큰 변화가 ",
-   "via": "bing_news",
-   "collected": "2026-12-24T00:32+09:00",
-   "players": [
-    "구자욱",
-    "박동원",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
     "삼성"
    ]
   },
@@ -2171,6 +2188,23 @@
    ]
   },
   {
+   "title": "FA 박동원, '한 지붕 두 가족' 두산행…4년 최대 50억원",
+   "url": "https://www.sidae.com/article/2026122117104385220",
+   "source": "sidae",
+   "kind": "기사",
+   "published": "2026-12-21T18:21+09:00",
+   "summary": "프로야구 두산 베어스가 자유계약선수(FA) 포수 박동원(36)을 데려왔다. 잠실구장을 함께 사용하는 LG트윈스의 주전 포수가 '한 지붕 라이벌'로 유니폼을 바꿔 입었다. 두산은 21일 계약 기간 4년, 최대 50억원에 박동원과 FA 계약을 했다고 발표",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
    "title": "저 기사 구라아니면 구자욱이 122억 페이컷해야됐단건데 무리아니냐",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19602964",
    "source": "디시 삼성 갤러리",
@@ -2664,23 +2698,6 @@
    "teams": [
     "KIA",
     "LG"
-   ]
-  },
-  {
-   "title": "FA 박동원, '한 지붕 두 가족' 두산행…4년 최대 50억원",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/fa-%EB%B0%95%EB%8F%99%EC%9B%90-%ED%95%9C-%EC%A7%80%EB%B6%95-%EB%91%90-%EA%B0%80%EC%A1%B1-%EB%91%90%EC%82%B0%ED%96%89-4%EB%85%84-%EC%B5%9C%EB%8C%80-50%EC%96%B5%EC%9B%90/ar-AA2k2gvm",
-   "source": "시대신문 on MSN",
-   "kind": "기사",
-   "published": "2026-12-21T09:21+09:00",
-   "summary": "프로야구 두산 베어스가 자유계약선수(FA) 포수 박동원(36)을 데려왔다. 잠실구장을 함께 사용하는 LG트윈스의 주전 포수가 '한 지붕 라이벌'로 유니폼을 바꿔 입었다.두산은 21일 계약 기간 4년, 최대 50억원에 박동원과 FA 계약을 했다고 발표했",
-   "via": "bing_news",
-   "collected": "2026-12-21T18:46+09:00",
-   "players": [
-    "박동원"
-   ],
-   "teams": [
-    "LG",
-    "두산"
    ]
   },
   {
@@ -10400,6 +10417,25 @@
    "teams": []
   },
   {
+   "title": "‘내부 정리 완료’ 삼성, 그래서 외부 FA는?…“지금은 외국인 선수가 먼저” [SS시선집중]",
+   "url": "https://www.sportsseoul.com/news/read/1656170",
+   "source": "스포츠서울",
+   "kind": "기사",
+   "published": "2026-12-13T11:37+09:00",
+   "summary": "[스포츠서울 | 김동영 기자] \"지금은 외국인 선수가 먼저다.\" 삼성의 내부 프리에이전트(FA) 정리가 다 끝났다. 구자욱(33)은 SSG로 갔다. 대신 원태인(26)을 잡았고, 전병우(34)도 눌러 앉혔다. 이제 외국인 선수 쪽이 급하다. 외부 FA",
+   "via": "bing_news",
+   "collected": "2026-12-24T05:54+09:00",
+   "players": [
+    "원태인",
+    "전병우",
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
    "title": "구자욱, SSG와 8년 308억 FA 계약…계약금 150억에 옵션 29억 더한 구조",
    "url": "https://www.wikitree.co.kr/articles/1182795",
    "source": "위키트리",
@@ -13393,42 +13429,6 @@
    ],
    "teams": [
     "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "쓱)원태인계약 홍창기랑 동급이라는데??",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19561032",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-10T12:40+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-10T13:44+09:00",
-   "players": [
-    "원태인",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "홍창기 100억 보니까 30억 포기한 전병우 고맙네",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19561018",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-10T12:38+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-10T13:44+09:00",
-   "players": [
-    "전병우",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
     "삼성"
    ]
   }
