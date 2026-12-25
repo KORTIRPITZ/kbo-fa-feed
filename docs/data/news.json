@@ -1,10 +1,63 @@
 {
- "updated": "2026-12-25T09:48+09:00",
+ "updated": "2026-12-25T16:08+09:00",
  "count": 800,
- "added": 51,
+ "added": 50,
  "naver": false,
- "errors": [],
+ "errors": [
+  "bing \"구자욱\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"김민수\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"박동원\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"양의지\" FA: not well-formed (invalid token): line 1, column 41"
+ ],
  "items": [
+  {
+   "title": "원태인이 퐈시장 열리자마자 4160 역오퍼했다며",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609638",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-25T15:02+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱이 억울하게 욕 먹었다는 증거",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609531",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-25T13:14+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "구자욱 8년 310억 제시햇으면 쓱에서 350억 질러서 어차피못먹음",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609467",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-25T11:51+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
   {
    "title": "김주원 1년 30억, 구자욱 1년 40억, 원태인 1년 50억",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609366",
@@ -19,6 +72,51 @@
     "구자욱"
    ],
    "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "첫 FA 때는 미아 신세였는데… 36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
+   "url": "https://www.msn.com/ko-kr/news/news/%EC%B2%AB-fa-%EB%95%8C%EB%8A%94-%EB%AF%B8%EC%95%84-%EC%8B%A0%EC%84%B8%EC%98%80%EB%8A%94%EB%8D%B0-36%EC%84%B8-%EC%99%B8%EC%95%BC%EC%88%98-2%EB%B2%88%EC%A7%B8-fa%EB%8F%84-%EC%89%BD%EC%A7%80-%EC%95%8A%EB%84%A4-%ED%8C%80-%ED%9B%84%EB%B0%B0%EB%8A%94-310%EC%96%B5-%EC%B4%88%EB%8C%80%EB%B0%95/ar-AA2khU9I",
+   "source": "OSEN on MSN",
+   "kind": "기사",
+   "published": "2026-12-25T04:41+09:00",
+   "summary": "지금까지무려 '998억'이 쏟아진 프로야구 FA 시장에 아직 미계약자 7명이 남아 있다.구자욱(SSG, 8년 308억 원), 원태인(삼성, 4년 195억 원),홍창기(KIA, 4년 100억 원), 박동원(두산, 4년 50억 원) 등이 대박 계약을 터뜨",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "두산",
+    "삼성"
+   ]
+  },
+  {
+   "title": "'오피셜' 언제 뜨나, 308억 신기록에 '사인&트레이드'까지 나왔는데…FA 7명 아직 크리스마스 선물 없다",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%98%A4%ED%94%BC%EC%85%9C-%EC%96%B8%EC%A0%9C-%EB%9C%A8%EB%82%98-308%EC%96%B5-%EC%8B%A0%EA%B8%B0%EB%A1%9D%EC%97%90-%EC%82%AC%EC%9D%B8-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%EA%B9%8C%EC%A7%80-%EB%82%98%EC%99%94%EB%8A%94%EB%8D%B0-fa-7%EB%AA%85-%EC%95%84%EC%A7%81-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%84%A0%EB%AC%BC-%EC%97%86%EB%8B%A4/ar-AA2kiFry",
+   "source": "SPOTV NEWS on MSN",
+   "kind": "기사",
+   "published": "2026-12-25T02:00+09:00",
+   "summary": "개장 후 비교적 더디게 진행됐던 FA 시장은 구자욱의 SSG 랜더스 이적을 계기로 잠시 활기를 띠었다. LG 트윈스에서 최근 네 시즌 동안 두 번의 우승을 이끌었던 홍창기와 박동원은 각각 KIA 타이거즈와 두산 베어스로 떠났다.",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "구자욱",
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "두산",
     "삼성"
    ]
   },
@@ -63,6 +161,48 @@
     "KT",
     "LG",
     "두산"
+   ]
+  },
+  {
+   "title": "김호령 55억에 키움 이적…대졸 외야수들 FA 계약",
+   "url": "https://news.jkn.co.kr/post/1194820",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-25T00:19+09:00",
+   "summary": "외야수 김호령이 키움 히어로즈와 4년 총액 55억 원에 계약하며 이적했다. 이번 FA 시장에서는 고교 졸업 당시 지명받지 못했던 홍창기, 최지훈 등 대졸 출신 외야수들이 잇따라 대형 계약을 맺으며 활약상을 증명했다.",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "김호령",
+    "홍창기",
+    "최지훈"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "키움"
+   ]
+  },
+  {
+   "title": "김호령 키움 이적…4년 55억원에 FA 계약 체결",
+   "url": "https://news.jkn.co.kr/post/1194736",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-24T23:51+09:00",
+   "summary": "외야수 김호령이 키움 히어로즈와 4년 총액 55억 원에 자유계약선수 계약을 체결했다. 이번 FA 시장에서는 고교 졸업 당시 지명을 받지 못했으나 대학 진학 후 기량을 연마해 리그 정상급 선수로 성장한 김호령, 홍창기, 최지훈의 대형 계약이 이어졌다.",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "김호령",
+    "홍창기",
+    "최지훈"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "키움"
    ]
   },
   {
@@ -277,6 +417,23 @@
    ]
   },
   {
+   "title": "100억 FA 홍창기, 유니폼은 KIA·롤모델은 박해민…새 등번호 17번",
+   "url": "https://www.sportsseoul.com/news/read/1658548",
+   "source": "스포츠서울",
+   "kind": "기사",
+   "published": "2026-12-24T12:12+09:00",
+   "summary": "[스포츠서울 | 정동석 기자] 11년간 몸담았던 LG 트윈스를 떠나 KIA 타이거즈로 이적한 홍창기가 새 팀에서 등번호 17번을 선택한 이유를 밝혔다. LG에서 함께 뛰었던 선배 박해민의 헌신적인 플레이와 팀을 대하는 자세를 본받고 싶다는 뜻에서다. ",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
+   ]
+  },
+  {
    "title": "돡) 원태인 > 곽빈 ㅇㅈ합니다 aav10억따리네",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19608379",
    "source": "디시 삼성 갤러리",
@@ -341,6 +498,23 @@
    ]
   },
   {
+   "title": "이주헌·김민식에 김범석까지 다 있긴한데… FA영입은 없다, 험난한 내부 육성 과연 성공할 수 있을까",
+   "url": "https://www.fnnews.com/news/202612240523390995",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-24T11:00+09:00",
+   "summary": "[파이낸셜뉴스] 프로야구 LG 트윈스의 안방에 지각변동이 예고됐다. 지난 4년간 두 차례 통합우승을 이끈 주전 포수 박동원 (36)이 두산 베어스로 둥지를 옮기면서 커다란 공백이 생겼기 때문이다. 박동원은 지난 21일 두산과 계약 기간 4년, 최대 5",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
    "title": "8억에서 310억, 27년 새 38.8배…프로야구 몸값 변천사 [머니볼]",
    "url": "https://www.dailian.co.kr/news/view/1731284/8%EC%96%B5-310%EC%96%B5-27%EB%85%84-%EC%83%88-388%EB%B0%B0%ED%94%84%EB%A1%9C-2026",
    "source": "데일리안",
@@ -352,6 +526,23 @@
    "players": [],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "'100억 FA' 홍창기, 정든 잠실서 눈물…LG 응원가도 두고 간다",
+   "url": "https://www.ajunews.com/view/20261224082447351",
+   "source": "아주경제",
+   "kind": "기사",
+   "published": "2026-12-24T09:28+09:00",
+   "summary": "자유계약선수(FA)로 KIA 타이거즈에 이적한 홍창기가 LG 트윈스 팬들에게 작별 인사를 건네며 눈물을 보였다. 지난 23일 LG 트윈스 유튜브 채널에는 '팬분들께 전하는 인사, GOOD BYE 홍창기'라는 제목의 영상이 게재됐다. 이날 홍창기는 \"똑",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
    ]
   },
   {
@@ -459,23 +650,6 @@
    "collected": "2026-12-24T16:30+09:00",
    "players": [],
    "teams": []
-  },
-  {
-   "title": "100억 FA 홍창기, 유니폼은 KIA·롤모델은 박해민…새 등번호 17번",
-   "url": "https://www.msn.com/ko-kr/news/other/100%EC%96%B5-fa-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EC%9C%A0%EB%8B%88%ED%8F%BC%EC%9D%80-kia-%EB%A1%A4%EB%AA%A8%EB%8D%B8%EC%9D%80-%EB%B0%95%ED%95%B4%EB%AF%BC-%EC%83%88-%EB%93%B1%EB%B2%88%ED%98%B8-17%EB%B2%88/ar-AA2keuqy",
-   "source": "스포츠서울 on MSN",
-   "kind": "기사",
-   "published": "2026-12-24T03:12+09:00",
-   "summary": "[스포츠서울 | 정동석 기자] 11년간 몸담았던 LG 트윈스를 떠나 KIA 타이거즈로 이적한 홍창기가 새 팀에서 등번호 17번을 선택한 이유를 밝혔다. LG에서 함께 뛰었던 선배 박해민의 헌신적인 플레이와 팀을 대하는 자세를 ...",
-   "via": "bing_news",
-   "collected": "2026-12-25T05:38+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
-   ]
   },
   {
    "title": "김주원, NC와 10년 310억 초대형 계약…KBO 몸값 과열 논란",
@@ -615,23 +789,6 @@
    "collected": "2026-12-25T05:38+09:00",
    "players": [],
    "teams": [
-    "두산"
-   ]
-  },
-  {
-   "title": "이주헌·김민식에 김범석까지 다 있긴한데…FA영입은 없다, 험난한 내부 육성 과연 성공할 수 있을까",
-   "url": "https://sports.news.nate.com/view/20261224n08377",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-24T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 스포츠 일반 - 뉴스 : 박동원 두산 이적, 외부 영입 대신 내부 자원 육성 가닥이주헌\\·김민식\\·군필 유망주 대기… '검증된 주전'은 부재목표는 정상 탈환, 안방 불안 길어지면 시즌 중 트레이드 가능성 두산베어스가 21일 FA ",
-   "via": "bing_news",
-   "collected": "2026-12-25T05:38+09:00",
-   "players": [
-    "박동원"
-   ],
-   "teams": [
-    "LG",
     "두산"
    ]
   },
@@ -1917,6 +2074,23 @@
    ]
   },
   {
+   "title": "“응원가 만들어준 진심에 반했다” 호령존 고척돔 이전 완료",
+   "url": "https://sports.khan.co.kr/article/202612222310006",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-23T00:10+09:00",
+   "summary": "키움이 외야수 김호령(34)과 자유계약선수(FA) 계약을 체결했다. 선수들의 몸값이 치솟은 올해 스토브리그에서 키움이 경쟁에 뒤처지리라는 예상이 있었으나, 키움은 최대 55억 원을 투자하며 김호령을 데려왔다.",
+   "via": "bing_news",
+   "collected": "2026-12-25T16:08+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
    "title": "구자욱 120억 념글 갔던거 글 사라짐 시발ㅋㅋㅋㅋㅋ",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19605284",
    "source": "디시 삼성 갤러리",
@@ -2080,22 +2254,6 @@
    "teams": [
     "LG",
     "두산"
-   ]
-  },
-  {
-   "title": "구자욱이 억울하게 욕 먹었다는 증거",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19604554",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-22T16:41+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-22T17:23+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
    ]
   },
   {
@@ -13248,136 +13406,6 @@
    ],
    "teams": [
     "한화"
-   ]
-  },
-  {
-   "title": "[오피셜] '드디어' 한화 FA 계약 공식발표! 2+2년 27억원 박상원 잔류했다…\"팬 여러분 응원 덕분\"",
-   "url": "https://www.sportschosun.com/baseball/2026-12-11/202612110100070480005372",
-   "source": "스포츠조선",
-   "kind": "기사",
-   "published": "2026-12-11T05:04+09:00",
-   "summary": "한화 이글스가 첫 FA 계약 소식을 알렸다. 투수 박상원이 잔류했다. 한화는 11일 'FA 투수 박상원과 계약했다. 계약 규모는 2+2년 등 최대 4년간 계약금 4억원, 연봉 13억, 옵션 10억원 등 총액 27억원'이라고 발표했다.",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "한화이글스, FA 투수 박상원과 2+2년 최대 27억원 규모계약",
-   "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2242023",
-   "source": "충청투데이",
-   "kind": "기사",
-   "published": "2026-12-11T05:01+09:00",
-   "summary": "[충청투데이 권혁조 기자] 한화이글스기 11일 FA 투수 박상원과 계약했다.계약 규모는 2+2년 등 최대 4년간 계약금 4억원, 연봉 13억원, 옵션 10억원 등 총액 27억원이다.박상원은 한화이글스 소속으로 통산 474경기에 나와 21승 19패 21",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "“다시 한화와 계약해 영광” FA 박상원, 독수리 유니폼 계속… 2+2년에 최대 27억 계약",
-   "url": "https://www.sportsworldi.com/newsView/20261211513494",
-   "source": "스포츠월드",
-   "kind": "기사",
-   "published": "2026-12-11T04:49+09:00",
-   "summary": "“다시 한화와 FA 계약을 하게 돼 영광입니다. ” 프로야구 한화가 박상원과 자유계약선수(FA) 도장을 찍었다. 한화는 11일 “박상원과 2+2년 등 최대 4년 간 계약금 4억원, 연봉 13억, 옵션 10억원 등 총액 27억원에 계약했다”고 밝혔다.",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "한화, FA 박상원과 총액 27억 원 계약",
-   "url": "https://www.newsntalk.co.kr/news/articleView.html?idxno=6058",
-   "source": "newsntalk",
-   "kind": "기사",
-   "published": "2026-12-11T04:36+09:00",
-   "summary": "박상원은 \"2017년에 입단해 10년만에 다시 한화이글스와 FA 계약을 하게 돼 큰 영광이다. 저를 지도해주시고 기회를 주신 모든 감독님, 코치님들과 함께 그라운드에서 힘 내 준 동료들 모두에게 감사한 마음\"이라며 \"다시 한화이글스의 유니폼을 입게 된",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "한화, FA 투수 박상원과 최대 4년 27억 원에 계약",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889251",
-   "source": "SBS 뉴스",
-   "kind": "기사",
-   "published": "2026-12-11T04:28+09:00",
-   "summary": "프로야구 한화 이글스가 오늘(11일) 자유계약선수(FA) 시장에 나온 투수 박상원과 계약했습니다. 한화 구단은 계약 기간 2+2년에 계약금 4억 원, 연봉 13억 원, 옵션 10억 원을 합쳐 총액 27억 원에 박상원과 계약했다고 발표했습니다. 2017",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "투수 박상원, 한화와 동행 이어간다…최대 4년 27억 원",
-   "url": "https://m.yonhapnewstv.co.kr/news/AKR20261211172055vLw",
-   "source": "연합뉴스TV",
-   "kind": "기사",
-   "published": "2026-12-11T04:20+09:00",
-   "summary": "한화이글스 투수 박상원이 FA 계약을 맺고 팀에 잔류합니다. 한화는 11일 박상원과 2+2년, 최대 4년간 계약금 4억 원, 연봉 13억 원, 옵션 10억 원 등 총액 27억 원에 계약했다고 발표했습니다. 2017년 2차 3라운드에서 한화의 지명을 받",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "[오피셜] '27억 잭팟' 박상원 한화 남는다! 10년 의리 지켰다, 2+2년 FA 계약 체결 \"불펜 기록 하나씩 경신하고 싶다\"",
-   "url": "https://www.starnewskorea.com/sports/2026/12/11/2026121117052255830",
-   "source": "스타뉴스",
-   "kind": "기사",
-   "published": "2026-12-11T04:12+09:00",
-   "summary": "한화 이글스가 내부 자유계약선수(FA) 박상원(32)을 붙잡았다. 2017년 프로 입단 후 줄곧 한화 유니폼만 입었던 박상원은 최대 4년 27억 원에 계약하며 원클럽맨의 길을 이어가게 됐다. 한화는 11일 \"FA 투수 박상원과 2+2년, 최대 4년간 ",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "100억 FA 홍창기 왔지만 여전히 KIA는 중견수 김호령이 필요하다…다음 주 첫 만남에서 결론 나올까",
-   "url": "https://www.spochoo.com/news/articleView.html?idxno=132920",
-   "source": "스포츠춘추",
-   "kind": "기사",
-   "published": "2026-12-11T03:28+09:00",
-   "summary": "[더게이트]리그 정상급 리드오프 외야수가 합류했지만, 여전히 KIA 타이거즈에는 김호령이 필요하다. FA 시장이 열린 뒤 좀처럼 진전이 없었던 협상이 다음 주 첫 만남에서 바로 결론까지 이어질까. 아니면 의외의 구단으로 이적이 성사될까.KIA는 10일",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "김호령",
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
    ]
   }
  ]
