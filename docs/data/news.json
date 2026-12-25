@@ -1,10 +1,84 @@
 {
- "updated": "2026-12-25T05:38+09:00",
+ "updated": "2026-12-25T09:48+09:00",
  "count": 800,
- "added": 58,
+ "added": 51,
  "naver": false,
  "errors": [],
  "items": [
+  {
+   "title": "김주원 1년 30억, 구자욱 1년 40억, 원태인 1년 50억",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609366",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-25T07:56+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "[FA 머니게임③] 24억서 출발해 1000억까지… 27년의 변화 추이",
+   "url": "https://www.sportsworldi.com/newsView/20261224513984",
+   "source": "스포츠월드",
+   "kind": "기사",
+   "published": "2026-12-25T01:47+09:00",
+   "summary": "상상조차 힘들었던 규모다. 프로야구 자유계약(FA) 시장의 판이 27년 만에 1000억원을 바라볼 만큼 커졌다. KBO리그는 선수에게 자유로운 계약 권리를, 구단에 부족한 포지션을 보강할 기회를 주기 위해 1999년 FA 제도를 도입해 2000시즌부터",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "[FA 머니게임②] 잡아도 고민, 놓치면 위기…구단들의 복잡해진 셈법",
+   "url": "https://www.sportsworldi.com/newsView/20261224514866",
+   "source": "스포츠월드",
+   "kind": "기사",
+   "published": "2026-12-25T01:47+09:00",
+   "summary": "달아오른 시장, 프로야구 스토브리그 판도가 바뀌고 있다. 과거와는 단위 자체가 바뀌었다. 1000억원대 시대를 눈앞에 두고 있다. 연이어 들려오는 대형계약에 눈높이도 훌쩍 높아졌다. 어느 정도 검증된 자원을 수혈하기 위해선 웬만한 총알로는 어렵다. 엄",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "[핌 포커스] 박찬호 이어 배정대·박동원 품은 두산, 내년엔 대권 노리나",
+   "url": "https://www.newspim.com/news/view/20261224000009",
+   "source": "뉴스핌",
+   "kind": "기사",
+   "published": "2026-12-25T01:00+09:00",
+   "summary": "[서울=뉴스핌] 유다연 기자=이번 스토브리그에서도 FA 시장의 큰손으로 떠오른 두산이 다음 시즌 더 높은 곳을 노린다.두산은 지난 21일 오전 KT와의 사인 앤드 트레이드로 배정대를 영입한 데 이어 오후 박동원과 계약했다.[서울=뉴스핌] 유다연 기자=",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [
+    "배정대",
+    "박동원"
+   ],
+   "teams": [
+    "KT",
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "\"310억, 쪼개보면 안 비싸다\"… NC 단장이 밝힌 김주원 역대 최고액 비화, 그리고 FA 철수 선언",
+   "url": "https://www.fnnews.com/news/202612240639449251",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-24T20:00+09:00",
+   "summary": "[파이낸셜뉴스] 프로야구 NC 다이노스가 주전 유격수 김주원에게 10년 최대 310억 원이라는 KBO리그 역대 최고액 계약을 안긴 배경을 직접 설명했다. 구단은 310억 원이라는 총액이 최근 치솟은 시장가를 고려할 때 결코 무리한 투자가 아니며, 프랜",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
   {
    "title": "근데 원태인이 연봉 50억 받을 실력임??",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19608995",
@@ -19,6 +93,27 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
+   "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
+   "source": "스포츠동아",
+   "kind": "기사",
+   "published": "2026-12-24T17:39+09:00",
+   "summary": "[스포츠동아 박정현 기자] 오랜 기다림 끝에 자신의 가치를 증명했다. 고등학교 졸업 이후 프로 구단의 선택을 받지 못한 김호령(34·키움 히어로즈), 홍창기(33·KIA 타이거즈), 최지훈(29·SSG 랜더스) 등이 2027년 프리에이전트(FA) 시장",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [
+    "김호령",
+    "홍창기",
+    "최지훈"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "키움"
    ]
   },
   {
@@ -51,25 +146,6 @@
    ],
    "teams": [
     "삼성"
-   ]
-  },
-  {
-   "title": "[핌 포커스] 박찬호 이어 배정대·박동원 품은 두산, 내년엔 대권 노리나",
-   "url": "https://m.newspim.com/news/view/20261224000009",
-   "source": "뉴스핌",
-   "kind": "기사",
-   "published": "2026-12-24T16:10+09:00",
-   "summary": "[서울=뉴스핌] 유다연 기자=이번 스토브리그에서도 FA 시장의 큰손으로 떠오른 두산이 다음 시즌 더 높은 곳을 노린다.두산은 지난 21일 오전 KT와의 사인 앤드 트레이드로 배정대를 영입한 데 이어 오후 박동원과 계약했다.[서울=뉴스핌] 유다연 기자=",
-   "via": "bing_news",
-   "collected": "2026-12-25T05:38+09:00",
-   "players": [
-    "배정대",
-    "박동원"
-   ],
-   "teams": [
-    "KT",
-    "LG",
-    "두산"
    ]
   },
   {
@@ -1362,6 +1438,23 @@
     "KIA",
     "LG",
     "두산"
+   ]
+  },
+  {
+   "title": "NC, 김주원과 10년 최대 310억 원에 비FA 다년계약…구자욱 넘어 역대 최대 규모",
+   "url": "https://www.msn.com/ko-kr/news/news/nc-%EA%B9%80%EC%A3%BC%EC%9B%90%EA%B3%BC-10%EB%85%84-%EC%B5%9C%EB%8C%80-310%EC%96%B5-%EC%9B%90%EC%97%90-%EB%B9%84fa-%EB%8B%A4%EB%85%84%EA%B3%84%EC%95%BD-%EA%B5%AC%EC%9E%90%EC%9A%B1-%EB%84%98%EC%96%B4-%EC%97%AD%EB%8C%80-%EC%B5%9C%EB%8C%80-%EA%B7%9C%EB%AA%A8/ar-AA2kaXk4",
+   "source": "스포츠동아 on MSN",
+   "kind": "기사",
+   "published": "2026-12-23T06:51+09:00",
+   "summary": "[스포츠동아 김현세 기자] NC 다이노스가 주전 유격수 김주원(24)과 비(非)FA 다년계약을 체결했다.NC는 23일 “김주원과 계약 기간 10년, 최대 310억 원(연봉 252억 원·옵션 58억 원)에 비FA 다년계약을 체결했다”고 발표했다. 해당 ",
+   "via": "bing_news",
+   "collected": "2026-12-25T09:48+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "NC",
+    "삼성"
    ]
   },
   {
@@ -13280,100 +13373,6 @@
    "collected": "2026-12-11T19:30+09:00",
    "players": [
     "김호령",
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
-   ]
-  },
-  {
-   "title": "'SSG 잔류' 주장 오태곤, 이웃사랑 성금 5000만원 쾌척",
-   "url": "https://www.msn.com/ko-kr/news/other/ssg-%EC%9E%94%EB%A5%98-%EC%A3%BC%EC%9E%A5-%EC%98%A4%ED%83%9C%EA%B3%A4-%EC%9D%B4%EC%9B%83%EC%82%AC%EB%9E%91-%EC%84%B1%EA%B8%88-5000%EB%A7%8C%EC%9B%90-%EC%BE%8C%EC%B2%99/ar-AA2jjFuj",
-   "source": "일간스포츠 on MSN",
-   "kind": "기사",
-   "published": "2026-12-11T03:22+09:00",
-   "summary": "2026 SSG 랜더스에서 주장을 맡은 오태곤이 인천사회복지공동모금회에 이웃사랑 성금 5000만원을 전달했다고 구단이 11일 알렸다. 오태곤은 연말연시 어려운 이웃을 돕기 위한 '희망2027 나눔캠페인'에 참여해 10일 성금을 기탁했다. SSG는 오태",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "오태곤"
-   ],
-   "teams": [
-    "SSG"
-   ]
-  },
-  {
-   "title": "나는 구자욱 이적보고 여기 정떨어져서 키움으로 팀갈한다 수고해라...",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19569241",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T02:36+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T05:21+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성",
-    "키움"
-   ]
-  },
-  {
-   "title": "구자욱 여기서 이적하고 50억 대구 복지관에 기부하면 민심 바뀌냐???",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19569235",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T02:33+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T05:21+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 떠난 삼성, ‘24홈런’ 김재환이냐 ‘외야 세 자리’ 김성욱이냐…5억 원의 셈법",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19569167",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T02:10+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T05:21+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "[A-포커스] 벌써 790억원… KBO FA 시장, 사상 첫 1000억 시대 열리나",
-   "url": "https://www.asportstv.kr/news/articleView.html?idxno=2428",
-   "source": "asportstv",
-   "kind": "기사",
-   "published": "2026-12-11T02:07+09:00",
-   "summary": "[Asports뉴스] 김초희 기자 = 한국 프로야구 자유계약선수 (FA) 시장이 사상 첫 1000억원 시대를 바라보고 있다. 계약을 마친 선수가 전체 FA 승인 선수의 절반에도 미치지 못했지만 계약 총액은 벌써 역대 세 번째 규모에 도달했다.",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "홈런왕 앞에 ‘출루왕’⋯ 홍창기 품은 KIA",
-   "url": "https://www.kmib.co.kr/article/20261210502218",
-   "source": "국민일보",
-   "kind": "기사",
-   "published": "2026-12-11T02:06+09:00",
-   "summary": "KIA 타이거즈가 ‘출루 기계’ 홍창기를 품었다. 집토끼 단속에 이어 외부 대형 자유계약선수(FA) 계약까지 성사시킨 KIA는 적극적인 전력 보강으로 다음 시즌 ‘윈나우’(Win-now·즉시 우승을 노리는 기조)를 선언했다. KIA는 10일 “홍창기와",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
     "홍창기"
    ],
    "teams": [
