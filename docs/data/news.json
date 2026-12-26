@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-26T05:17+09:00",
+ "updated": "2026-12-26T09:19+09:00",
  "count": 800,
- "added": 35,
+ "added": 34,
  "naver": false,
- "errors": [
-  "bing \"김민수\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"최지훈\" FA: not well-formed (invalid token): line 1, column 41"
- ],
+ "errors": [],
  "items": [
+  {
+   "title": "생애 첫 FA 신청→“수원 남고 싶다” 했는데…합의점 찾고도 지지부진, ‘야수 유일’ 창단멤버 기다림 언제까지",
+   "url": "https://www.osen.co.kr/article/G1112927577",
+   "source": "OSEN",
+   "kind": "기사",
+   "published": "2026-12-26T01:01+09:00",
+   "summary": "2026년 정규시즌 1위 KT는 스토브리그 개장과 함께 10구단 최다인 6명이 FA 권리를 행사했다. 투수 김민수 한승혁, 내야수 김상수 오윤석, 외야수 김민혁 배정대가 자유의 몸이 된 상황에서 14일 김상수를 2+1년 최대 18억 원에 붙잡았고, 2",
+   "via": "bing_news",
+   "collected": "2026-12-26T09:19+09:00",
+   "players": [
+    "김민수",
+    "한승혁",
+    "김상수",
+    "오윤석",
+    "김민혁",
+    "배정대"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
   {
    "title": "구자욱 이적에 과몰입하는 새끼들 존나많네",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19609796",
@@ -25,19 +43,22 @@
    ]
   },
   {
-   "title": "생애 첫 FA 신청→\"수원 남고 싶다\" 했는데…합의점 찾고도 지지부진, '야수 유일' 창단멤버 기다림 언제까지",
-   "url": "https://biz.chosun.com/sports/baseball/2026/12/26/GRSDSMBZHFQTIMZQGRRGCNRYGM/",
-   "source": "조선비즈",
+   "title": "양의지·정수빈 자동보호에 최지강 입대까지…박동원 놓친 LG는 '흙 속의 진주' 찾기",
+   "url": "https://www.nocutnews.co.kr/news/6627316",
+   "source": "노컷뉴스",
    "kind": "기사",
-   "published": "2026-12-25T17:11+09:00",
-   "summary": "김민혁 측은 스토브리그 개장 전부터 원소속팀 KT 잔류를 기조로 하는 협상 전략을 세웠다. 그리고 개장 초반 KT 구단과 만나 어느 정도 합의점을 찾았던 것으로 전해졌다. 김민혁 또한 웬만한 금액 차이가 나지 않고서야 수원에서 계속 야구를 하고 싶다는",
+   "published": "2026-12-25T17:00+09:00",
+   "summary": "​​​​​​​​주전 포수 박동원(두산 베어스)을 잠실 라이벌에 내준 LG 트윈스가 해를 넘기기 전 보상선수 지명으로 반격에 나선다. 한국야구위원회(KBO)가 지난 24일 박동원의 자유계약선수(FA) 계약을 승인 공시함에 따라, 두산은 규약상 27일까지",
    "via": "bing_news",
-   "collected": "2026-12-26T05:17+09:00",
+   "collected": "2026-12-26T09:19+09:00",
    "players": [
-    "김민혁"
+    "박동원",
+    "양의지",
+    "정수빈"
    ],
    "teams": [
-    "KT"
+    "LG",
+    "두산"
    ]
   },
   {
@@ -12297,6 +12318,22 @@
    ]
   },
   {
+   "title": "'김재환 거르고 박시후?' ERA 6.17 좌완 택한 삼성…박진만 감독이 직접 밝힌 보상 선수 영입 이유",
+   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EA%B9%80%EC%9E%AC%ED%99%98-%EA%B1%B0%EB%A5%B4%EA%B3%A0-%EB%B0%95%EC%8B%9C%ED%9B%84-era-6-17-%EC%A2%8C%EC%99%84-%ED%83%9D%ED%95%9C-%EC%82%BC%EC%84%B1-%EB%B0%95%EC%A7%84%EB%A7%8C-%EA%B0%90%EB%8F%85%EC%9D%B4-%EC%A7%81%EC%A0%91-%EB%B0%9D%ED%9E%8C-%EB%B3%B4%EC%83%81-%EC%84%A0%EC%88%98-%EC%98%81%EC%9E%85-%EC%9D%B4%EC%9C%A0/ar-AA2joq9I",
+   "source": "MHN스포츠 on MSN",
+   "kind": "기사",
+   "published": "2026-12-12T07:11+09:00",
+   "summary": "백정현 은퇴에 이승현 군 입대까지…좌완 투수 수혈 절실했다 높은 평균자책점보다 2년간 쌓은 풀타임 불펜 경험에 주목 \"제구 나쁜 투수 아니다. 아직 한창 나이, 잘 다듬으면 좋은 결과 낼 것\" (MHN 정철우 기자) 구자욱의 빈자리를 조금이라도 메울 ",
+   "via": "bing_news",
+   "collected": "2026-12-26T09:19+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
    "title": "한화 FA 잔류→끝내 눈물 쏟았다…'10년 원클럽맨' 박상원 \"그때 뽑아주셔서, 정말 감사합니다\"",
    "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1024858",
    "source": "SPOTV NEWS",
@@ -13358,38 +13395,6 @@
    ],
    "teams": [
     "LG"
-   ]
-  },
-  {
-   "title": "FA 투수 박상원, 한화 잔류 '2+2' 최대 27억원 계약",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/fa-%ED%88%AC%EC%88%98-%EB%B0%95%EC%83%81%EC%9B%90-%ED%95%9C%ED%99%94-%EC%9E%94%EB%A5%98-2-2-%EC%B5%9C%EB%8C%80-27%EC%96%B5%EC%9B%90-%EA%B3%84%EC%95%BD/ar-AA2jkvSy",
-   "source": "충청신문 on MSN",
-   "kind": "기사",
-   "published": "2026-12-11T09:24+09:00",
-   "summary": "[충청신문=대전] 최일 기자 = 프로야구 한화이글스가 내부 FA(자유계약선수) 박상원을 잔류시켰다. 한화는 투수 박상원과 최대 4년(2+2년) 간 계약금 4억원에 연봉 13억원, 옵션 10억원 등 총액 27억원 규모의 계약을 맺었다고 11일 발표했다.",
-   "via": "bing_news",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "프로야구 한화, FA 투수 박상원과 최대 4년 27억원에 계약",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-%ED%95%9C%ED%99%94-fa-%ED%88%AC%EC%88%98-%EB%B0%95%EC%83%81%EC%9B%90%EA%B3%BC-%EC%B5%9C%EB%8C%80-4%EB%85%84-27%EC%96%B5%EC%9B%90%EC%97%90-%EA%B3%84%EC%95%BD/ar-AA2jkr54",
-   "source": "연합뉴스 on MSN",
-   "kind": "기사",
-   "published": "2026-12-11T09:10+09:00",
-   "summary": "(서울=연합뉴스) 장현구 기자 = 프로야구 한화 이글스가 11일 자유계약선수(FA) 시장에 나온 투수 박상원과 계약했다. 한화 구단은 계약 기간 2+2년에 계약금 4억원, 연봉 13억원, 옵션 10억원을 합쳐 총액 27억원에 박상원과 계약했다고 발표했",
-   "via": "bing_news",
-   "collected": "2026-12-13T03:59+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
    ]
   }
  ]
