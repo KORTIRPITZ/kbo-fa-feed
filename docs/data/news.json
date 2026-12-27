@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-27T10:42+09:00",
+ "updated": "2026-12-27T16:50+09:00",
  "count": 800,
- "added": 46,
+ "added": 68,
  "naver": false,
  "errors": [],
  "items": [
+  {
+   "title": "프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19611187",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-27T15:23+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG"
+   ]
+  },
+  {
+   "title": "구자욱 차라리 돡으로 갔으면 보상선수라도 빠는건데 ㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19611183",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-27T15:12+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
   {
    "title": "설마 구자욱 계약조건에",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19610968",
@@ -19,6 +51,191 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "‘48억 vs 45억’ 일본 제친 몸값… 실력보다 뛴 KBO 연봉",
+   "url": "https://www.msn.com/ko-kr/sports/basketball/48%EC%96%B5-vs-45%EC%96%B5-%EC%9D%BC%EB%B3%B8-%EC%A0%9C%EC%B9%9C-%EB%AA%B8%EA%B0%92-%EC%8B%A4%EB%A0%A5%EB%B3%B4%EB%8B%A4-%EB%9B%B4-kbo-%EC%97%B0%EB%B4%89/ar-AA2koI3g",
+   "source": "중앙일보 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T08:07+09:00",
+   "summary": "8일 대구 삼성라이온즈파크에서 열린 프로야구 2026 신한 SOL KBO 한국시리즈 5차전 KT 위즈와 삼성 라이온즈의 경기, 삼성 선발 원태인이 5회초 실점 없이 이닝을 마친 뒤 포효하고 있다. 뉴스1 48억7500만원 대 45억5000만원. 삼성 ",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "KT",
+    "삼성"
+   ]
+  },
+  {
+   "title": "LG, '50억에 FA 이적' 박동원 보상선수로 두산 내야수 박지훈 지명",
+   "url": "https://www.msn.com/ko-kr/news/news/lg-50%EC%96%B5%EC%97%90-fa-%EC%9D%B4%EC%A0%81-%EB%B0%95%EB%8F%99%EC%9B%90-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%EB%A1%9C-%EB%91%90%EC%82%B0-%EB%82%B4%EC%95%BC%EC%88%98-%EB%B0%95%EC%A7%80%ED%9B%88-%EC%A7%80%EB%AA%85/ar-AA2koWbL",
+   "source": "미디어펜 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T07:47+09:00",
+   "summary": "LG 트윈스는 FA 이적한 박동원의 보상선수로 유틸리티 내야수 박지훈을 영입했다. 박지훈은 다재다능한 선수로 기대를 모은다.",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "日프로야구 최고 연봉 제쳤다… 실력보다 뛴 KBO 몸값",
+   "url": "https://www.msn.com/ko-kr/sports/basketball/%E6%97%A5%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-%EC%B5%9C%EA%B3%A0-%EC%97%B0%EB%B4%89-%EC%A0%9C%EC%B3%A4%EB%8B%A4-%EC%8B%A4%EB%A0%A5%EB%B3%B4%EB%8B%A4-%EB%9B%B4-kbo-%EB%AA%B8%EA%B0%92/ar-AA2koI3g",
+   "source": "중앙일보 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T07:43+09:00",
+   "summary": "8일 대구 삼성라이온즈파크에서 열린 프로야구 2026 신한 SOL KBO 한국시리즈 5차전 KT 위즈와 삼성 라이온즈의 경기, 삼성 선발 원태인이 5회초 실점 없이 이닝을 마친 뒤 포효하고 있다. 뉴스1 48억7500만원 대 45억5000만원. 삼성 ",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "KT",
+    "삼성"
+   ]
+  },
+  {
+   "title": "LG, 또다시 유틸리티 자원 뽑았다…FA 박동원 보상선수로 내야수 박지훈 지명",
+   "url": "https://www.msn.com/ko-kr/news/news/lg-%EB%98%90%EB%8B%A4%EC%8B%9C-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-%EC%9E%90%EC%9B%90-%EB%BD%91%EC%95%98%EB%8B%A4-fa-%EB%B0%95%EB%8F%99%EC%9B%90-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98%EB%A1%9C-%EB%82%B4%EC%95%BC%EC%88%98-%EB%B0%95%EC%A7%80%ED%9B%88-%EC%A7%80%EB%AA%85/ar-AA2kp8da",
+   "source": "스포츠동아 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T07:02+09:00",
+   "summary": "[스포츠동아 장은상 기자] 내야수 박지훈(26)이 LG 트윈스로 이적한다. LG는 27일 “프리에이전트(FA) 자격을 통해 두산 베어스로 이적한 박동원(36)의 보상선수로 내야수 박지훈을 지명했다”고 발표했다. 두산은 지난 21일 2027 FA 시장서",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "[오피셜] '이번에도 투수 아니다!' LG, 박동원 FA 보상선수 박지훈 지명… 공수 활용 가치 높아",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%9D%B4%EB%B2%88%EC%97%90%EB%8F%84-%ED%88%AC%EC%88%98-%EC%95%84%EB%8B%88%EB%8B%A4-lg-%EB%B0%95%EB%8F%99%EC%9B%90-fa-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%EB%B0%95%EC%A7%80%ED%9B%88-%EC%A7%80%EB%AA%85-%EA%B3%B5%EC%88%98-%ED%99%9C%EC%9A%A9-%EA%B0%80%EC%B9%98-%EB%86%92%EC%95%84-%EC%98%A4%ED%94%BC%EC%85%9C/ar-AA2kp7XB",
+   "source": "엑스포츠뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T06:16+09:00",
+   "summary": "(엑스포츠뉴스 김지수 기자) 박동원을 떠나 보낸 LG 트윈스가 FA 보상선수로 내야수 박지훈을 선택했다. LG 구단은 27일 오후 공식 보도자료를 통해 \"두산 베어스로 FA 이적한 박동원의 보상선수로 내야수 박지훈을 지명했다\"고 발표했다. 2000년생",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "'50억' 박동원, FA 보상선수 드디어 떴다... LG, 박지훈 지명 \"내외야 전천후 유틸리티 자원\"",
+   "url": "https://www.msn.com/ko-kr/news/news/50%EC%96%B5-%EB%B0%95%EB%8F%99%EC%9B%90-fa-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%EB%93%9C%EB%94%94%EC%96%B4-%EB%96%B4%EB%8B%A4-lg-%EB%B0%95%EC%A7%80%ED%9B%88-%EC%A7%80%EB%AA%85-%EB%82%B4%EC%99%B8%EC%95%BC-%EC%A0%84%EC%B2%9C%ED%9B%84-%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-%EC%9E%90%EC%9B%90/ar-AA2koNPD",
+   "source": "OSEN on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T06:02+09:00",
+   "summary": "이번에도 내외야 유틸리티다.프로야구 LG 트윈스는 27일 프리에이전트(FA) 자격을 통해 두산 베어스로 이적한 박동원의 보상선수로 우투우타 내야수 박지훈(26)을 지명했다.박지훈은 경남중-마산고를 졸업하고..",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "타율 0.285에 득점권 0.306인데 찾는 팀이 없다... FA 김민혁, 타격 성적만으론 설명할 수 없는 시장의 냉정함",
+   "url": "https://www.msn.com/ko-kr/news/other/%ED%83%80%EC%9C%A8-0285%EC%97%90-%EB%93%9D%EC%A0%90%EA%B6%8C-0306%EC%9D%B8%EB%8D%B0-%EC%B0%BE%EB%8A%94-%ED%8C%80%EC%9D%B4-%EC%97%86%EB%8B%A4-fa-%EA%B9%80%EB%AF%BC%ED%98%81-%ED%83%80%EA%B2%A9-%EC%84%B1%EC%A0%81%EB%A7%8C%EC%9C%BC%EB%A1%A0-%EC%84%A4%EB%AA%85%ED%95%A0-%EC%88%98-%EC%97%86%EB%8A%94-%EC%8B%9C%EC%9E%A5%EC%9D%98-%EB%83%89%EC%A0%95%ED%95%A8/ar-AA2koQnk",
+   "source": "MHN스포츠 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T06:00+09:00",
+   "summary": "중견수 활용도 사실상 사라지고 좌익수 수비 득점 기여도 -9.0까지 하락 14차례였던 도루 시도도 2차례로 급감, 수비와 주루에서 희석된 경쟁력 찬스에 강한 타격 능력에도 장타력과 출루율 아쉬워…A등급 보상 부담까지 (MHN 정철우 기자) 타격 성적만",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "사인 앤드 트레이드가 해법? 미계약 FA 7인 해넘기나",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%82%AC%EC%9D%B8-%EC%95%A4%EB%93%9C-%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%EA%B0%80-%ED%95%B4%EB%B2%95-%EB%AF%B8%EA%B3%84%EC%95%BD-fa-7%EC%9D%B8-%ED%95%B4%EB%84%98%EA%B8%B0%EB%82%98/ar-AA2koPKZ",
+   "source": "뉴스1 on MSN",
+   "kind": "기사",
+   "published": "2026-12-27T04:01+09:00",
+   "summary": "FA 22명 중 15명 계약 완료…미계약 7명 모두 A·B등급배정대처럼 보상 부담 줄이는 사인 앤드 트레이드 주목 (서울=뉴스1) 권혁준 기자 = 결국 사인 앤드 트레이드가 해법일까. 프로야구 스토브리그에서 대형 계약이 속출한 가운데 아직 거취를 결정",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "배정대"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "LG, FA 박동원 보상선수로 내야수 박지훈 지명",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911333",
+   "source": "SBS 뉴스",
+   "kind": "기사",
+   "published": "2026-12-27T03:19+09:00",
+   "summary": "박지훈은 경남중과 마산고를 졸업하고 2020 신인 드래프트에서 2차 5라운드 49순위로 두산에 입단했습니다. 2020년 1군에 데뷔해 올해까지 통산 217경기에서 타율 0.289, 95안타, 3홈런, 38타점, 61득점, 10도루의 성적을 남겼습니다.",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "[오피셜] “박지훈이 풀렸다고? 20인 아니고 25인 외 보상 선수인데?”...LG, 박동원 보상선수로 내외야 유틸리티 자원 박지훈 지명",
+   "url": "https://www.segye.com/newsView/20261227506694",
+   "source": "세계일보",
+   "kind": "기사",
+   "published": "2026-12-27T02:23+09:00",
+   "summary": "[남정훈 기자] “박지훈이 풀렸다고? 20인도 아니고 25인 외 보상선수인데?” 지난 4년간 안방을 지켜왔던 ‘안방마님’ 박동원을 ‘잠실 라이벌’ 두산으로 보낸 LG가 보상선수로 유틸리티 야수 박지훈을 선택했다. LG 27일 “프리에이전트(FA) 자격",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명",
+   "url": "https://www.hani.co.kr/arti/sports/baseball/1293818.html",
+   "source": "한겨레",
+   "kind": "기사",
+   "published": "2026-12-27T02:22+09:00",
+   "summary": "프로야구 엘지(LG) 트윈스가 두산 베어스로 떠난 포수 박동원의 빈자리를 내·외야를 두루 소화할 수 있는 박지훈(26)으로 채웠다. 엘지는 27일 자유계약선수(FA) 자격을 얻어 두산으로 이적(4년 50억원)한 박동원의 보상선수로 내야수 박지훈을 지명",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
    ]
   },
   {
@@ -47,6 +264,22 @@
    ]
   },
   {
+   "title": "한승혁, 평균자책점 2.25→6.68에 B등급 보상까지 겹쳐 연말에도 FA 시장에 남았다",
+   "url": "https://www.wikitree.co.kr/articles/1186727",
+   "source": "위키트리",
+   "kind": "기사",
+   "published": "2026-12-27T01:34+09:00",
+   "summary": "한승혁의 올 시즌 성적은 35경기 3승 2패 10홀드 평균자책점 6.68이다. 마이데일리는 부상 여파로 성적이 떨어졌다고 전했다. 지난해에는 3승 3패 3세이브 16홀드 평균자책점 2.25를 기록했다. FA 자격 취득을 앞둔 올해 평균자책점이 4점 넘",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "한승혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
    "title": "꿈의 'FA 1000억' 시대, 해 넘기기 전 열릴까... '단 2억' 계약만 나와도 韓 야구 역사다",
    "url": "https://www.msn.com/ko-kr/sports/basketball/%EA%BF%88%EC%9D%98-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%ED%95%B4-%EB%84%98%EA%B8%B0%EA%B8%B0-%EC%A0%84-%EC%97%B4%EB%A6%B4%EA%B9%8C-%EB%8B%A8-2%EC%96%B5-%EA%B3%84%EC%95%BD%EB%A7%8C-%EB%82%98%EC%99%80%EB%8F%84-%E9%9F%93-%EC%95%BC%EA%B5%AC-%EC%97%AD%EC%82%AC%EB%8B%A4/ar-AA2konyB",
    "source": "엑스포츠뉴스 on MSN",
@@ -57,6 +290,56 @@
    "collected": "2026-12-27T10:42+09:00",
    "players": [],
    "teams": []
+  },
+  {
+   "title": "LG의 선택은 내야수…FA 박동원 보상선수로 박지훈 지명 “전천후 유틸리티 자원”",
+   "url": "https://sports.khan.co.kr/article/202612271413003",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-27T01:13+09:00",
+   "summary": "LG가 자유계약선수(FA) 계약으로 이적한 포수 박동원의 보상선수로 박지훈을 선택했다. LG는 27일 “FA 자격을 통해 두산으로 이적한 박동원의 보상선수로 내야수 박지훈을 지명했다”고 전했다. 박지훈은 ...",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "[공식발표] '50억' 박동원, FA 보상선수 드디어 떴다...LG, 박지훈 지명 \"내외야 전천후 유틸리티 자원\"",
+   "url": "https://www.mt.co.kr/sports/2026/12/27/202612271352773503O",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-27T01:03+09:00",
+   "summary": "[OSEN=한용섭 기자] 이번에도 내외야 유틸리티다. 프로야구 LG 트윈스는 27일 프리에이전트(FA) 자격을 통해 두산 베어스로 이적한 박동원의 보상선수로 우투우타 내야수 박지훈(26)을 지명했다.",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "[오피셜] 보상선수 대박 예감! 박동원 놓친 LG, 114경기 나온 '유틸리티' 박지훈 뽑았다",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027094",
+   "source": "SPOTV NEWS",
+   "kind": "기사",
+   "published": "2026-12-27T01:01+09:00",
+   "summary": "[스포티비뉴스=신원철 기자] LG 트윈스가 포수 박동원의 FA 이적에 따른 보상으로 25인 보호선수 외 보상선수와 직전연도 연봉 5억 원을 받는다. 보상선수는 유틸리티 내야수 박지훈이다. LG 구단은 27일 오후 박동원의 보상선수로 박지훈을 선택했다고",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG"
+   ]
   },
   {
    "title": "[핌 포커스] FA가 1년만 빨랐다면…'미계약' 한승혁의 유난히 추운 겨울",
@@ -73,6 +356,35 @@
    "teams": [
     "KT"
    ]
+  },
+  {
+   "title": "LG 박동원 보상선수로 내야수 박지훈 지명",
+   "url": "https://www.joongang.co.kr/article/25491045",
+   "source": "중앙일보",
+   "kind": "기사",
+   "published": "2026-12-27T01:00+09:00",
+   "summary": "LG 트윈스는 27일 프리에이전트(FA) 자격을 통해 두산베어스로 이적한 박동원의 보상선수로 우투우타 내야수 박지훈(2000년생)을 지명했다. 박지훈은 경남중-마산고를 졸업하고 2020 신인드래프트에서 2차 5라운드 49순위로 두산에 입단했다. 202",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "‘조수행 있는데 왜?’ 이런 평가까지 나오다니, ‘16억 FA’ 여론 1년 사이 반전…경쟁 이겨내고 단독 주전 차지할 수 있을까",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815681",
+   "source": "스포탈코리아",
+   "kind": "기사",
+   "published": "2026-12-26T21:49+09:00",
+   "summary": "이렇게 되면서 우익수 자리를 노리던 기존 선수들 입장에서는 위협적인 경쟁자가 추가된 셈이 됐다. 특히나 팬들 사이에서는 올해 타격에서 진일보한 모습을 보이며 평가를 대폭 끌어 올린 조수행의 이름이 거론되곤 한다. 조수행은 2016 KBO 신인드래프트 ",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [],
+   "teams": []
   },
   {
    "title": "'150억에 KIA행' 최고액이었는데 이제는 구자욱 계약금…격세지감 나성범 1년 후는?",
@@ -3022,6 +3334,23 @@
    ]
   },
   {
+   "title": "‘샐러리캡 압박’ 홍창기·박동원 놓친 LG, 비자발적 세대교체 시험대",
+   "url": "https://www.dailian.co.kr/news/view/1730218/%E2%80%98%EC%83%90%EB%9F%AC%EB%A6%AC%EC%BA%A1-%EC%95%95%EB%B0%95%E2%80%99-%ED%99%8D%EC%B0%BD%EA%B8%B0%EB%B0%95%EB%8F%99%EC%9B%90-%EB%86%93%EC%B9%9C-2026",
+   "source": "데일리안",
+   "kind": "기사",
+   "published": "2026-12-22T13:00+09:00",
+   "summary": "최근 네 시즌 중 무려 두 차례나 한국시리즈 정상에 오른 LG트윈스의 비자발적 세대교체가 내년 시즌 시험대에 오른다.LG는 이번 스토브리그서 외부 FA 영입은 물론 내부 FA인 홍창기와 박동원을 잡는데 소극적 움직임을 보였다.결국 홍창기가 지난 10일",
+   "via": "bing_news",
+   "collected": "2026-12-27T16:50+09:00",
+   "players": [
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "LG"
+   ]
+  },
+  {
    "title": "'박동원 충격적인 이적' 포수 연쇄 이동 후폭풍, 남아있는 FA 미계약자 어떻게 되나",
    "url": "https://www.sportschosun.com/baseball/2026-12-22/202612220100127460009577",
    "source": "스포츠조선",
@@ -3237,23 +3566,6 @@
    "teams": [
     "KT",
     "두산"
-   ]
-  },
-  {
-   "title": "샐러리캡 압박 홍창기·박동원 놓친 LG, 비자발적 세대교체 시험대",
-   "url": "https://www.msn.com/ko-kr/news/other/%EC%83%90%EB%9F%AC%EB%A6%AC%EC%BA%A1-%EC%95%95%EB%B0%95-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EB%B0%95%EB%8F%99%EC%9B%90-%EB%86%93%EC%B9%9C-lg-%EB%B9%84%EC%9E%90%EB%B0%9C%EC%A0%81-%EC%84%B8%EB%8C%80%EA%B5%90%EC%B2%B4-%EC%8B%9C%ED%97%98%EB%8C%80/ar-AA2k5G5G",
-   "source": "데일리안 on MSN",
-   "kind": "기사",
-   "published": "2026-12-22T04:00+09:00",
-   "summary": "최근 네 시즌 중 무려 두 차례나 한국시리즈 정상에 오른 LG트윈스의 비자발적 세대교체가 내년 시즌 시험대에 오른다.LG는 이번 스토브리그서 외부 FA 영입은 물론 내부 FA인 홍창기와 박동원을 잡는데 소극적 움직임을 보였다.결국 홍창기가 지난 10일",
-   "via": "bing_news",
-   "collected": "2026-12-27T07:14+09:00",
-   "players": [
-    "박동원",
-    "홍창기"
-   ],
-   "teams": [
-    "LG"
    ]
   },
   {
@@ -13059,325 +13371,6 @@
    ],
    "teams": [
     "한화"
-   ]
-  },
-  {
-   "title": "FA 구자욱 보상선수는 좌완투수 박시후...삼성 11일 지명. 보상금 10억원도 함께.",
-   "url": "https://www.seoul.co.kr/news/sport/2026/12/11/20261211500308",
-   "source": "서울신문",
-   "kind": "기사",
-   "published": "2026-12-11T20:54+09:00",
-   "summary": "삼성 라이온즈가 프리에이전트로 SSG 랜더스로 이적한 외야수 구자욱의 보상 선수로 좌완투수 박시후를 11일 지명했다. SSG는 규정에 따라 보상선수 1명과 함께 10억원을 삼성에 내야 한다. 박시후는 2022년 프로에 데뷔해 4시즌 동안 109경기에서",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "308억 구자욱·195억 원태인·100억 홍창기…2027 FA 시장 흔든 '빅3'",
-   "url": "https://www.mediabaro.com/news/619863",
-   "source": "미디어 바로",
-   "kind": "기사",
-   "published": "2026-12-11T20:38+09:00",
-   "summary": "[화담일보=정영석기자] 2027년 현재까지 FA(자유계약선수) 시장의 주인공은 세 명이다. 구자욱이 KBO리그 역대 최고 총액인 308억원에 SSG 랜더스로 옮겼고, 원태인은 역대 최고 연평균으로 삼성 라이온즈에 남았다. 홍창기는 LG 트윈스를 떠나 ",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "박상원 한화 잔류 확정…계약금 4억원·옵션 10억원…내부 FA 박상원과 최대 4년 27억에 재계약",
-   "url": "https://news.jkn.co.kr/post/1160022",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-11T20:35+09:00",
-   "summary": "프로야구 한화 이글스가 11일 내부 자유계약선수(FA) 투수 박상원과 계약기간 2+2년의 FA 계약을 맺었다고 밝혔다. 계약금 4억원, 연봉 13억원에 옵션 10억원이 더해지는 조건으로, 최대 총액은 27억원이다.",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "삼성, 'FA 이적' 구자욱 보상선수로 박시후 지명",
-   "url": "https://news.jkn.co.kr/post/1159372",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-11T20:10+09:00",
-   "summary": "삼성 라이온즈가 SSG 랜더스로 FA 이적한 구자욱의 보상선수로 좌완 투수 박시후를 지명했다. 삼성은 박시후 영입과 함께 구자욱 연봉의 200%인 10억 원을 보상금으로 받으며 모든 보상 절차를 마무리했다.",
-   "via": "bing_news",
-   "collected": "2026-12-26T05:17+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "[오피셜] '9위 추락' 한화, '10년 원클럽맨' 박상원과 2+2년 최대 27억원 FA 계약 체결→\"불펜 기록 하나씩 경신하고 싶다\"",
-   "url": "https://www.xportsnews.com/article/2228151",
-   "source": "엑스포츠뉴스",
-   "kind": "기사",
-   "published": "2026-12-11T20:05+09:00",
-   "summary": "(엑스포츠뉴스 이우진 기자) 올 시즌 불펜진의 집단 부진 속에 가을야구 진출에 실패했던 한화 이글스가 자유계약선수(FA) 자격을 얻은 베테랑 우완 불펜투수 박상원(32)을 붙잡는 데 성공했다.KBO리그 역대 최대 규모의 계약이 탄생하는 등 FA 시장이",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "삼성, FA 구자욱 이적 대가로 투수 박시후 선택",
-   "url": "https://news.jkn.co.kr/post/1159371",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-11T20:03+09:00",
-   "summary": "삼성 라이온즈가 SSG 랜더스로 이적한 구자욱의 보상 선수로 좌완 투수 박시후를 지명했다. 삼성은 박시후와 함께 구자욱의 2026시즌 연봉을 기준으로 한 보상금 10억원도 받는다. 구자욱 이적에 박시후 지명 구자욱은 이달 3일 SSG와 8년 총액 30",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "\"김호령까지 돌아오면 대체 누굴 빼나\"… 홍창기 100억 영입이 완전히 뒤집어놓은 KIA의 2027년",
-   "url": "https://www.fnnews.com/news/202612111331592336",
-   "source": "파이낸셜뉴스",
-   "kind": "기사",
-   "published": "2026-12-11T20:00+09:00",
-   "summary": "불과 얼마 전까지만 해도 외야 빈자리를 메우느라 머리를 싸맸던 팀이다. 그런데 단 한 명의 영입으로 공기가 완전히 바뀌었다. 이제는 넘쳐나는 외야 자원을 어떻게 조합해야 할지 행복한 고민에 빠졌다.",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "김호령",
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
-   ]
-  },
-  {
-   "title": "한화 박상원 FA 계약…2+2년 최대 27억원",
-   "url": "https://news.jkn.co.kr/post/1159356",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-11T20:00+09:00",
-   "summary": "한화 이글스가 자유계약선수 투수 박상원과 2+2년 최대 27억 원에 계약했다. 2017년 입단 후 한 팀에서만 뛴 박상원은 앞으로도 불펜 핵심 전력으로서 팀의 마운드 안정과 후배 성장을 이끌 예정이다.",
-   "via": "bing_news",
-   "collected": "2026-12-19T17:42+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "[공식] 삼성, 구자욱 보상선수 ‘박시후’ 지명…25세 젊은 투수→왼손 불펜 보강",
-   "url": "https://www.sportsseoul.com/news/read/1655998",
-   "source": "스포츠서울",
-   "kind": "기사",
-   "published": "2026-12-11T19:46+09:00",
-   "summary": "[스포츠서울 | 김동영 기자] 삼성이 프리에이전트(FA)로 떠난 구자욱(33)의 보상선수를 선택했다. SSG에서 박시후(25)를 지명했다. 왼손 불펜 보강이다. 삼성은 11일 \"FA 계약을 통해 SSG로 이적한 구자욱의 보상선수로 왼손투수 박시후를 선",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 박시후 지명",
-   "url": "https://www.yna.co.kr/view/AKR20261211167700007",
-   "source": "연합뉴스",
-   "kind": "기사",
-   "published": "2026-12-11T19:37+09:00",
-   "summary": "(서울=연합뉴스) 이대호 기자 = 프로야구 삼성 라이온즈가 자유계약선수 (FA) 계약을 통해 SSG 랜더스 유니폼을 입은 외야수 구자욱 (33)의 보상 선수로 왼팔 투수 박시후 (25)를 지명한다고 11일 밝혔다.",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "프로야구 삼성, 구자욱 보상 선수로 2001년생 좌완 박시후 지명",
-   "url": "https://www.sportsworldi.com/newsView/20261212502482",
-   "source": "스포츠월드",
-   "kind": "기사",
-   "published": "2026-12-11T19:27+09:00",
-   "summary": "프로야구 삼성이 SSG로 자유계약(FA) 이적한 외야수 구자욱의 보상 선수로 투수 박시후를 지명했다. 삼성은 11일 “구자욱의 보상 선수로 왼손 투수 박시후를 선택했다”고 전했다. 이번 FA 시장에서 최대어였던 구자욱은 지난 3일 SSG와 계약 기간 ",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱<->박시후+318억 트레이드 해낸 명단장 올려라 ㅅㅂ ㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19574885",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T19:19+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "박상원, 한화에 남는다…FA 계약 2+2년 최대 27억원 [공식]",
-   "url": "https://sports.donga.com/sports/article/all/20261211/135186251/1&utm_source=newspic&utm_medium=outlink&utm_campaign=coalition",
-   "source": "스포츠동아",
-   "kind": "기사",
-   "published": "2026-12-11T19:16+09:00",
-   "summary": "[동아닷컴 이슬비 기자] 한화 이글스가 자유계약선수(FA) 투수 박상원을 붙잡았다.한화는 11일 박상원과 2+2년 최대 27억원에 계약했다고 밝혔다. 계약금 4억원, 연봉 총액 13억원, 옵션 10억원이다.박상원은 2017시즌 신인 드래프트 2차 3라",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "308억 덤프트럭 없었어도 타팀에 구자욱 뺏겼을라나",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19574810",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T19:11+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "박상원, 한화와 최대 27억원 FA 계약…4년 동행",
-   "url": "https://news.jkn.co.kr/post/1159877",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-11T19:02+09:00",
-   "summary": "한화 이글스가 베테랑 구원투수 박상원과 계약기간 2+2년, 총액 최대 27억원의 자유계약선수(FA) 계약을 맺었다. 프로 데뷔 이후 한화에서만 뛴 박상원은 대전 마운드에서 선수 생활을 이어가게 됐다.",
-   "via": "bing_news",
-   "collected": "2026-12-12T12:41+09:00",
-   "players": [
-    "박상원"
-   ],
-   "teams": [
-    "한화"
-   ]
-  },
-  {
-   "title": "구자욱을 유일하게 대체 가능한 FA",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19574629",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T18:58+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "일본에서 원태인급 계약 나왔다gisa",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19574567",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T18:54+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱부터 원태인, 홍창기까지... FA시장 1천억 시대 현실화되나",
-   "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003293643",
-   "source": "오마이스타",
-   "kind": "기사",
-   "published": "2026-12-11T18:43+09:00",
-   "summary": "2026 KBO리그 자유계약선수(FA) 시장이 폭발적으로 달아오르고있다. 한국 프로야구 역사상 최초로 FA 총액 1천억 원 시대도현실로 다가오고 있다는 전망이 나온다. 연일 화제의 대형 계약이 쏟아지는 가운데, 일각에서는 국내시장 환경에 맞지 ...",
-   "via": "bing_news",
-   "collected": "2026-12-13T03:59+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "홍창기"
-   ],
-   "teams": [
-    "LG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성, 구자욱 FA 보상선수로 외야수 김성욱 지명...twt",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19573512",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-11T18:10+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-11T19:30+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
    ]
   }
  ]
