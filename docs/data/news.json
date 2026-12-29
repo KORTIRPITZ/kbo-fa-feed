@@ -1,10 +1,203 @@
 {
- "updated": "2026-12-29T06:33+09:00",
+ "updated": "2026-12-29T12:59+09:00",
  "count": 800,
- "added": 59,
+ "added": 68,
  "naver": false,
- "errors": [],
+ "errors": [
+  "bing KBO FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"오윤석\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"정수빈\" FA: not well-formed (invalid token): line 1, column 41"
+ ],
  "items": [
+  {
+   "title": "삼성이 FA보강 없고 구자욱 빠져도 우승권인 이유",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19613372",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-29T12:47+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "쓱) 와 지금 봤는데 구자욱 이적 뭐냐 ㅋㅋ",
+   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19613300",
+   "source": "디시 삼성 갤러리",
+   "kind": "커뮤니티",
+   "published": "2026-12-29T10:55+09:00",
+   "summary": "",
+   "via": "dcinside",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "韓야구 규모 이정도! 이제 日 향할 이유 사라져 FA 총액 1000억 돌파 초읽기 단 2억 남았다",
+   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%E9%9F%93%EC%95%BC%EA%B5%AC-%EA%B7%9C%EB%AA%A8-%EC%9D%B4%EC%A0%95%EB%8F%84-%EC%9D%B4%EC%A0%9C-%E6%97%A5-%ED%96%A5%ED%95%A0-%EC%9D%B4%EC%9C%A0-%EC%82%AC%EB%9D%BC%EC%A0%B8-fa-%EC%B4%9D%EC%95%A1-1000%EC%96%B5-%EB%8F%8C%ED%8C%8C-%EC%B4%88%EC%9D%BD%EA%B8%B0-%EB%8B%A8-2%EC%96%B5-%EB%82%A8%EC%95%98%EB%8B%A4/ar-AA2kvlGZ",
+   "source": "스타뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-29T01:25+09:00",
+   "summary": "한국 프로야구(KBO) FA 시장의 규모가 마침내 '꿈의 1000억원' 고지 눈앞까지 왔다. FA 제도 도입 27년 만에 역대급 '쩐의 전쟁'이 펼쳐지며 사상 첫 단일 시장 총액 1000억원 시대 개막이 사실상 시간문제가 됐다. 국내에서도 최상위급 선",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "'998억 돈잔치 끝? 일주일째 0건'… 보상선수 벽에 막힌 FA 7명, 새해엔 웃을까",
+   "url": "https://www.msn.com/ko-kr/sports/other/998%EC%96%B5-%EB%8F%88%EC%9E%94%EC%B9%98-%EB%81%9D-%EC%9D%BC%EC%A3%BC%EC%9D%BC%EC%A7%B8-0%EA%B1%B4-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%EB%B2%BD%EC%97%90-%EB%A7%89%ED%9E%8C-fa-7%EB%AA%85-%EC%83%88%ED%95%B4%EC%97%94-%EC%9B%83%EC%9D%84%EA%B9%8C/ar-AA2kuYUt",
+   "source": "노컷뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-29T01:20+09:00",
+   "summary": "김민혁. KT 위즈 2026년 프로야구 스토브리그가 극명한 '부익부 빈익빈' 양상을 띠며 교착 상태에 빠졌다. 해가 바뀌기까지 불과 사흘을 남겨둔 29일 현재, KBO 프리에이전트(FA) 시장에 남은 미계약자 7명은 결국 연내 타결 없이 새해를 맞을 ",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "원태인 4년 195억 잔류…삼성, 2027 '선발왕국' 승부수",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%9B%90%ED%83%9C%EC%9D%B8-4%EB%85%84-195%EC%96%B5-%EC%9E%94%EB%A5%98-%EC%82%BC%EC%84%B1-2027-%EC%84%A0%EB%B0%9C%EC%99%95%EA%B5%AD-%EC%8A%B9%EB%B6%80%EC%88%98/ar-AA2kvsDb",
+   "source": "톱스타뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-29T00:14+09:00",
+   "summary": "10승 투수 없이 12년 만에 한국시리즈를 제패한 삼성 라이온즈가 2027시즌 원태인 4년 총액 195억원 잔류와 아리엘 후라도·브라이언 마타·잭 오러클린으로 선발진을 재편했다. 구자욱의 SSG 이적으로 약해진 타선을 선발야구와 6선발 체제로 메운다는",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "삼성, 원태인 잔류로 2027시즌 선발야구 승부수",
+   "url": "https://news.jkn.co.kr/post/1205498",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-29T00:14+09:00",
+   "summary": "12년 만에 한국시리즈 정상에 오른 삼성 라이온즈가 2027시즌 팀 색깔을 ‘선발야구’로 정하고 마운드 재편에 나섰다. 원태인을 4년 총액 195억원에 붙잡고 아리엘 후라도와 재계약한 데 이어 브라이언 마타와 잭 오러클린까지 확보했다.",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "\"눈물도 났다\" 구자욱 보상선수, SSG 떠나며 털어놓은 속내 \"기대 못 미치는 모습 보이고 싶지 않아, 더 이 악물고 노력하겠다\"",
+   "url": "https://www.mt.co.kr/sports/2026/12/29/202612291014777155O",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-28T22:59+09:00",
+   "summary": "[OSEN=조은혜 기자] \"기대에 못 미치는 모습들은 보여드리고 싶지 않아서….\"삼성 라이온즈는 지난 11일 \"FA 계약을 통해 SSG로 이적한 구자욱의 보상선수로 왼손투수 박시후를 선택했다\"라고 공식 발표했다.",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "이러다 해 넘긴다! kt 내부 FA 협상, 지지부진한 이유는?",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011259",
+   "source": "아시아투데이",
+   "kind": "기사",
+   "published": "2026-12-28T21:08+09:00",
+   "summary": "올 시즌 프로야구 정규리그 1위에 오르고도 한국시리즈 준우승에 그친 탓일까? kt wiz의 내부 자유계약선수(FA) 협상이 지지부진해, 세밑까지 속도를 내지 못하면 해를 넘길 전망이다. 29일 오전 기준으로 계약서에 사인하지 않은 kt 내부 FA는 외",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "미계약 FA 7명 해 넘기나…1000억원 앞두고 잠잠",
+   "url": "https://www.sidae.com/article/2026122909323039312",
+   "source": "sidae",
+   "kind": "기사",
+   "published": "2026-12-28T20:50+09:00",
+   "summary": "프로야구 자유계약선수(FA) 시장이 역대 최고액을 찍은 후 멈춰 섰다. 미계약 FA 7명의 거취도 여전히 안갯속이다. 지난 21일 포수 박동원이 LG트윈스를 떠나 두산 베어스와 4년 최대 50억원에 계약한 뒤 새 소식이 없다. FA 자격을 얻은 22명",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "‘오늘이 제일 싸다’…비FA 다년 계약 두려워하지 않는 구단",
+   "url": "https://sports.donga.com/sports/article/all/20261229/135276801/1",
+   "source": "스포츠동아",
+   "kind": "기사",
+   "published": "2026-12-28T19:04+09:00",
+   "summary": "[스포츠동아 박정현 기자] KBO리그 구단들이 특급 유망주와의 비(非)프리에이전트(FA) 다년 계약을 적극 추진하고 있다. 이들의 몸값이 매년 상승하는 만큼 ‘조기 투자’를 선택하는 기조다.프로야구 10개 구단은 2021년부터 시행된 비FA 다년 계약",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "LG, 유틸리티맨 집합소 됐다",
+   "url": "https://sports.khan.co.kr/article/202612290707006",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-28T18:07+09:00",
+   "summary": "생물 같은 스토브리그가 이어지고 있다. 프로야구 LG 시선에서도 이번 오프시즌 진입기에서는 내다보기 어려웠던 구성의 변화가 일어났다. LG는 올겨울 FA 시장을 통해 이적한 외야수 홍창기(KIA)와 포수 ...",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG"
+   ]
+  },
+  {
+   "title": "이범호의 확신 “홍창기와 KIA 궁합 끝내줄것”",
+   "url": "https://sports.khan.co.kr/article/202612290603006",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-28T17:03+09:00",
+   "summary": "이번 스토브리그에는 ‘S급’이라 불린 FA들이 있었다. 그 중 SSG로 간 외야수 구자욱은 역대 FA 최고 기록을 세웠다. 영입전이 뜨거웠다. KIA도 참여했다. 외야 보강을 목표로 잡아놨던 KIA는 이후 ...",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "구자욱",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "SSG",
+    "삼성"
+   ]
+  },
   {
    "title": "구자욱이 SSG 랜더스로 이적한 이유.gisa",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19612046",
@@ -626,6 +819,23 @@
    "summary": "LG는 27일 “박동원의 FA 이적에 대한 보상선수로 박지훈을 지명했다”고 밝혔다. 박동원이 두산 유니폼을 입으면서 LG는 규정에 따라 보상선수 1명을 지명할 권리를 얻었고, 즉시 전력감이자 활용 폭이 넓은 자원으로 박지훈을 낙점했다. 박동원의 공백을",
    "via": "bing_news",
    "collected": "2026-12-28T04:38+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "LG, FA 박동원 보상선수로 박지훈 전격 지명",
+   "url": "https://www.kpopstarz.co.kr/post/191976",
+   "source": "kpopstarz.co.kr",
+   "kind": "기사",
+   "published": "2026-12-27T15:59+09:00",
+   "summary": "LG 트윈스가 FA로 두산 베어스로 이적한 박동원의 보상선수로 내야수 박지훈을 지명했다. LG는 내야 전 포지션과 외야 수비가 가능한 박지훈의 공수 활용 가치와 성장 가능성을 높게 평가해 영입을 결정했다.",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
    "players": [
     "박동원"
    ],
@@ -4060,6 +4270,23 @@
    ]
   },
   {
+   "title": "FA 신청→3년 14억 계약→충격 트레이드…청춘 바친 수원과 눈물의 작별 \"감사했습니다, 그리고 행복했습니다\"",
+   "url": "https://biz.chosun.com/sports/baseball/2026/12/22/GY4TGMJTMRTGCMJXGIYGIOBYGI/",
+   "source": "조선비즈",
+   "kind": "기사",
+   "published": "2026-12-22T17:11+09:00",
+   "summary": "사인 앤 트레이드를 통해 KT 위즈를 떠난 배정대(두산 베어스)가 지난 11년 동안 함께한 수원과 수원 팬들을 향해 진심 어린 작별을 고했다. 배정대는 지난 21일 사인 앤 트레이드를 통해 KT를 떠나 두산으로 이적했다. 생애 첫 FA 권리를 행사한 ",
+   "via": "bing_news",
+   "collected": "2026-12-29T12:59+09:00",
+   "players": [
+    "배정대"
+   ],
+   "teams": [
+    "KT",
+    "두산"
+   ]
+  },
+  {
    "title": "프로야구 FA 총액 998억원 '신기록'…사상 첫 1000억원 돌파 눈앞",
    "url": "https://www.newsis.com/view/NISX20261222_0003919990",
    "source": "뉴시스",
@@ -4380,23 +4607,6 @@
    "players": [],
    "teams": [
     "KIA",
-    "KT",
-    "두산"
-   ]
-  },
-  {
-   "title": "FA 신청→3년 14억 계약→충격 트레이드…청춘 바친 수원과 눈물의 작별 “감사했습니다, 그리고 행복했습니다”",
-   "url": "https://www.osen.co.kr/article/G1112925994",
-   "source": "OSEN",
-   "kind": "기사",
-   "published": "2026-12-22T08:11+09:00",
-   "summary": "배정대는 지난 21일 사인 앤 트레이드를 통해 KT를 떠나 두산으로 이적했다. 생애 첫 FA 권리를 행사한 배정대는 원소속팀 KT와 3년 최대 14억 원 계약을 체결한 뒤 두산으로 트레이드 되며 11년 만에 수원을 떠나게 됐다. KT는 배정대의 반대급",
-   "via": "bing_news",
-   "collected": "2026-12-22T17:23+09:00",
-   "players": [
-    "배정대"
-   ],
-   "teams": [
     "KT",
     "두산"
    ]
@@ -13172,225 +13382,19 @@
    ]
   },
   {
-   "title": "원태인 마지막에 200억 맞춰달라했음 구단에서 맞춰줬냐?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583116",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T15:47+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "김도영 8억 원태인 48억 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19583001",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T15:10+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "쓱)구자욱도 이적하는데 원태인도 이적하겠지ㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19582843",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T14:17+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "쓱)원태인 4년뒤 이적할거 같음ㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19582824",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T14:12+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인 올해는 해외 가고싶어서 증속하려다 좃망했단게",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19582801",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T14:02+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "원태인 몸값 높은 건 당연한거임",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19582797",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T14:02+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T16:57+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "LG 역사 바꾼 4년 전 65억 계약, 이번에는 대박 어렵나?…박동원 거취에 쏠리는 시선",
-   "url": "https://www.xportsnews.com/article/2228746",
-   "source": "엑스포츠뉴스",
+   "title": "총액 27억 원에 박상원 붙잡은 한화…불펜 재개편의 첫 과제는 일단 달성",
+   "url": "https://sports.donga.com/sports/article/all/20261213/135190313/1",
+   "source": "스포츠동아",
    "kind": "기사",
-   "published": "2026-12-13T13:26+09:00",
-   "summary": "(엑스포츠뉴스 김지수 기자) LG 트윈스에서 '국가대표 포수'로 거듭났던 박동원이 커리어 두 번째 FA 권리 행사에서는 빠르게 도장을 찍지 못하고 있다.LG는 올해 주축 선수들의 부상과 부진 여파로 준플레이오프에서 가을야구 여정을 멈췄다. 2년 연속 ",
+   "published": "2026-12-13T15:57+09:00",
+   "summary": "[스포츠동아 장은상 기자] 한화 이글스가 2027 프리에이전트(FA) 시장서 박상원(32)과 계약했다.한화는 11일 “박상원과 2+2년 등 최대 4년간 총액 27억 원(계약금 4억 원, 연봉 13억 원, 인센티브 10억 원)에 FA 계약을 체결했다”고",
    "via": "bing_news",
-   "collected": "2026-12-14T08:43+09:00",
+   "collected": "2026-12-29T12:59+09:00",
    "players": [
-    "박동원"
+    "박상원"
    ],
    "teams": [
-    "LG"
-   ]
-  },
-  {
-   "title": "역대급 돈잔치⋯ 프로야구 FA 1000억 시대 보인다",
-   "url": "https://www.kmib.co.kr/article/20261213501455",
-   "source": "국민일보",
-   "kind": "기사",
-   "published": "2026-12-13T12:12+09:00",
-   "summary": "3년 연속 1000만 관중 시대를 연 KBO리그에서 ‘쩐의 전쟁’이 펼쳐지고 있다. 1999년 자유계약선수(FA) 제도 도입 후 처음으로 단일 시즌 FA 총액 1000억원 시대도 가시권에 들어왔다. 13일 기준 올해 FA 대상자 22명 중 10명이 계",
-   "via": "bing_news",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "‘내부 정리 완료’ 삼성, 그래서 외부 FA는?…“지금은 외국인 선수가 먼저” [SS시선집중]",
-   "url": "https://www.sportsseoul.com/news/read/1656170",
-   "source": "스포츠서울",
-   "kind": "기사",
-   "published": "2026-12-13T11:37+09:00",
-   "summary": "[스포츠서울 | 김동영 기자] \"지금은 외국인 선수가 먼저다.\" 삼성의 내부 프리에이전트(FA) 정리가 다 끝났다. 구자욱(33)은 SSG로 갔다. 대신 원태인(26)을 잡았고, 전병우(34)도 눌러 앉혔다. 이제 외국인 선수 쪽이 급하다. 외부 FA",
-   "via": "bing_news",
-   "collected": "2026-12-24T05:54+09:00",
-   "players": [
-    "원태인",
-    "전병우",
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱, SSG와 8년 308억 FA 계약…계약금 150억에 옵션 29억 더한 구조",
-   "url": "https://www.wikitree.co.kr/articles/1182795",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-13T11:07+09:00",
-   "summary": "구자욱이 SSG 랜더스와 8년 총액 308억 원에 FA 계약을 맺었다. 계약금 150억 원이 절반 가까이를 차지하는 KBO 리그 역대 최대 규모의 FA 계약이다. SSG 선수단은 구자욱을 ‘우승을 위한 마지막 퍼즐’로 부르며 환영했다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "한국 복귀 왜 거부했나→이유 밝혀졌다! 韓 20승 MVP, 여전히 미국서 관심 폭발 \"영입 고려할만한 가성비 FA\"",
-   "url": "https://sports.news.nate.com/view/20261214n00664",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-13T11:00+09:00",
-   "summary": "한눈에 보는 오늘 : 해외야구 - 뉴스 : [OSEN=이후광 기자] 이래서 KBO리그 복귀를 거부했구나. 미국 매체 \\‘스포츠일러스트레이티드(SI)\\’는 지난 12일(이하 한국시간) \\‘시카고 화이트삭스가 영입을 고려할만한 가성비 FA 3명\\’이라는 ",
-   "via": "bing_news",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "KIA, FA 홍창기 4년 100억원 영입…보상 절차 돌입",
-   "url": "https://news.jkn.co.kr/post/1162015",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-13T10:21+09:00",
-   "summary": "KIA 타이거즈가 FA 외야수 홍창기를 4년 총액 100억 원에 영입하며 테이블 세터진 보강을 마쳤다. KIA는 홍창기의 뛰어난 출루 능력과 수비력을 앞세워 득점 생산력을 극대화할 계획이며, 조만간 전 소속팀 LG 트윈스와 보상 절차에 돌입할 예정이다",
-   "via": "bing_news",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
-   ]
-  },
-  {
-   "title": "구자욱 관심 껐는데 왜 자꾸 오는거냐",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19581857",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T03:40+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T03:59+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "그냥 니네가 구자욱에 관심만 쳐끄면 나도 굳이 이 갤 안와",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19581809",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T03:07+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-13T03:59+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
+    "한화"
    ]
   }
  ]
