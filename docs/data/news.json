@@ -1,18 +1,29 @@
 {
- "updated": "2026-12-30T10:25+09:00",
+ "updated": "2026-12-30T17:24+09:00",
  "count": 800,
- "added": 58,
+ "added": 70,
  "naver": false,
  "errors": [
-  "bing \"김민수\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"김호령\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"최재훈\" FA: not well-formed (invalid token): line 1, column 41",
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 원태인: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 구자욱: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "NC, 박건우와 4년 최대 60억원 비FA 다년계약",
+   "url": "https://www.kukinews.com/article/view/kuk202612300123?mtm_campaign=naver",
+   "source": "쿠키뉴스",
+   "kind": "기사",
+   "published": "2026-12-30T09:24+09:00",
+   "summary": "박건우. NC 다이노스 제공 프로야구 NC 다이노스가 베테랑 외야수 박건우를 붙잡았다. NC는 29일 박건우와 계약기간 4년, 총액 60억원(연봉 50억원·옵션 10억원)에 비FA 다년계약을 체결했다고 밝혔다. 계약은 2028시즌부터 적용된다. NC는",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
   {
    "title": "구자욱 계약기간 념글 저거는 우승 뽕에 정신 못차려서 저런 반응 나오는건가",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19614389",
@@ -26,6 +37,87 @@
     "구자욱"
    ],
    "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "김주원 이어 박건우까지⋯ NC, 집토끼 단속 성공",
+   "url": "https://www.kmib.co.kr/article/20261230501078",
+   "source": "국민일보",
+   "kind": "기사",
+   "published": "2026-12-30T02:53+09:00",
+   "summary": "프로야구 NC 다이노스가 김주원(24)에 이어 박건우(36)까지 붙잡으며 집토끼 단속에 성공했다. 내야와 외야의 핵심 자원을 비(非)자유계약선수(FA) 다년 계약으로 묶으면서 향후 몇 년간 팀의 주축이 될 선수들을 확보했다. NC는 30일 외야수 박건",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "54억 받던 한화 최재훈, 손아섭처럼 1억 계약하나",
+   "url": "https://www.msn.com/ko-kr/news/other/54%EC%96%B5-%EB%B0%9B%EB%8D%98-%ED%95%9C%ED%99%94-%EC%B5%9C%EC%9E%AC%ED%9B%88-%EC%86%90%EC%95%84%EC%84%AD%EC%B2%98%EB%9F%BC-1%EC%96%B5-%EA%B3%84%EC%95%BD%ED%95%98%EB%82%98/ar-AA2kA2xM",
+   "source": "뷰어스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-30T02:50+09:00",
+   "summary": "불과 지난해까지만 해도 한화 이글스의 주전 포수를 이야기할 때 최재훈을 빼놓을 수 없었습니다. 안정적인 수비와 노련한 투수 리드, 포수라는 포지션을 고려하면 나쁘지 않은 타격 능력까지 갖춘 선수였죠. 그런데 불과 1년 사이 상황이 크게 달라졌습니다. ",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "최재훈"
+   ],
+   "teams": [
+    "한화"
+   ]
+  },
+  {
+   "title": "'일찍 잔류 계약' SSG 최지훈 \"진심으로 팀에 남고 싶었어…후회는 없다\"",
+   "url": "https://www.newsis.com/view/NISX20261230_0003929491",
+   "source": "뉴시스",
+   "kind": "기사",
+   "published": "2026-12-30T02:41+09:00",
+   "summary": "[서울=뉴시스]김희준 기자 = 이번 겨울 프리에이전트(FA) 시장에서 영입전이 치열해지며 선수들의 몸값이 치솟았다. '광풍'이라고 해도 과하게 느껴지지 않는 스토브리그다. FA 22명 중 15명이 사인을 마쳤는데, 계약 총액을 따지면 998억원에 달한",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "최지훈"
+   ],
+   "teams": [
+    "SSG"
+   ]
+  },
+  {
+   "title": "원태인·페디 영입 불발, NC는 집토끼를 잡는 선택을 해버려…박건우 4년 60억 다년계약, 사실상 '종신 NC'",
+   "url": "https://www.spochoo.com/news/articleView.html?idxno=133365",
+   "source": "스포츠춘추",
+   "kind": "기사",
+   "published": "2026-12-30T02:05+09:00",
+   "summary": "[더게이트]NC 다이노스가 베테랑 외야수 박건우와 4년 총액 60억원의 비FA 다년계약을 체결했다. 올겨울 원태인 영입과 에릭 페디 복귀를 추진했으나 뜻을 이루지 못한 NC는 '집토끼 단속'으로 빠르게 피봇을 시도, 유격수 김주원에 이어 박건우까지 다",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "NC",
+    "삼성"
+   ]
+  },
+  {
+   "title": "'와' NC 초대박! '8년 308억' 구자욱과 같은 '현역 최고 타율' 박건우 10년 160억에 묶었다",
+   "url": "https://www.starnewskorea.com/sports/2026/12/30/2026123014071146089",
+   "source": "스타뉴스",
+   "kind": "기사",
+   "published": "2026-12-30T01:23+09:00",
+   "summary": "NC 다이노스가 이번 겨울 스토브리그에서 실속 있는 장기 계약에 성공했다. '8년 308억원'으로 SSG 랜더스와 초대형 계약을 맺은 구자욱(33)과 같은 KBO리그 현역 최고 통산 타율을 기록 중인 외야수 박건우(36)를 누적 계약 기간 10년 총액",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "NC",
+    "SSG",
     "삼성"
    ]
   },
@@ -77,6 +169,38 @@
    "teams": []
   },
   {
+   "title": "NC, 박건우 미리 잡았다…‘4년 60억원’ 비FA 다년계약",
+   "url": "https://sports.khan.co.kr/article/202612301317003",
+   "source": "스포츠경향",
+   "kind": "기사",
+   "published": "2026-12-30T00:34+09:00",
+   "summary": "프로야구 NC가 외야수 박건우(36)와 비FA 다년계약을 체결했다. 2027시즌을 마치고 FA 자격을 얻는 외야수 박건우를 미리 붙잡아 불확실성을 지웠다. NC구단은 “29일 박건우 선수와 4년 총액 ...",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "‘KBO 역대 최초’ 5년 계약 종료→FA 대신 ‘백의종군’…308억 구자욱 합류에 줄어든 입지, 한유섬 반등할 수 있을까",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553824676",
+   "source": "스포탈코리아",
+   "kind": "기사",
+   "published": "2026-12-29T23:08+09:00",
+   "summary": "SSG 랜더스는 지난 3일 FA 외야수 구자욱과 8년 총액 308억 원이라는 초대형 계약을 맺었다. 뒤이어 11일에는 삼성이 구자욱의 보상 선수로 좌완 투수 박시후를 지명했다. 일각에서 SSG가 전략적으로 고액 연봉을 받는 베테랑 야수를 보호 명단에 ",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "구자욱",
+    "한유섬"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
    "title": "김구라, SSG 이적 구자욱 향해 \"그래도 삼성 우승시켰잖아\"",
    "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EA%B9%80%EA%B5%AC%EB%9D%BC-ssg-%EC%9D%B4%EC%A0%81-%EA%B5%AC%EC%9E%90%EC%9A%B1-%ED%96%A5%ED%95%B4-%EA%B7%B8%EB%9E%98%EB%8F%84-%EC%82%BC%EC%84%B1-%EC%9A%B0%EC%8A%B9%EC%8B%9C%EC%BC%B0%EC%9E%96%EC%95%84/ar-AA2kzpfO",
    "source": "뉴시스 on MSN",
@@ -123,6 +247,20 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "[프로야구] NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+   "url": "https://www.newspim.com/news/view/20261230000736",
+   "source": "뉴스핌",
+   "kind": "기사",
+   "published": "2026-12-29T21:07+09:00",
+   "summary": "[서울=뉴스핌] 남정훈 기자 = NC가 핵심 전력 지키기에 속도를 내고 있다. 유격수 김주원과 KBO리그 역대 최대 규모의 비FA 다년계약을 맺은 데 이어 중심타자 박건우까지 일찌감치 붙잡았다.NC는 30일 \"29일 박건우 선수와 4년 총액 60억원(",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [],
+   "teams": [
+    "NC"
    ]
   },
   {
@@ -232,6 +370,23 @@
    ]
   },
   {
+   "title": "미계약 FA 7명 해 넘기나…1000억원 앞두고 잠잠",
+   "url": "https://www.sidae.com/article/2026122909323039312",
+   "source": "sidae",
+   "kind": "기사",
+   "published": "2026-12-29T10:51+09:00",
+   "summary": "프로야구 자유계약선수(FA) 시장이 역대 최고액을 찍은 후 멈춰 섰다. 미계약 FA 7명의 거취도 여전히 안갯속이다. 지난 21일 포수 박동원이 LG트윈스를 떠나 두산 베어스와 4년 최대 50억원에 계약한 뒤 새 소식이 없다. FA 자격을 얻은 22명",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
+   ]
+  },
+  {
    "title": "2026년의 한국야구, 황금기인가 착시인가",
    "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751263",
    "source": "KBS 뉴스",
@@ -324,25 +479,6 @@
    "teams": [
     "SSG",
     "삼성"
-   ]
-  },
-  {
-   "title": "미계약 FA 7명 해 넘기나…1000억원 앞두고 잠잠",
-   "url": "https://sports.news.nate.com/view/20261229n08005",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-29T00:59+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 보상선수 부담에 타 구단 이적 난항 NC 권희동 협상은 이견 크지 않아 시간 흘러갈수록 주도권은 구단쪽 프로야구 자유계약선수(FA) 시장이 지난 21일 박동원의 두산 베어스행 이후 추가 계약 소식이 들리지 않고 ",
-   "via": "bing_news",
-   "collected": "2026-12-30T10:25+09:00",
-   "players": [
-    "박동원",
-    "권희동"
-   ],
-   "teams": [
-    "LG",
-    "NC",
-    "두산"
    ]
   },
   {
@@ -3372,16 +3508,18 @@
   },
   {
    "title": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
-   "url": "https://www.yna.co.kr/view/AKR20261223134300007",
-   "source": "연합뉴스",
+   "url": "https://www.fnnews.com/news/202612231551232153",
+   "source": "파이낸셜뉴스",
    "kind": "기사",
-   "published": "2026-12-23T16:50+09:00",
-   "summary": "(서울=연합뉴스) 프로야구 NC 다이노스는 유격수 김주원과 연봉 252억원, 옵션 58억원을 합쳐 10년간 310억원에 달하는 비 (非) 자유계약선수 (FA) 다년계약을 체결했다고 23일 밝혔다. 2026.12.23 [NC 다이노스 제공. 재판매 및 ",
+   "published": "2026-12-23T16:51+09:00",
+   "summary": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물 계약 총액 역대 최고치 998억원…한 명만 더 사인하면 1천억 돌파 노시환 307억원→구자욱 308억원→김주원 310억원…경쟁하듯 최고액 행진 (서울=연합뉴스) 장현구 기자 = 단일 시",
    "via": "bing_news",
-   "collected": "2026-12-24T05:54+09:00",
-   "players": [],
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "구자욱"
+   ],
    "teams": [
-    "NC"
+    "삼성"
    ]
   },
   {
@@ -12639,6 +12777,22 @@
    ]
   },
   {
+   "title": "‘두 번째 FA도 KT와 함께’ 베테랑 김상수, 2+1년 최대 18억원에 잔류",
+   "url": "https://www.sportsworldi.com/newsView/20261214504741",
+   "source": "스포츠월드",
+   "kind": "기사",
+   "published": "2026-12-14T15:20+09:00",
+   "summary": "내야의 중심을 잡아줄 베테랑을 붙잡았다. 프로야구 KT가 김상수(36)와 동행을 이어간다. KT는 14일 김상수와 2+1년 최대 18억원(계약금 6억원·연봉 총액 9억원·인센티브 3억원)에 자유계약(FA)을 체결했다.",
+   "via": "bing_news",
+   "collected": "2026-12-30T17:24+09:00",
+   "players": [
+    "김상수"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
    "title": "프로야구 FA사상 첫 '천억 시대' 눈앞… 치솟는 몸값은 과열일까? / KBS 2026.12.14.",
    "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa%EC%82%AC%EC%83%81-%EC%B2%AB-%EC%B2%9C%EC%96%B5-%EC%8B%9C%EB%8C%80-%EB%88%88%EC%95%9E-%EC%B9%98%EC%86%9F%EB%8A%94-%EB%AA%B8%EA%B0%92%EC%9D%80-%EA%B3%BC%EC%97%B4%EC%9D%BC%EA%B9%8C-kbs-2026-12-14/vi-AA2jwSr3",
    "source": "KBS 뉴스 on MSN",
@@ -13226,176 +13380,6 @@
    ],
    "teams": [
     "KT"
-   ]
-  },
-  {
-   "title": "[AI그래픽] KBO FA 체결 현황(14일)…계약 완료 11명(잔류 9, 이적 2)",
-   "url": "https://www.newspim.com/news/view/20261214001275",
-   "source": "뉴스핌",
-   "kind": "기사",
-   "published": "2026-12-14T01:41+09:00",
-   "summary": "[서울=뉴스핌] 유다연 기자=KT가 14일 \"내야수 김상수와 2+1년 총액 최대 18억원(계약금 6억 원·연봉 총액 9억 원·인센티브 3억 원)에 FA 계약을 체결했다\"고 밝혔다. 이 계약으로 이번 FA 자격을 얻은 22명 가운데 11명이 계약 ...",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "'33세 외야수' 308억·100억 시대…내년에는 KIA·NC발, FA 전쟁 기다리고 있다",
-   "url": "https://www.sportschosun.com/baseball/2026-12-13/202612140100078920006062",
-   "source": "스포츠조선",
-   "kind": "기사",
-   "published": "2026-12-14T01:09+09:00",
-   "summary": "[스포츠조선 이종서 기자] 지갑이 활짝 열렸던 이번 FA 시장. 내년에도 전력 보강의 기회는 분명하게 있다. 이번 스토브리그에서 뜨거웠던 선수 중 한 명은 구자욱(33·SSG 랜더스)이었다. 삼성 라이온즈를 떠나 SSG와 8년 총액 308억 원이라는 ",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "KIA",
-    "NC",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 이적 소식에 몰려든 삼성팬들",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584556",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T00:25+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘1.25억 FA→KBO 3위’ 그런데 지지리도 운도 없다, 또 FA 앞두고 부상에 부진까지…권희동 이번에는 어떤 대우 받을까",
-   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553780894",
-   "source": "스포탈코리아",
-   "kind": "기사",
-   "published": "2026-12-14T00:25+09:00",
-   "summary": "하지만 FA 직전에 부진했던 게 너무 뼈아프다. 권희동은 다음 시즌이면 만 36세다. 한 번 꺾인 그래프가 다시 올라간다고 장담하기 힘든 나이다. 원소속팀인 NC는 물론, 보상 선수 유출까지 감수해야 하는 타 구단이 무턱대고 권희동의 반등에 베팅하기 ",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "권희동"
-   ],
-   "teams": [
-    "NC"
-   ]
-  },
-  {
-   "title": "스벅불매사유:구자욱 이적 ㅋㅋㅋㅋ",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584553",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T00:24+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 이적해서 너무 좋다",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584550",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T00:23+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "정용진은 또 똥볼찬거임 구자욱 영입 마케팅 효과는 없음",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584533",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T00:20+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성 팬들도 관심 가졌던 김상수의 거취…‘이 구단’과 FA 계약 체결",
-   "url": "https://www.wikitree.co.kr/articles/1183043",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-13T23:28+09:00",
-   "summary": "프로야구 자유계약선수 (FA) 시장에 나온 베테랑 내야수 김상수 (36)가 KT 위즈에 남는다. 이번 스토브리그에서 친정팀 삼성 라이온즈 복귀 가능성도 거론됐으나 김상수의 최종 선택은 KT였다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT",
-    "삼성"
-   ]
-  },
-  {
-   "title": "'잠실 빅보이' LG 이재원, 이보다 좋은 기회는 없다 [프로야구]",
-   "url": "https://www.newsq.co.kr/news/articleView.html?idxno=501313",
-   "source": "newsq.co.kr",
-   "kind": "기사",
-   "published": "2026-12-13T23:06+09:00",
-   "summary": "기사의 본문 내용은 이 글자크기로 변경됩니다. 뉴스Q(큐) 스포츠Q 진병권 기자 / '잠실 빅보이'에게 절호의 기회가 찾아왔다. LG(엘지) 트윈스의 외야진에 변화의 바람이 불고 있다. 지난해 김현수가 KT 위즈로 이적한 데 이어 홍창기마저 지난 10",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "홍창기",
-    "이재원"
-   ],
-   "teams": [
-    "KT",
-    "LG",
-    "한화"
-   ]
-  },
-  {
-   "title": "김호령·박동원은 어디로, 1000억원은 식은 죽 먹기? FA 누적 817억원 돌파…지금부터 진정한 힘겨루기",
-   "url": "https://sports.news.nate.com/view/20261213n15429",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-13T23:01+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 2026년 6월 27일 오후 서울 잠실구장에서 열린 '2026 신한 SOL KBO리그' KIA 타이거즈와 두산 베어스 경기. KIA 김호령이 8회초 2사 1.3루서 1타점 동점타를 치고 있다./마이데일리2026년",
-   "via": "bing_news",
-   "collected": "2026-12-18T00:55+09:00",
-   "players": [
-    "김호령",
-    "박동원"
-   ],
-   "teams": [
-    "KIA",
-    "LG",
-    "두산"
    ]
   }
  ]
