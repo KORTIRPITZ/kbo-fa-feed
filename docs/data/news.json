@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-30T05:16+09:00",
+ "updated": "2026-12-30T10:25+09:00",
  "count": 800,
- "added": 62,
+ "added": 58,
  "naver": false,
- "errors": [],
+ "errors": [
+  "bing \"김민수\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"김호령\" FA: not well-formed (invalid token): line 1, column 41",
+  "bing \"최재훈\" FA: not well-formed (invalid token): line 1, column 41",
+  "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
+  "dcinside samsunglions_new 원태인: HTTP Error 403: Forbidden",
+  "dcinside samsunglions_new 구자욱: HTTP Error 403: Forbidden",
+  "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
+ ],
  "items": [
   {
    "title": "구자욱 계약기간 념글 저거는 우승 뽕에 정신 못차려서 저런 반응 나오는건가",
@@ -18,6 +26,70 @@
     "구자욱"
    ],
    "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "포수 신인왕에게 밀린 54억 포수... FA 이적 가능성은?",
+   "url": "https://www.msn.com/ko-kr/news/other/%ED%8F%AC%EC%88%98-%EC%8B%A0%EC%9D%B8%EC%99%95%EC%97%90%EA%B2%8C-%EB%B0%80%EB%A6%B0-54%EC%96%B5-%ED%8F%AC%EC%88%98-fa-%EC%9D%B4%EC%A0%81-%EA%B0%80%EB%8A%A5%EC%84%B1%EC%9D%80/ar-AA2kzbqs",
+   "source": "오마이스타 on MSN",
+   "kind": "기사",
+   "published": "2026-12-30T01:03+09:00",
+   "summary": "KBO리그 자유계약선수(FA) 시장이 단일 시즌 계약 총액 998억 원(22명 중 15명 계약)으로 역대 최고액을 경신한 뒤 일주일 넘게 숨 고르기에 들어갔다. 해를 넘길 가능성이 커진 미계약자 7인 가운데 포수는 한화 이글스에서 뛰던 최재훈(37 .",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [
+    "최재훈"
+   ],
+   "teams": [
+    "한화"
+   ]
+  },
+  {
+   "title": "트레이드 카드 수집이냐고…차명석 단장이 답하다. LG의 선택, 왜 ‘유틸리티 또 유틸리티’일까",
+   "url": "https://www.osen.co.kr/article/G1112929724",
+   "source": "OSEN",
+   "kind": "기사",
+   "published": "2026-12-30T01:00+09:00",
+   "summary": "톱타자 홍창기는 KIA 타이거즈와 4년 최대 100억 원 (계약금 40억 원, 연봉 40억 원, 옵션 20억 원) FA 계약을 했고, 주전 포수 박동원은 ‘잠실 라이벌’ 두산 베어스와 4년 최대 50억 원 (계약금 26억 원, 연봉 12억 원, 옵션 ",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [
+    "박동원",
+    "홍창기"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "두산"
+   ]
+  },
+  {
+   "title": "올겨울이 더 추운 FA 미계약자 7인",
+   "url": "https://www.joongang.co.kr/article/25491780",
+   "source": "중앙일보",
+   "kind": "기사",
+   "published": "2026-12-30T01:00+09:00",
+   "summary": "올겨울 프로야구 스토브리그에서 2027년 자유계약선수(FA) 권리를 행사한 선수는 22명이다. 이 가운데 29일까지 15명이 행선지를 찾았다. 이들의 계약 금액 총합은 998억원에 이른다. 역대 최고액을 새로 썼고, 사상 최초의 ‘1000억원 시대’가",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "김구라, SSG 이적 구자욱 향해 \"그래도 삼성 우승시켰잖아\"",
+   "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EA%B9%80%EA%B5%AC%EB%9D%BC-ssg-%EC%9D%B4%EC%A0%81-%EA%B5%AC%EC%9E%90%EC%9A%B1-%ED%96%A5%ED%95%B4-%EA%B7%B8%EB%9E%98%EB%8F%84-%EC%82%BC%EC%84%B1-%EC%9A%B0%EC%8A%B9%EC%8B%9C%EC%BC%B0%EC%9E%96%EC%95%84/ar-AA2kzpfO",
+   "source": "뉴시스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-29T21:53+09:00",
+   "summary": "코미디언 김구라가 야구선수 구자욱을 향해 이적을 언급해 당황하게 했다. 김구라는 29일 서울 마포구 MBC 미디어센터 공개홀에서 열린 '2026 MBC 방송연예대상'에서 구자욱과 함께 '올해의 예능 프로그램상' 시상자로 무대에 올랐다. 김구라는 이 부",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
     "삼성"
    ]
   },
@@ -54,6 +126,18 @@
    ]
   },
   {
+   "title": "‘얼어붙은 FA 시장’ KBO 첫 ‘FA 총액 1000억 원 오프 시즌’ 내년으로?",
+   "url": "https://sports.donga.com/sports/article/all/20261230/135289015/1",
+   "source": "스포츠동아",
+   "kind": "기사",
+   "published": "2026-12-29T20:45+09:00",
+   "summary": "[동아닷컴 조성운 기자]당장이라도 현실이 될 것으로 보이던 한국 프로야구 KBO리그 역사상 첫 누적 ‘1000억 원’ 오프 시즌 달성이 2027년으로 미뤄질 전망이다.KBO리그의 2026-27 오프 시즌에 나온 자유계약(FA)선수 계약 총액 합계는 지",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
    "title": "두산, 센터 라인에 FA 5명 배치…안방부터 외야까지 재편",
    "url": "https://news.jkn.co.kr/post/1208360",
    "source": "재경일보",
@@ -75,6 +159,18 @@
    ]
   },
   {
+   "title": "왜 해마다 'FA 미아' 위기가 속출하나...소중한 권리 행사인가, 무모한 도전인가",
+   "url": "https://www.sportschosun.com/baseball/2026-12-30/202612300100170920012687",
+   "source": "스포츠조선",
+   "kind": "기사",
+   "published": "2026-12-29T20:07+09:00",
+   "summary": "[스포츠조선 김용 기자] FA 신청, 정말 신중해야 하는 이유. 프로야구 선수에게 FA 자격 취득은 꿈과 같은 일이다. FA 계약을 2~3번씩 하며 '야구 재벌'이 된 선수들만 주목을 받으니 야구 하면 다 부자가 된다고 생각할 수 있겠지만, 데뷔 후 ",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
    "title": "언제 도장 찍나… 소속팀 못 찾는 FA 7명",
    "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EC%96%B8%EC%A0%9C-%EB%8F%84%EC%9E%A5-%EC%B0%8D%EB%82%98-%EC%86%8C%EC%86%8D%ED%8C%80-%EB%AA%BB-%EC%B0%BE%EB%8A%94-fa-7%EB%AA%85/ar-AA2kycP2",
    "source": "조선일보 on MSN",
@@ -89,31 +185,6 @@
    ],
    "teams": [
     "삼성"
-   ]
-  },
-  {
-   "title": "올겨울이 더 추운 FA 미계약자 7인",
-   "url": "https://www.msn.com/ko-kr/entertainment/news/%EC%98%AC%EA%B2%A8%EC%9A%B8%EC%9D%B4-%EB%8D%94-%EC%B6%94%EC%9A%B4-fa-%EB%AF%B8%EA%B3%84%EC%95%BD%EC%9E%90-7%EC%9D%B8/ar-AA2kypen",
-   "source": "중앙일보 on MSN",
-   "kind": "기사",
-   "published": "2026-12-29T16:02+09:00",
-   "summary": "김민혁, 김민수, 한승혁, 오윤석, 최재훈, 박치국, 권희동(왼쪽 위에서부터 시계방향) 올겨울 프로야구 스토브리그에서 2027년 자유계약선수(FA) 권리를 행사한 선수는 22명이다. 이 가운데 29일까지 15명이 행선지를 찾았다. 이들의 계약 금액 총",
-   "via": "bing_news",
-   "collected": "2026-12-30T05:16+09:00",
-   "players": [
-    "김민수",
-    "한승혁",
-    "오윤석",
-    "김민혁",
-    "박치국",
-    "권희동",
-    "최재훈"
-   ],
-   "teams": [
-    "KT",
-    "NC",
-    "두산",
-    "한화"
    ]
   },
   {
@@ -256,6 +327,25 @@
    ]
   },
   {
+   "title": "미계약 FA 7명 해 넘기나…1000억원 앞두고 잠잠",
+   "url": "https://sports.news.nate.com/view/20261229n08005",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-29T00:59+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 보상선수 부담에 타 구단 이적 난항 NC 권희동 협상은 이견 크지 않아 시간 흘러갈수록 주도권은 구단쪽 프로야구 자유계약선수(FA) 시장이 지난 21일 박동원의 두산 베어스행 이후 추가 계약 소식이 들리지 않고 ",
+   "via": "bing_news",
+   "collected": "2026-12-30T10:25+09:00",
+   "players": [
+    "박동원",
+    "권희동"
+   ],
+   "teams": [
+    "LG",
+    "NC",
+    "두산"
+   ]
+  },
+  {
    "title": "원태인 4년 195억 잔류…삼성, 2027 '선발왕국' 승부수",
    "url": "https://www.msn.com/ko-kr/news/other/%EC%9B%90%ED%83%9C%EC%9D%B8-4%EB%85%84-195%EC%96%B5-%EC%9E%94%EB%A5%98-%EC%82%BC%EC%84%B1-2027-%EC%84%A0%EB%B0%9C%EC%99%95%EA%B5%AD-%EC%8A%B9%EB%B6%80%EC%88%98/ar-AA2kvsDb",
    "source": "톱스타뉴스 on MSN",
@@ -312,23 +402,6 @@
    "collected": "2026-12-29T12:59+09:00",
    "players": [],
    "teams": []
-  },
-  {
-   "title": "미계약 FA 7명 해 넘기나…1000억원 앞두고 잠잠",
-   "url": "https://www.sidae.com/article/2026122909323039312",
-   "source": "sidae",
-   "kind": "기사",
-   "published": "2026-12-28T20:50+09:00",
-   "summary": "프로야구 자유계약선수(FA) 시장이 역대 최고액을 찍은 후 멈춰 섰다. 미계약 FA 7명의 거취도 여전히 안갯속이다. 지난 21일 포수 박동원이 LG트윈스를 떠나 두산 베어스와 4년 최대 50억원에 계약한 뒤 새 소식이 없다. FA 자격을 얻은 22명",
-   "via": "bing_news",
-   "collected": "2026-12-29T12:59+09:00",
-   "players": [
-    "박동원"
-   ],
-   "teams": [
-    "LG",
-    "두산"
-   ]
   },
   {
    "title": "LG, 유틸리티맨 집합소 됐다",
@@ -13323,86 +13396,6 @@
     "KIA",
     "LG",
     "두산"
-   ]
-  },
-  {
-   "title": "원태인 본인 첫 제시금액이랑 칩 최종 계약이랑 차이 크다고 했음",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584197",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-13T22:57+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T08:43+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "삼성라이온즈 블루 그 자체 원태인…FA 잔류 후, 선순환 이어져",
-   "url": "https://www.msn.com/ko-kr/entertainment/%EC%9D%BC%EB%B0%98/%EC%82%BC%EC%84%B1%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88-%EB%B8%94%EB%A3%A8-%EA%B7%B8-%EC%9E%90%EC%B2%B4-%EC%9B%90%ED%83%9C%EC%9D%B8-fa-%EC%9E%94%EB%A5%98-%ED%9B%84-%EC%84%A0%EC%88%9C%ED%99%98-%EC%9D%B4%EC%96%B4%EC%A0%B8/ar-AA2jt0w3",
-   "source": "대구MBC on MSN",
-   "kind": "기사",
-   "published": "2026-12-13T22:40+09:00",
-   "summary": "원소속 팀인 삼성라이온즈 잔류로 FA 계약을 마무리한 원태인이 긍정적 계약 효과를 연이어 보여주면서 눈길을 끌고 있습니다.지난 6일 원태인은 삼성과 계약 기간 4년, 계약금 100억 원, 연봉 80억 원에 인센티브 15억 원을 포함해 최대 195억 원",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "kt, 집토끼 단속 시작됐다...김상수와 2+1년 18억원 FA계약",
-   "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/14/20261214500087",
-   "source": "서울신문",
-   "kind": "기사",
-   "published": "2026-12-13T22:31+09:00",
-   "summary": "kt가 베테랑 유격수 김상수와 2+1년 최대 18억원 조건으로 FA 계약을 맺었다. 계약금 6억원, 연봉 총액 9억원, 인센티브 3억원이다. 김상수는 2023시즌부터 kt에서 4시즌을 뛰며 내야진의 중심을 맡았다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "kt 김상수와 2+1년 FA 계약…최대 18억원",
-   "url": "https://news.jkn.co.kr/post/1164204",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-13T22:24+09:00",
-   "summary": "프로야구 kt wiz가 베테랑 내야수 김상수와 2+1년, 최대 18억 원 규모의 자유계약선수 계약을 체결했다. kt는 안정적인 수비와 높은 출루율을 갖춘 김상수가 팀 내야진의 중심을 잡아주기를 기대한다고 밝혔다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "KT, 베테랑 내야수 김상수와 2+1년 최대 18억원 FA 계약",
-   "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96911",
-   "source": "미디어파인",
-   "kind": "기사",
-   "published": "2026-12-13T22:05+09:00",
-   "summary": "프로야구 KT 위즈가 베테랑 내야수 김상수(36)를 붙잡으며 내야진의 안정감을 더했다. KT는 14일 자유계약선수(FA) 김상수와 계약 기간 2+1년, 최대 18억원에 계약을 체결했다고 밝혔다. 세부 조건은 계약금 6억원, 연봉 총액 9억원, 인센티브",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
    ]
   }
  ]
