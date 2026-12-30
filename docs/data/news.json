@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T01:26+09:00",
+ "updated": "2026-12-31T07:22+09:00",
  "count": 800,
- "added": 63,
+ "added": 53,
  "naver": false,
  "errors": [
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
@@ -10,6 +10,49 @@
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "프로야구 FA 미계약 7명 전원 보상 규정에 발목…원소속팀과 협상 이어간다",
+   "url": "https://www.wikitree.co.kr/articles/1187812",
+   "source": "위키트리",
+   "kind": "기사",
+   "published": "2026-12-30T20:34+09:00",
+   "summary": "올겨울 프로야구 FA 시장에 남은 미계약 선수 7명의 거취가 연말을 앞두고도 갈피를 잡지 못하고 있다. 7명 모두 영입 구단이 원소속팀에 보상을 해야 하는 등급이어서 다른 팀으로 옮기기도 쉽지 않아 보인다. 이들이 어떤 조건에 도장을 찍느냐에 따라 F",
+   "via": "bing_news",
+   "collected": "2026-12-31T07:22+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "김주원에 박건우까지, 비FA 계약으로만 370억…NC의 내실 다지기",
+   "url": "https://www.fnnews.com/news/202612310601383489",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-30T17:01+09:00",
+   "summary": "(서울=뉴스1) 서장원 기자 = 프로야구 프리에이전트(FA) 시장에서 쓴맛을 본 NC 다이노스가 김주원, 박건우 등 핵심 선수들과 비FA 다년계약을 하며 내실 다지기에 나섰다. 시장에 FA 선수들이 아직 남아 있지만, 사실상 시장 철수를 선언하고 전력",
+   "via": "bing_news",
+   "collected": "2026-12-31T07:22+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "원태인 놓쳤지만 빈손 철수는 안했다? 일주일만에 370억 쏟아부은 대반전",
+   "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177580013181",
+   "source": "스포츠조선",
+   "kind": "기사",
+   "published": "2026-12-30T16:06+09:00",
+   "summary": "외부 FA 영입은 단 한명도 없었다. 그런데 일주일 만에 무려 370억원짜리 계약을 성사시켰다. NC 다이노스가 확실한 내부 단속에 나섰다. NC는 30일 외야수 박건우와의 비 FA 다년계약을 공식 발표했다.",
+   "via": "bing_news",
+   "collected": "2026-12-31T07:22+09:00",
+   "players": [
+    "원태인"
+   ],
+   "teams": [
+    "NC",
+    "삼성"
+   ]
+  },
   {
    "title": "원태인 놓친 NC, 통 큰 베팅…박건우와 4년 총액 60억 원 비FA 다년계약",
    "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EC%9B%90%ED%83%9C%EC%9D%B8-%EB%86%93%EC%B9%9C-nc-%ED%86%B5-%ED%81%B0-%EB%B2%A0%ED%8C%85-%EB%B0%95%EA%B1%B4%EC%9A%B0%EC%99%80-4%EB%85%84-%EC%B4%9D%EC%95%A1-60%EC%96%B5-%EC%9B%90-%EB%B9%84fa-%EB%8B%A4%EB%85%84%EA%B3%84%EC%95%BD/ar-AA2kBf8q",
@@ -26,18 +69,6 @@
     "NC",
     "삼성"
    ]
-  },
-  {
-   "title": "프로야구 FA 미계약 7명 전원 보상 규정에 발목…원소속팀과 협상 이어간다",
-   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa-%EB%AF%B8%EA%B3%84%EC%95%BD-7%EB%AA%85-%EC%A0%84%EC%9B%90-%EB%B3%B4%EC%83%81-%EA%B7%9C%EC%A0%95%EC%97%90-%EB%B0%9C%EB%AA%A9-%EC%9B%90%EC%86%8C%EC%86%8D%ED%8C%80%EA%B3%BC-%ED%98%91%EC%83%81-%EC%9D%B4%EC%96%B4%EA%B0%84%EB%8B%A4/ar-AA2kC8bt",
-   "source": "위키트리 on MSN",
-   "kind": "기사",
-   "published": "2026-12-30T11:34+09:00",
-   "summary": "올겨울 FA 시장에서 7명의 미계약 선수들은 보상 부담으로 이적이 어려운 상황이다. 이들의 계약 여부가 FA 시장 총액 1000억 원 돌파에 영향을 미칠 전망이다.",
-   "via": "bing_news",
-   "collected": "2026-12-31T01:26+09:00",
-   "players": [],
-   "teams": []
   },
   {
    "title": "6일 만에 370억 폭탄 투하…원태인·라일리 놓친 NC, 김주원 이어 박건우까지→검증된 '집토끼' 단속으로 방향 전환",
@@ -5007,6 +5038,23 @@
    ],
    "teams": [
     "LG"
+   ]
+  },
+  {
+   "title": "[야구] 두산 베어스, FA 포수 박동원과 4년 최대 50억원 계약",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3459500",
+   "source": "천지일보",
+   "kind": "기사",
+   "published": "2026-12-22T12:42+09:00",
+   "summary": "[천지일보=강태산 기자] 프로야구 두산 베어스가 자유계약선수(FA) 포수 박동원(36)을 영입했다.두산은 박동원과 계약금 26억원, 연봉 총액 12억원, 인센티브 12억원 등 4년 최대 총액 50억원에 계약했다고 21일 밝혔다.박동원은 2009년 2차",
+   "via": "bing_news",
+   "collected": "2026-12-31T07:22+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
    ]
   },
   {
@@ -13328,60 +13376,6 @@
    ],
    "teams": [
     "KT"
-   ]
-  },
-  {
-   "title": "? 구자욱 fa 계약 템퍼링이라는데??",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584857",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T09:16+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 원태인 fa시장 열리고 젤 웃겼던게",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19584854",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T09:14+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "원태인",
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "'39세 양의지 55억·37세 김태군 25억' 36세 박동원 얼마가 적정가인가... 홍창기 떠난 LG도 느긋할 수 없다",
-   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/39%EC%84%B8-%EC%96%91%EC%9D%98%EC%A7%80-55%EC%96%B5-37%EC%84%B8-%EA%B9%80%ED%83%9C%EA%B5%B0-25%EC%96%B5-36%EC%84%B8-%EB%B0%95%EB%8F%99%EC%9B%90-%EC%96%BC%EB%A7%88%EA%B0%80-%EC%A0%81%EC%A0%95%EA%B0%80%EC%9D%B8%EA%B0%80-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EB%96%A0%EB%82%9C-lg%EB%8F%84-%EB%8A%90%EA%B8%8B%ED%95%A0-%EC%88%98-%EC%97%86%EB%8B%A4/ar-AA2jv7RB",
-   "source": "스타뉴스 on MSN",
-   "kind": "기사",
-   "published": "2026-12-14T09:01+09:00",
-   "summary": "LG 트윈스 29년 무관의 역사를 끝낸 주역 중 하나인 홍창기(33)가 프리에이전트(FA)로 떠났다. 이제 LG에 남은 내부 FA는 박동원(36)이다. 홍창기는 지난 10일 KIA 타이거즈와 4년 최대 100억 원에 계약하며 11년간 몸담은 LG를 떠",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김태군",
-    "박동원",
-    "홍창기",
-    "양의지"
-   ],
-   "teams": [
-    "KIA",
-    "LG",
-    "두산"
    ]
   }
  ]
