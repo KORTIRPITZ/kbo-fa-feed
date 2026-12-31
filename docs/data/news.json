@@ -1,22 +1,380 @@
 {
- "updated": "2026-12-31T19:20+09:00",
+ "updated": "2027-01-01T03:00+09:00",
  "count": 800,
- "added": 77,
+ "added": 75,
  "naver": false,
  "errors": [
-  "bing \"김민수\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"김호령\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"서진용\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"김성현\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"박승욱\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"박상원\" FA: not well-formed (invalid token): line 1, column 41",
-  "bing \"최재훈\" FA: not well-formed (invalid token): line 1, column 41",
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 원태인: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 구자욱: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "구자욱·원태인·홍창기가 60% 쓸어갔다…사상 첫 FA '1000억 시대'의 빛과 그림자",
+   "url": "https://www.msn.com/ko-kr/sports/basketball/%EA%B5%AC%EC%9E%90%EC%9A%B1-%EC%9B%90%ED%83%9C%EC%9D%B8-%ED%99%8D%EC%B0%BD%EA%B8%B0%EA%B0%80-60-%EC%93%B8%EC%96%B4%EA%B0%94%EB%8B%A4-%EC%82%AC%EC%83%81-%EC%B2%AB-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EC%9D%98-%EB%B9%9B%EA%B3%BC-%EA%B7%B8%EB%A6%BC%EC%9E%90/ar-AA2kEGHf",
+   "source": "노컷뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-31T18:46+09:00",
+   "summary": "구자욱. 연합뉴스 한국 프로야구 자유계약선수(FA) 시장이 마침내 사상 첫 '1000억원 시대'의 막을 올렸다. 해를 넘길 것이라는 예상을 깨고 2026년의 마지막 날 극적인 계약이 성사되면서, KBO리그 스토브리그 역사에 새로운 이정표가 세워졌다. ",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "홍창기"
+   ],
+   "teams": [
+    "LG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "KT, 창단 멤버 김민혁과 4년 최대 20억 FA 계약…KBO FA 시장 사상 최초 1천억 돌파",
+   "url": "https://www.mediapen.com/news/view/1148360",
+   "source": "미디어펜",
+   "kind": "기사",
+   "published": "2026-12-31T18:28+09:00",
+   "summary": "2026년의 마지막 날인 31일 KT 위즈가 내부 FA인 외야수 김민혁 (31)과 최대 20억원에 FA 계약을 했다고 발표했다. 김민혁은 계약기간 4년, 계약금 8억원, 연봉 총액 10억원, 인센티브 2억원 등 최대 20억원에 샤인하고 KT에 잔류했다",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "프로야구 FA 1000억 시대 열렸다",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EC%97%B4%EB%A0%B8%EB%8B%A4/ar-AA2kGW0q",
+   "source": "동아일보 on MSN",
+   "kind": "기사",
+   "published": "2026-12-31T17:40+09:00",
+   "summary": "프로야구 자유계약선수(FA) 시장이 사상 최초로 연간 1000억 원 시대를 열었다. 2026년의 마지막 날인 31일 KT가 창단 멤버 김민혁(32·외야수·사진)과 4년 총액 20억 원(계약금 8억 원, 연봉 10억 원, 인센티브 2억 원)에 FA 계약",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "프로야구 FA 시장 총액 1018억 돌파…역대 최고액 경신",
+   "url": "https://news.jkn.co.kr/post/1216024",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-31T17:36+09:00",
+   "summary": "프로야구 FA 시장이 kt 김민혁과의 계약으로 누적 총액 1018억원을 달성하며 역대 최고액 기록을 경신했다. 이는 종전 최고 기록인 2022시즌 989억원을 넘어 사상 처음으로 1000억원을 돌파한 수치다. 구자욱, 원태인, 홍창기 등 100억원대 ",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "김민혁",
+    "홍창기"
+   ],
+   "teams": [
+    "KT",
+    "LG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "프로야구 FA 시장 사상 첫 1천억 돌파",
+   "url": "https://www.mk.co.kr/news/sports/12247079",
+   "source": "매일경제",
+   "kind": "기사",
+   "published": "2026-12-31T17:34+09:00",
+   "summary": "프로야구 자유계약선수(FA) 시장이 사상 처음으로 1000억원 시대가 열렸다. 3년 연속 관중 1000만명을 돌파하면서 역대 최고의 인기를 누리고 있는 프로야구의 흥행 열기가 스토브리그까지 이어졌다. kt wiz는 31일 외야수 김민혁과 계약 기간 4",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "FA 김민혁, 4년 20억원에 kt 잔류...2026년 마지막 날 FA 계약 총액 1000억원 돌파",
+   "url": "https://www.seoul.co.kr/news/sport/baseball/2026/12/31/20261231500183",
+   "source": "서울신문",
+   "kind": "기사",
+   "published": "2026-12-31T17:24+09:00",
+   "summary": "김민혁이 4년 총액 20억원에 kt 위즈에 잔류했다. kt는 계약금 8억원, 연봉 10억원, 인센티브 2억원 조건을 공개했다. 올해 FA 계약 총액은 1018억원이 됐고, 종전 최대였던 2022년 989억원을 넘어섰다. 시장에는 아직 6명이 남아 있어",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "김민혁 kt 잔류로 2027 FA 시장 1천18억원…역대 최고액",
+   "url": "https://news.jkn.co.kr/post/1215908",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-31T17:11+09:00",
+   "summary": "김민혁이 kt wiz와 4년 최대 20억원에 계약하면서 2027년 프로야구 자유계약선수(FA) 시장 계약 총액이 1천18억원으로 늘었다. 단일 시즌 FA 시장에서 계약 총액이 1천억원을 넘어선 것은 이번이 처음이며, 22명의 승인 선수 가운데 16명이",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "창단 멤버 김민혁, kt 잔류…5시즌 연속 세 자릿수 안타 친 콘택트 외야수",
+   "url": "https://www.wikitree.co.kr/articles/1188081",
+   "source": "위키트리",
+   "kind": "기사",
+   "published": "2026-12-31T17:03+09:00",
+   "summary": "kt wiz가 내부 FA (자유계약선수) 외야수 김민혁 (31)을 4년 최대 20억 원에 붙잡았다. 이 계약이 더해지면서 이번 FA 시장 계약 총액은 1,018억 원이 됐다. 프로야구 단일 시즌 FA 계약 총액이 1천억 원을 넘어선 것은 처음이다.",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "김민혁, 최대 20억에 kt 잔류…FA 계약 총액 1000억 돌파",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012371",
+   "source": "아시아투데이",
+   "kind": "기사",
+   "published": "2026-12-31T16:46+09:00",
+   "summary": "프로야구 kt wiz가 외야수 김민혁(31)과 동행을 이어간다. 구단 창단 때부터 함께한 프랜차이즈 선수를 자유계약선수(FA) 시장에서 지키며 전력 안정과 팀의 연속성이라는 두 가지 목표를 동시에 잡았다.kt는 31일 김민혁과 계약기간 4년, 최대 2",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "KT, FA 외야수 김민혁 붙잡았다…4년 최대 20억 원",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918442",
+   "source": "SBS 뉴스",
+   "kind": "기사",
+   "published": "2026-12-31T16:27+09:00",
+   "summary": "프로야구 kt가 내부 자유계약선수(FA)인 외야수 김민혁(31)을 붙잡았습니다. kt 구단은 오늘(31일) 김민혁과 계약기간 4년, 계약금 8억 원, 연봉 총액 10억 원, 인센티브 2억 원 등 최대 20억 원에 계약했다고 발표했습니다. 2014년 k",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "KT 위즈, 내부 FA 김민혁과 4년 최대 20억원 계약",
+   "url": "https://www.dailian.co.kr/news/view/1734512/KT-%EC%9C%84%EC%A6%88-%EB%82%B4%EB%B6%80-FA-%EA%B9%80%EB%AF%BC%ED%98%81%EA%B3%BC-4%EB%85%84-2026",
+   "source": "데일리안",
+   "kind": "기사",
+   "published": "2026-12-31T16:18+09:00",
+   "summary": "프로야구 KT 위즈가 내부 자유계약선수(FA)인 외야수 김민혁(31)을 붙잡았다.KT 구단은 31일 김민혁과 계약기간 4년, 계약금 8억원, 연봉 총액 10억원, 인센티브 2억원 등 최대 20억원에 계약했다고 발표했다.2014년 KT의 2차 6라운드(",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "韓 야구 최초 기록! 구자욱+원태인으로 500억 찍더니, 결국 FA 총액 1000억 넘었다",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027865",
+   "source": "SPOTV NEWS",
+   "kind": "기사",
+   "published": "2026-12-31T16:02+09:00",
+   "summary": "3년 연속 1000만 관중, 2년 연속 1200만 관중을 돌파하며 시장을 키운 한국 프로야구가 선수들의 몸값에도 크게 투자하고 있다. 2027년도 FA 계약이 전부 끝나지도 않았는데 이미 총액 1000억 원을 돌파했다.",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "원태인",
+    "구자욱"
+   ],
+   "teams": [
+    "삼성"
+   ]
+  },
+  {
+   "title": "2026년 마지막 날 사인한 김민혁…사상 첫 FA '1000억 시대' 열었다",
+   "url": "https://www.fnnews.com/news/202612311452397146",
+   "source": "파이낸셜뉴스",
+   "kind": "기사",
+   "published": "2026-12-31T15:51+09:00",
+   "summary": "(서울=뉴스1) 서장원 기자 = 2026년 마지막 날 김민혁이 KT 위즈와 프리에이전트(FA) 계약서에 도장을 찍었다. 김민혁의 계약으로 프로야구 FA 시장은 사상 처음으로 계약 총액 1000억 원을 돌파했다.",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "김민혁, KT와 '4년 최대 20억' 계약…KBO 사상 첫 FA 1천억 시대",
+   "url": "https://m.yonhapnewstv.co.kr/news/AKR202612311439593Zi",
+   "source": "연합뉴스TV",
+   "kind": "기사",
+   "published": "2026-12-31T15:40+09:00",
+   "summary": "2026년 마지막 날, FA 김민혁이 원소속팀 KT와 계약을 맺었습니다. KT는 “외야수 김민혁과 계약금 8억 원, 연봉 10억 원, 인센티브 2억 원 등 4년 최대 20억 원에 FA 계약을 체결했다“고 오늘(31일) 발표했습니다. 김민혁은 2014년",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "[오피셜] '사상 최초' 마침내 FA 1000억 시대 열렸다! KT, 김민혁과 4년 20억원 계약→비시즌 1018억원 FA로 오갔다",
+   "url": "https://www.xportsnews.com/article/2233958",
+   "source": "엑스포츠뉴스",
+   "kind": "기사",
+   "published": "2026-12-31T15:31+09:00",
+   "summary": "(엑스포츠뉴스 양정웅 기자) 2026년을 하루 남기고 마침내 KBO 리그가 'FA 1000억원' 시대를 열었다. KT 위즈가 내부 FA 김민혁과 재계약을 맺으면서 2026년 마지막 FA 계약이 나왔다. KT는 31일 \"외야수 김민혁과 4년 최대 20억",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "SSG 401억-LG·롯데 0…KBO FA 첫 1000억원 돌파",
+   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/ssg-401%EC%96%B5-lg-%EB%A1%AF%EB%8D%B0-0-kbo-fa-%EC%B2%AB-1000%EC%96%B5%EC%9B%90-%EB%8F%8C%ED%8C%8C/ar-AA2kGA5L",
+   "source": "뷰어스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-31T13:15+09:00",
+   "summary": "올겨울 KBO리그 FA 계약 총액이 1018억원으로 역대 최다를 새로 쓰며 사상 처음 1000억원을 넘어섰다.올겨울 KBO리그 자유계약선수(FA) 몸값 총액이 사상 처음 1000억원을 넘어섰다.31일 KBO리그에 따르면 이날 KT 위즈 김민혁이 4년간",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT",
+    "LG",
+    "SSG",
+    "롯데"
+   ]
+  },
+  {
+   "title": "[신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국인 선수 공동 1위!…'유격수 변신' 김도영도 핫 이슈→안우진 ...",
+   "url": "https://www.xportsnews.com/article/2234080",
+   "source": "엑스포츠뉴스",
+   "kind": "기사",
+   "published": "2026-12-31T11:59+09:00",
+   "summary": "(엑스포츠뉴스 김현기 기자) 엑스포츠뉴스 야구 담당 기자들은 2027 KBO리그에서 가장 주목할 만한 국내 선수로 거액의 FA 계약을 체결한 SSG 랜더스 구자욱과 올 가을 메이저리그 포스팅을 앞두고 있는 두산 베어스 파이어볼러 곽빈을 꼽았다.구자욱과",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "구자욱"
+   ],
+   "teams": [
+    "SSG",
+    "두산",
+    "삼성"
+   ]
+  },
+  {
+   "title": "무려 1000억 터졌다… 역대급 FA 시장, 어떻게 가능했나? 닥치고 우승, 무조건 성적 → 미래보다 당장 내년 승부 목표",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EB%AC%B4%EB%A0%A4-1000%EC%96%B5-%ED%84%B0%EC%A1%8C%EB%8B%A4-%EC%97%AD%EB%8C%80%EA%B8%89-fa-%EC%8B%9C%EC%9E%A5-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B0%80%EB%8A%A5%ED%96%88%EB%82%98-%EB%8B%A5%EC%B9%98%EA%B3%A0-%EC%9A%B0%EC%8A%B9-%EB%AC%B4%EC%A1%B0%EA%B1%B4-%EC%84%B1%EC%A0%81-%EB%AF%B8%EB%9E%98%EB%B3%B4%EB%8B%A4-%EB%8B%B9%EC%9E%A5-%EB%82%B4%EB%85%84-%EC%8A%B9%EB%B6%80-%EB%AA%A9%ED%91%9C/ar-AA2kFFt4",
+   "source": "엑스포츠뉴스 on MSN",
+   "kind": "기사",
+   "published": "2026-12-31T11:37+09:00",
+   "summary": "(엑스포츠뉴스 김지수 기자) KBO리그 스토브리그가 역대급으로 뜨겁게 불타오르고 있다. FA(자유계약선수) 제도 도입 이후 처음으로 단일 시즌 계약 총액이 1000억원을 넘어섰다. 프로야구 인기가 하늘을 치솟고 있는 가운데 대부분의 구단들이 '윈 나우",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "구자욱 308억원·원태인 195억원 둘이서 49.4%…사상 첫 FA 1000억 벽 뚫었다' 역대급 돈 잔치",
+   "url": "https://www.sportschosun.com/baseball/2026-12-31/202701010100001610013558",
+   "source": "스포츠조선",
+   "kind": "기사",
+   "published": "2026-12-31T11:06+09:00",
+   "summary": "[스포츠조선 고재완 기자] KBO리그가 2026년의 마지막 날 사상 첫 'FA 1000억원 시대'의 문을 활짝 열었다. KT 위즈가 내부 FA 외야수 김민혁(31)과 도장을 찍으면서, 이번 스토브리그 FA 계약 총액이 1018억원으로 치솟아 종전 역대",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "원태인",
+    "구자욱",
+    "김민혁"
+   ],
+   "teams": [
+    "KT",
+    "삼성"
+   ]
+  },
+  {
+   "title": "'사상 첫 1000억 돌파' 역대급 FA 광풍…해 넘긴 미계약자 6명, 빨라진 캠프에 시간도 없다",
+   "url": "https://www.sportschosun.com/baseball/2026-12-31/202701010100002080013684",
+   "source": "스포츠조선",
+   "kind": "기사",
+   "published": "2026-12-31T11:00+09:00",
+   "summary": "2027년 FA 시장에서는 '역대급' 돈 잔치가 열렸다. KT 위즈가 지난달 31일 창단 멤버 외야수 김민혁과 4년 최대 20억원 (계약금 8억원, 연봉 총액 10억원, 인센티브 2억원)에 잔류 계약을 하면서 이번 FA 시장 계약 총액은 16명 합계 ",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "프로야구 FA 총액 사상 첫 1천억 돌파…kt, 김민혁 20억에 잔류",
+   "url": "https://www.fomos.kr/esports/news_view?entry_id=158637",
+   "source": "포모스",
+   "kind": "기사",
+   "published": "2026-12-31T10:51+09:00",
+   "summary": "프로야구 자유계약선수(FA) 시장의 단일 시즌 계약 총액이 처음으로 1천억원 고지를 넘어섰다. 31일 kt wiz가 내부 FA 외야수 김민혁(31)과 최대 20억원에 재계약하면서 2027 FA 시장 계약 총액은 1천18억원으로 불어났다. 이전 최고 기",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "오후 2시 김민혁이 버저비터였다…보상제도가 발목을 잡았나, B등급 FA 6명 미계약 새해 맞이",
+   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028022",
+   "source": "SPOTV NEWS",
+   "kind": "기사",
+   "published": "2026-12-31T09:53+09:00",
+   "summary": "[스포티비뉴스=신원철 기자] 2026년 12월 31일 오후 2시, KT 위즈가 FA 외야수 김민혁과 FA 계약을 발표했다. 이 계약이 사실상 2026년 '버저비터'가 됐다. 31일 밤 10시 현재 기준으로 B등급 FA 6명이 미계약 상태로 새해를 맞이",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
   {
    "title": "[오피셜] FA 몸값 1000억 시대, 거품 논란? 논쟁 말할 시간에 선수 육성에 투자하라",
    "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%98%A4%ED%94%BC%EC%85%9C-fa-%EB%AA%B8%EA%B0%92-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EA%B1%B0%ED%92%88-%EB%85%BC%EB%9E%80-%EB%85%BC%EC%9F%81-%EB%A7%90%ED%95%A0-%EC%8B%9C%EA%B0%84%EC%97%90-%EC%84%A0%EC%88%98-%EC%9C%A1%EC%84%B1%EC%97%90-%ED%88%AC%EC%9E%90%ED%95%98%EB%9D%BC/ar-AA2kFF6w",
@@ -34,22 +392,6 @@
    "teams": [
     "LG",
     "삼성"
-   ]
-  },
-  {
-   "title": "KT, 창단 멤버 김민혁과 4년 최대 20억 FA 계약…KBO FA 시장 사상 최초 1천억 돌파",
-   "url": "https://www.msn.com/ko-kr/news/news/kt-%EC%B0%BD%EB%8B%A8-%EB%A9%A4%EB%B2%84-%EA%B9%80%EB%AF%BC%ED%98%81%EA%B3%BC-4%EB%85%84-%EC%B5%9C%EB%8C%80-20%EC%96%B5-fa-%EA%B3%84%EC%95%BD-kbo-fa-%EC%8B%9C%EC%9E%A5-%EC%82%AC%EC%83%81-%EC%B5%9C%EC%B4%88-1%EC%B2%9C%EC%96%B5-%EB%8F%8C%ED%8C%8C/ar-AA2kFlbX",
-   "source": "미디어펜 on MSN",
-   "kind": "기사",
-   "published": "2026-12-31T09:28+09:00",
-   "summary": "KBO리그의 FA 계약 총액이 사상 최초로 1천억원을 초과하며 'FA 1000억 시대'가 열렸다. KT의 김민혁이 4년 최대 20억원에 잔류하며 기여할 예정이다.",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "김민혁"
-   ],
-   "teams": [
-    "KT"
    ]
   },
   {
@@ -71,38 +413,6 @@
     "KT",
     "LG",
     "삼성"
-   ]
-  },
-  {
-   "title": "프로야구 FA 시장 사상 첫 1천억 돌파",
-   "url": "https://www.msn.com/ko-kr/sports/basketball/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa-%EC%8B%9C%EC%9E%A5-%EC%82%AC%EC%83%81-%EC%B2%AB-1%EC%B2%9C%EC%96%B5-%EB%8F%8C%ED%8C%8C/ar-AA2kFq2i",
-   "source": "매일경제 on MSN",
-   "kind": "기사",
-   "published": "2026-12-31T08:34+09:00",
-   "summary": "김민혁(왼쪽)이 kt와 계약을 체결한 뒤 나도현 단장과 기념촬영하고 있다. kt wiz 프로야구 자유계약선수(FA) 시장이 사상 처음으로 1000억원 시대가 열렸다. 3년 연속 관중 1000만명을 돌파하면서 역대 최고의 인기를 누리고 있는 프로야구의 ",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "김민혁"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "FA 김민혁, 4년 20억원에 kt 잔류... 2026년 마지막 날 FA 계약 총액 1000억원 돌파",
-   "url": "https://www.msn.com/ko-kr/news/news/fa-%EA%B9%80%EB%AF%BC%ED%98%81-4%EB%85%84-20%EC%96%B5%EC%9B%90%EC%97%90-kt-%EC%9E%94%EB%A5%98-2026%EB%85%84-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%82%A0-fa-%EA%B3%84%EC%95%BD-%EC%B4%9D%EC%95%A1-1000%EC%96%B5%EC%9B%90-%EB%8F%8C%ED%8C%8C/ar-AA2kF2Tu",
-   "source": "서울신문 on MSN",
-   "kind": "기사",
-   "published": "2026-12-31T08:24+09:00",
-   "summary": "프로야구가 자유계약선수(FA) 계약 총액 1000억원 시대를 맞았다.2026년의 마지막 날 김민혁이 계약기간 4년에 총액 20억원에 kt 위즈에 잔류하면서 올시즌 FA계약 총액이 1018억원이 됐다. 종전 최대는 2022년의 989억원이었다. 아직 F",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "김민혁"
-   ],
-   "teams": [
-    "KT"
    ]
   },
   {
@@ -138,19 +448,53 @@
    ]
   },
   {
-   "title": "韓 야구 최초 기록! 구자욱+원태인으로 500억 찍더니, 결국 FA 총액 1000억 넘었다",
-   "url": "https://www.msn.com/ko-kr/news/other/%E9%9F%93-%EC%95%BC%EA%B5%AC-%EC%B5%9C%EC%B4%88-%EA%B8%B0%EB%A1%9D-%EA%B5%AC%EC%9E%90%EC%9A%B1-%EC%9B%90%ED%83%9C%EC%9D%B8%EC%9C%BC%EB%A1%9C-500%EC%96%B5-%EC%B0%8D%EB%8D%94%EB%8B%88-%EA%B2%B0%EA%B5%AD-fa-%EC%B4%9D%EC%95%A1-1000%EC%96%B5-%EB%84%98%EC%97%88%EB%8B%A4/ar-AA2kFjSr",
-   "source": "SPOTV NEWS on MSN",
+   "title": "원태인·페디 영입 불발에 라일리도 떠났다…NC의 2027년 윈나우, 젊은 피와 새 외국인 3명에 달렸다",
+   "url": "https://www.spochoo.com/news/articleView.html?idxno=133407",
+   "source": "스포츠춘추",
    "kind": "기사",
-   "published": "2026-12-31T07:02+09:00",
-   "summary": "3년 연속 1000만 관중, 2년 연속 1200만 관중을 돌파하며 시장을 키운 한국 프로야구가 선수들의 몸값에도 크게 투자하고 있다. 2027년도 FA 계약이 전부 끝나지도 않았는데 이미 총액 1000억 원을 돌파했다.",
+   "published": "2026-12-31T07:30+09:00",
+   "summary": "[더게이트]NC 다이노스는 올겨울 스토브리그를 앞두고 의욕적으로 전력 보강을 준비했다. 주전 유격수 김주원이 2027시즌 뒤 포스팅을 통해 메이저리그에 진출할 것이 확실시되고, 이호준 감독도 내년이 3년 계약의 마지막 해인 만큼 구단 내부적으로 202",
    "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
+   "collected": "2027-01-01T03:00+09:00",
    "players": [
-    "원태인",
-    "구자욱"
+    "원태인"
    ],
    "teams": [
+    "NC",
+    "삼성"
+   ]
+  },
+  {
+   "title": "KT 유니폼 그대로! 김민혁, 4년 최대 20억원에 FA 도장 찍었다",
+   "url": "https://www.stnsports.co.kr/news/articleView.html?idxno=327132",
+   "source": "STN NEWS",
+   "kind": "기사",
+   "published": "2026-12-31T07:22+09:00",
+   "summary": "[STN뉴스] 유승우 기자┃프로야구 KT 위즈가 창단 멤버이자 정교한 타격 능력을 갖춘 외야수 김민혁을 붙잡았다. 4년 최대 20억원의 FA 계약을 맺으며 외야 전력 유출을 막고 새 시즌 선수단 구성에 속도를 냈다.",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "김민혁"
+   ],
+   "teams": [
+    "KT"
+   ]
+  },
+  {
+   "title": "김민혁이 연 FA 1천억 시대…송진우 7억에서 구자욱 308억까지",
+   "url": "https://www.mbn.co.kr/news/sports/5239323",
+   "source": "매일방송",
+   "kind": "기사",
+   "published": "2026-12-31T07:05+09:00",
+   "summary": "해피라이프 Make Better Next 수술 후 허리가 곧게 펴지고 쉬지 않고... 2026. 12. 31 해피라이프 Make Better Next 출연자는 요추 신경 감압 및 인공인대 ... 2026. 12. 31 해피라이프 Make Better ",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "구자욱",
+    "김민혁"
+   ],
+   "teams": [
+    "KT",
     "삼성"
    ]
   },
@@ -188,22 +532,6 @@
    ]
   },
   {
-   "title": "2026년 마지막 날 사인한 김민혁…사상 첫 FA 1000억 시대 열었다",
-   "url": "https://www.msn.com/ko-kr/sports/other/2026%EB%85%84-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%82%A0-%EC%82%AC%EC%9D%B8%ED%95%9C-%EA%B9%80%EB%AF%BC%ED%98%81-%EC%82%AC%EC%83%81-%EC%B2%AB-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EC%97%B4%EC%97%88%EB%8B%A4/ar-AA2kEDbA",
-   "source": "뉴스1 on MSN",
-   "kind": "기사",
-   "published": "2026-12-31T06:51+09:00",
-   "summary": "김민혁, KT와 4년 최대 20억 원에 계약…계약 총액 1018억 원16명 FA 계약으로 새 이정표…미계약 선수 6명 남아 (서울=뉴스1) 서장원 기자 = 2026년 마지막 날 김민혁이 KT 위즈와 프리에이전트(FA) 계약서에 도장을 찍었다. 김민혁의",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "김민혁"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
    "title": "김민혁이 열었다! 사상 첫 KBO FA '1000억 시대'…4년 최대 20억에 KT 잔류",
    "url": "https://www.msn.com/ko-kr/sports/basketball/%EA%B9%80%EB%AF%BC%ED%98%81%EC%9D%B4-%EC%97%B4%EC%97%88%EB%8B%A4-%EC%82%AC%EC%83%81-%EC%B2%AB-kbo-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-4%EB%85%84-%EC%B5%9C%EB%8C%80-20%EC%96%B5%EC%97%90-kt-%EC%9E%94%EB%A5%98/ar-AA2kEMMq",
    "source": "노컷뉴스 on MSN",
@@ -220,14 +548,14 @@
    ]
   },
   {
-   "title": "[오피셜] 사상 최초 마침내 FA 1000억 시대 열렸다! KT, 김민혁과 4년 20억원 계약→비시즌 1018억원 FA로 오갔다",
-   "url": "https://www.msn.com/ko-kr/sports/baseball/%EC%98%A4%ED%94%BC%EC%85%9C-%EC%82%AC%EC%83%81-%EC%B5%9C%EC%B4%88-%EB%A7%88%EC%B9%A8%EB%82%B4-fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EC%97%B4%EB%A0%B8%EB%8B%A4-kt-%EA%B9%80%EB%AF%BC%ED%98%81%EA%B3%BC-4%EB%85%84-20%EC%96%B5%EC%9B%90-%EA%B3%84%EC%95%BD-%EB%B9%84%EC%8B%9C%EC%A6%8C-1018%EC%96%B5%EC%9B%90-fa%EB%A1%9C-%EC%98%A4%EA%B0%94%EB%8B%A4/ar-AA2kEPjW",
-   "source": "엑스포츠뉴스 on MSN",
+   "title": "FA 시장 ‘1000억원 시대’ 열렸다…KT, 김민혁과 4년 20억원 계약",
+   "url": "https://www.joongang.co.kr/article/25492443",
+   "source": "중앙일보",
    "kind": "기사",
-   "published": "2026-12-31T06:14+09:00",
-   "summary": "(엑스포츠뉴스 양정웅 기자) 2026년을 하루 남기고 마침내 KBO 리그가 'FA 1000억원' 시대를 열었다. KT 위즈가 내부 FA 김민혁과 재계약을 맺으면서 2026년 마지막 FA 계약이 나왔다. KT는 31일 \"외야수 김민혁과 4년 최대 20억",
+   "published": "2026-12-31T06:29+09:00",
+   "summary": "프로야구 FA 시장이 마침내 1000억원 시대를 열었다. 2026년의 마지막 날에도 계약이 발표되면서 새로운 시대가 찾아왔다. KT 위즈는 31일 “외야수 김민혁과 4년 최대 20억원(계약금 8억원, 연봉 10억원, 인센티브 2억원)의 FA 계약을 체",
    "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
+   "collected": "2027-01-01T03:00+09:00",
    "players": [
     "김민혁"
    ],
@@ -297,26 +625,6 @@
    ],
    "teams": [
     "KT"
-   ]
-  },
-  {
-   "title": "구자욱·원태인·홍창기가 60% 쓸어갔다…사상 첫 FA '1000억 시대'의 빛과 그림자",
-   "url": "https://www.nocutnews.co.kr/news/6629872",
-   "source": "노컷뉴스",
-   "kind": "기사",
-   "published": "2026-12-31T04:46+09:00",
-   "summary": "한국 프로야구 자유계약선수(FA) 시장이 마침내 사상 첫 '1000억원 시대'의 막을 올렸다. 해를 넘길 것이라는 예상을 깨고 2026년의 마지막 날 극적인 계약이 성사되면서, KBO리그 스토브리그 역사에 새로운 이정표가 세워졌다. KT 위즈는 31일",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "원태인",
-    "구자욱",
-    "홍창기"
-   ],
-   "teams": [
-    "KT",
-    "LG",
-    "삼성"
    ]
   },
   {
@@ -526,22 +834,6 @@
    "collected": "2026-12-31T11:54+09:00",
    "players": [],
    "teams": []
-  },
-  {
-   "title": "김민혁, KT와 '4년 최대 20억' 계약…KBO 사상 첫 FA 1천억 시대",
-   "url": "https://www.yonhapnewstv.co.kr/news/AKR202612311439593Zi",
-   "source": "연합뉴스TV",
-   "kind": "기사",
-   "published": "2026-12-31T01:41+09:00",
-   "summary": "2026년 마지막 날, FA 김민혁이 원소속팀 KT와 계약을 맺었습니다. KT는 “외야수 김민혁과 계약금 8억 원, 연봉 10억 원, 인센티브 2억 원 등 4년 최대 20억 원에 FA 계약을 체결했다“고 오늘(31일) 발표했습니다. 김민혁은 2014년",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [
-    "김민혁"
-   ],
-   "teams": [
-    "KT"
-   ]
   },
   {
    "title": "kt, FA 김민혁과 4년 최대 20억원에 계약",
@@ -802,6 +1094,18 @@
    ]
   },
   {
+   "title": "‘얼어붙은 FA 시장’ KBO 첫 ‘FA 총액 1000억 원 오프 시즌’ 내년으로?",
+   "url": "https://sports.donga.com/sports/article/all/20261230/135289015/1",
+   "source": "스포츠동아",
+   "kind": "기사",
+   "published": "2026-12-30T10:45+09:00",
+   "summary": "[동아닷컴 조성운 기자]당장이라도 현실이 될 것으로 보이던 한국 프로야구 KBO리그 역사상 첫 누적 ‘1000억 원’ 오프 시즌 달성이 2027년으로 미뤄질 전망이다.KBO리그의 2026-27 오프 시즌에 나온 자유계약(FA)선수 계약 총액 합계는 지",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
    "title": "포수 신인왕에게 밀린 54억 포수... FA 이적 가능성은?",
    "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003298443",
    "source": "오마이스타",
@@ -1031,18 +1335,6 @@
    ]
   },
   {
-   "title": "'얼어붙은 FA 시장' KBO 첫 'FA 총액 1000억 원 오프 시즌' 내년으로?",
-   "url": "https://sports.news.nate.com/view/20261230n07762",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-30T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [동아닷컴] [동아닷컴 조성운 기자] 당장이라도 현실이 될 것으로 보이던 한국 프로야구 KBO리그 역사상 첫 누적 ‘1000억 원’ 오프 시즌 달성이 2027년으로 미뤄질 전망이다. KBO리그의 2026-27 오",
-   "via": "bing_news",
-   "collected": "2026-12-31T19:20+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
    "title": "\"한화에 필요한 선수\"라는데…포수 FA 최재훈만 계약 해 넘기나",
    "url": "https://sports.news.nate.com/view/20261230n29055",
    "source": "네이트 스포츠",
@@ -1065,6 +1357,38 @@
    ]
   },
   {
+   "title": "'KBO 역대 최초' 5년 계약 종료→FA 대신 '백의종군'…308억 구자욱 합류에 줄어든 입지, 한유섬 반등할 수 있을까",
+   "url": "https://sports.news.nate.com/view/20261230n14877",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-30T01:00+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [SPORTALKOREA] 한휘 기자= 구자욱(SSG 랜더스)의 합류로 입지에 큰 변수가 생긴 베테랑 좌타 거포는 내년에 반등할 수 있을까.SSG 랜더스는 지난 3일 FA 외야수 구자욱과 8년 총액 308억 원이",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [
+    "구자욱",
+    "한유섬"
+   ],
+   "teams": [
+    "SSG",
+    "삼성"
+   ]
+  },
+  {
+   "title": "NC, 박건우도 미리 잡았다…4년 총액 60억 원에 비FA 다년계약 체결",
+   "url": "https://sports.news.nate.com/view/20261230n16702",
+   "source": "네이트 스포츠",
+   "kind": "기사",
+   "published": "2026-12-30T01:00+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : [스포츠투데이 이상필 기자] 프로야구 NC 다이노스와 박건우가 2031년까지 함께 한다. NC는 29일 \"박건우와 4년 총액 60억 원(연봉 50억 원, 옵션 10억 원)에 비FA 다년계약을 체결했다\"고 발표했다",
+   "via": "bing_news",
+   "collected": "2027-01-01T03:00+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
    "title": "NC, 박건우 미리 잡았다…‘4년 60억원’ 비FA 다년계약",
    "url": "https://sports.khan.co.kr/article/202612301317003",
    "source": "스포츠경향",
@@ -1076,24 +1400,6 @@
    "players": [],
    "teams": [
     "NC"
-   ]
-  },
-  {
-   "title": "‘KBO 역대 최초’ 5년 계약 종료→FA 대신 ‘백의종군’…308억 구자욱 합류에 줄어든 입지, 한유섬 반등할 수 있을까",
-   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553824676",
-   "source": "스포탈코리아",
-   "kind": "기사",
-   "published": "2026-12-29T23:08+09:00",
-   "summary": "SSG 랜더스는 지난 3일 FA 외야수 구자욱과 8년 총액 308억 원이라는 초대형 계약을 맺었다. 뒤이어 11일에는 삼성이 구자욱의 보상 선수로 좌완 투수 박시후를 지명했다. 일각에서 SSG가 전략적으로 고액 연봉을 받는 베테랑 야수를 보호 명단에 ",
-   "via": "bing_news",
-   "collected": "2026-12-30T17:24+09:00",
-   "players": [
-    "구자욱",
-    "한유섬"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
    ]
   },
   {
@@ -13085,321 +13391,6 @@
     "LG",
     "두산",
     "삼성"
-   ]
-  },
-  {
-   "title": "KT 김상수, 2+1년 최대 18억 원에 FA 잔류…출루율 0.378 앞세워 내야 지킨다",
-   "url": "https://www.msn.com/ko-kr/news/other/kt-%EA%B9%80%EC%83%81%EC%88%98-2-1%EB%85%84-%EC%B5%9C%EB%8C%80-18%EC%96%B5-%EC%9B%90%EC%97%90-fa-%EC%9E%94%EB%A5%98-%EC%B6%9C%EB%A3%A8%EC%9C%A8-0378-%EC%95%9E%EC%84%B8%EC%9B%8C-%EB%82%B4%EC%95%BC-%EC%A7%80%ED%82%A8%EB%8B%A4/ar-AA2jyic7",
-   "source": "위키트리 on MSN",
-   "kind": "기사",
-   "published": "2026-12-15T02:04+09:00",
-   "summary": "kt 위즈 김상수가 2+1년 최대 18억 원에 재계약, 베테랑으로서 팀 내야를 지키며 유망주 육성에도 기여할 예정이다.",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "'195억 FA' 삼성 원태인, 대구에 1억원 기부⋯우승 기쁨 나눈다",
-   "url": "https://www.etoday.co.kr/news/view/2661153",
-   "source": "이투데이",
-   "kind": "기사",
-   "published": "2026-12-15T01:57+09:00",
-   "summary": "프로야구 삼성 라이온즈와 4년 최대 195억원에 자유계약선수 (FA) 계약을 맺은 원태인이 연고지인 대구에 1억원을 기부했다. 15일 대구시에 따르면 원태인은 이날 오전 대구시청 산격청사에서 대구사회복지공동모금회에 성금 1억원을 전달했다.",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "두산 사이드암 박치국 첫 FA 시장 평가 주목",
-   "url": "https://www.kpopstarz.co.kr/post/189415",
-   "source": "kpopstarz.co.kr",
-   "kind": "기사",
-   "published": "2026-12-15T01:25+09:00",
-   "summary": "두산 베어스의 사이드암 투수 박치국이 생애 첫 자유계약선수 자격을 취득하며 시장의 평가를 기다리고 있다. 그는 시속 150km에 가까운 빠른 공과 검증된 내구성을 갖췄으며, B등급 선수로서 영입 시 보상선수와 보상금이 발생한다.",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "박치국"
-   ],
-   "teams": [
-    "두산"
-   ]
-  },
-  {
-   "title": "이번 fa최종승자는 삼성도 쓱도 아닌 원태인같다",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19587514",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-15T01:22+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘4년 만에 10억 넘게 썼다’ 함덕주 영입한 키움, FA 시장 뛰어들까 “샐러리캡 채우기 위한 영입은 없다”",
-   "url": "https://www.osen.co.kr/article/G1112923491",
-   "source": "OSEN",
-   "kind": "기사",
-   "published": "2026-12-15T01:00+09:00",
-   "summary": "함덕주는 KBO리그 통산 480경기 (572⅓이닝) 39승 26패 59홀드 60세이브 평균자책점 3.81을 기록한 베테랑 불펜투수다. 2013년 두산에서 데뷔해 2020년까지 활약했고 2021년부터 올해까지는 LG에서 뛰었다. 이번에 키움으로 이적하며",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [],
-   "teams": [
-    "LG",
-    "두산",
-    "키움"
-   ]
-  },
-  {
-   "title": "'어쩌나' LG 4년 '65억' 대형 투자→통합우승 '2회'→다년 계약 거절로 '무관심 FA?'…포수 '세대교체' 여파, 장기전 가능성도",
-   "url": "https://sports.news.nate.com/view/20261215n12448",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-15T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 2026년 9월 3일 오후 서울 잠실구장에서 열린 '2026 신한 SOL KBO리그' LG 트윈스와 두산 베어스의 경기.LG 박동원이 선발 포수로 출전했다.박동원이 8월 13일 서울 고척 스카이돔에서 열린 키움 ",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "박동원"
-   ],
-   "teams": [
-    "LG",
-    "두산",
-    "키움"
-   ]
-  },
-  {
-   "title": "'깜짝' 초대형 다년 계약 소문까지…'FA 최대어' 박성한, '308억' 구자욱 대형 계약 느낌? \"동기부여된다\"→SSG도 일찍이 '재계약' 총력",
-   "url": "https://sports.news.nate.com/view/20261215n22435",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-15T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 2026년 5월 1일 오후 인천 SSG랜더스필드에서 열린 '2026 신한 SOL KBO리그' 롯데 자이언츠와 SSG 랜더의 경기SSG 박성한이 7회말 1사 1.2루서 1타점 적시타를 친 뒤 기뻐하고 있다.구자욱이",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "롯데",
-    "삼성"
-   ]
-  },
-  {
-   "title": "'48.9억원' 김호령 영입하면 경쟁균형세 하한액 넘는데…문제는 5% 상향, 매년 유소년 발전기금 낸다? 키움의 고민",
-   "url": "https://sports.news.nate.com/view/20261215n30153",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-15T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 17일 오후 광주 기아챔피언스필드에서 진행된 '2026 신한 SOL KBO리그 포스트시즌' 준플레이오프 1차전 KIA 타이거즈와 LG트윈스의 경기. KIA 김호령이 5회말 무사 1루에서 번트를 시도하고 있다./마",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "김호령"
-   ],
-   "teams": [
-    "KIA",
-    "LG",
-    "키움"
-   ]
-  },
-  {
-   "title": "'답답' 팀 타율 '7위'→308억 구자욱·100억 홍창기 뺏긴 두산…현재 양의지 재계약뿐, '외인 타자' 록클리어 영입 임박→추가 움직임은?",
-   "url": "https://sports.news.nate.com/view/20261215n32404",
-   "source": "네이트 스포츠",
-   "kind": "기사",
-   "published": "2026-12-15T01:00+09:00",
-   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 22일 서울 잠실야구장에서 열릴 예정이었던 '2026 신한 SOL KBO리그' 롯데 자이언츠와 두산 베어스 경기가 우천으로 취소됐다.기자들과 인터뷰 하는 두산 김원형 감독.두산 베어스는 17일 FA가 된 양의지(",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱",
-    "홍창기",
-    "양의지"
-   ],
-   "teams": [
-    "LG",
-    "두산",
-    "롯데",
-    "삼성"
-   ]
-  },
-  {
-   "title": "망민이들이 구자욱에 대해 한가지 간과하고 있는 점.fact",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19587393",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-15T00:08+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "구자욱 308억 이적뒤 삼성...최지훈67억 홍창기 100억, 김지찬 가치도 뛴다",
-   "url": "https://news.jkn.co.kr/post/1166054",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-14T22:54+09:00",
-   "summary": "삼성 라이온즈가 내년 시즌 뒤 자유계약선수(FA) 자격을 얻는 김지찬의 연봉 인상 폭을 두고 고심하고 있다. 올 시즌 활약과 한국시리즈 우승, 최근 외야수 FA 시장의 높은 몸값이 협상 변수로 떠올랐다.",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "구자욱",
-    "홍창기",
-    "최지훈"
-   ],
-   "teams": [
-    "LG",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "프로야구 FA사상 첫 ‘천억 시대’ 눈앞…치솟는 몸값은 과열일까?",
-   "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8738503",
-   "source": "KBS 뉴스",
-   "kind": "기사",
-   "published": "2026-12-14T22:50+09:00",
-   "summary": "프로야구 FA 시장이 제도 도입 이후 처음으로 총액 천억 원 돌파를 눈앞에 두고 있습니다. 야구 인기에 걸맞은 자연스러운 흐름으로 볼 수 있지만, 구단들의 속내는 복잡합니다. 올겨울 프로야구 FA 시장은 말 그대로 '돈 잔치'입니다. kt와 잔류 계약",
-   "via": "bing_news",
-   "collected": "2026-12-18T17:58+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "오리무중인 ‘FA 박동원’ 다음 목적지",
-   "url": "https://www.sportsseoul.com/news/read/1656630",
-   "source": "스포츠서울",
-   "kind": "기사",
-   "published": "2026-12-14T22:31+09:00",
-   "summary": "[스포츠서울 | 강윤식 기자] 프리에이전트(FA) 박동원(36)의 2027시즌 행선지가 좀처럼 정해지지 않고 있다. 관심은 원소속팀 LG 잔류 여부에 쏠린다. 적어도 LG와 박동원이 서로의 필요를 충족시킬 수 있다는 점은 분명하다. 구자욱(SSG)의 ",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "구자욱",
-    "박동원"
-   ],
-   "teams": [
-    "LG",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘천정부지’ FA 몸값… 1000억 시대 열리나",
-   "url": "https://www.segye.com/newsView/20261214515479",
-   "source": "세계일보",
-   "kind": "기사",
-   "published": "2026-12-14T22:00+09:00",
-   "summary": "KBO리그는 2024년 1088만7705명으로 처음으로 1000만 관중 시대를 열어젖혔다. 2025년 1231만2519명, 2026년 1277만551명으로 2년 연속 1200만 관중을 넘어서며 최고의 인기를 구가하고 있다. 시장 규모가 커진 만큼 자유",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "195억 FA 계약한 지 열흘도 안 됐는데 1억 쾌척이라니…이래서 원태인이 ‘푸른 피의 에이스’구나",
-   "url": "https://www.koreadaily.com/article/20261214204041027",
-   "source": "미주중앙일보",
-   "kind": "기사",
-   "published": "2026-12-14T21:41+09:00",
-   "summary": "시민야구장에서 삼성 라이온즈 선수의 꿈을 키웠던 여섯 살 꼬마. 어느덧 삼성의 우승을 이끈 에이스로 성장한 그는 자신을 키워준 고향에 따뜻한 마음을 전했다. 프로야구 삼성과 4년 최대 총액 195억 원에 FA ...",
-   "via": "bing_news",
-   "collected": "2026-12-22T10:51+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "‘1인당 15억이면 된다’ 현실로 다가온 계약총액 1000억 돌파, ‘FA 광풍’이 던진 메시지",
-   "url": "https://sports.donga.com/sports/article/all/20261214/135195738/1",
-   "source": "스포츠동아",
-   "kind": "기사",
-   "published": "2026-12-14T21:26+09:00",
-   "summary": "[스포츠동아 강산 기자] 올겨울 프로야구 프리에이전트(FA) 시장은 역대급 광풍으로 기억될 전망이다. 2023년 823억 원 이후 4년 만에 계약 총액 800억 원을 돌파한 데 이어, 지금은 사상 최초로 1000억 원 시대까지 바라보고 있다.이전의 F",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "kt, 김상수와 다시 한번 더 동행… FA 재계약… 2+1년 최대 18억원",
-   "url": "https://www.kyeongin.com/article/1776698",
-   "source": "경인일보",
-   "kind": "기사",
-   "published": "2026-12-14T21:17+09:00",
-   "summary": "프로야구 수원 kt wiz의 스토브리그 첫 FA(자유계약선수) 계약의 주인공은 베테랑 내야수 김상수(사진)였다. kt는 김상수와 계약기간 2+1년, 최대 18억원(계약금 6억원·연봉 총액 9억원·인센티브 3억원)에 FA 계약을 체결했다고 14일 밝혔다",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "2027 프로야구 FA 중간 평가…홍창기 영입한 기아 타이거즈, 실속 챙겨",
-   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103227",
-   "source": "뉴시안",
-   "kind": "기사",
-   "published": "2026-12-14T21:06+09:00",
-   "summary": "SSG 랜더스가 2026시즌 타격 1위 (0.371)이자 한국시리즈 MVP (20타수 10안타)인 구자욱을 잡아 전력 보강에 크게 기여한 것은 사실이지만, 출혈 (308억원)이 너무 컸다. SSG 랜더스가 구자욱을 포함해 집토끼들인 최지훈, 문승원, ",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "구자욱",
-    "홍창기",
-    "문승원",
-    "최지훈"
-   ],
-   "teams": [
-    "LG",
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "kt 김상수, 2+1년 최대 18억 원에 FA 잔류…출루율 0.378 앞세워 내야 지킨다",
-   "url": "https://www.wikitree.co.kr/articles/1183323",
-   "source": "위키트리",
-   "kind": "기사",
-   "published": "2026-12-14T21:04+09:00",
-   "summary": "kt 위즈 베테랑 내야수 김상수 (36)가 다음 시즌에도 팀 내야를 지킨다. 올해 kt 이적 후 가장 높은 출루율 (0.378)을 기록한 데다 안정적인 수비까지 갖춰 구단이 기간을 2년 이상으로 잡았다. 어린 내야수를 키우는 데 베테랑이 할 수 있는 ",
-   "via": "bing_news",
-   "collected": "2026-12-15T17:35+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
    ]
   }
  ]
