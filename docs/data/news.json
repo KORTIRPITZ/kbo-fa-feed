@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T07:22+09:00",
+ "updated": "2026-12-31T11:54+09:00",
  "count": 800,
- "added": 53,
+ "added": 58,
  "naver": false,
  "errors": [
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
@@ -10,6 +10,34 @@
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "FA 1000억 시대에도… 미계약자 7인 운명은",
+   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/fa-1000%EC%96%B5-%EC%8B%9C%EB%8C%80%EC%97%90%EB%8F%84-%EB%AF%B8%EA%B3%84%EC%95%BD%EC%9E%90-7%EC%9D%B8-%EC%9A%B4%EB%AA%85%EC%9D%80/ar-AA2kDvL3",
+   "source": "한스경제 on MSN",
+   "kind": "기사",
+   "published": "2026-12-31T01:43+09:00",
+   "summary": "| 서울=한스경제 신희재 기자 | 하루만 지나면 해가 바뀌는 데도 감감무소식이다. 프로야구 자유계약선수(FA) 시장에 나온 7명이 지난달 17일 개장 후 아직도 팀을 구하지 못했다.올해 FA 시장은 사상 첫 1000억원 시대가 확정적이다. 8년 총액 ",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "권희동 NC 재계약 협상 연내 마무리 어려울 듯",
+   "url": "https://news.jkn.co.kr/post/1213606",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2026-12-30T22:48+09:00",
+   "summary": "임선남 NC 다이노스 단장은 12월 30일 권희동 측과 두 차례 만났고 계약 기간과 연봉 등 조건을 전달했다고 밝혔다. 현재 구단은 선수 측의 연락을 기다리고 있으며, 협상은 계약 규모에 대한 의견을 좁히는 데 초점이 맞춰져 있다.",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [
+    "권희동"
+   ],
+   "teams": [
+    "NC"
+   ]
+  },
   {
    "title": "프로야구 FA 미계약 7명 전원 보상 규정에 발목…원소속팀과 협상 이어간다",
    "url": "https://www.wikitree.co.kr/articles/1187812",
@@ -21,6 +49,52 @@
    "collected": "2026-12-31T07:22+09:00",
    "players": [],
    "teams": []
+  },
+  {
+   "title": "370억 푼 NC 13년 원클럽맨 권희동 계약 주목",
+   "url": "https://www.kpopstarz.co.kr/post/192578",
+   "source": "kpopstarz.co.kr",
+   "kind": "기사",
+   "published": "2026-12-30T20:24+09:00",
+   "summary": "NC 다이노스는 박건우와 김주원에게 총 370억 원을 투자하며 주축 선수들을 지켰고, 이제 13년 동안 한 팀에서 활약한 권희동과의 두 번째 FA 계약을 앞두고 있다. 구단은 과거와 달리 권희동과의 동행을 이어가겠다는 방침을 세워 이번 협상 결과에 이",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [
+    "권희동"
+   ],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "370억 폭풍 투자, 13년 ‘원클럽맨’ 계약은 아직…4년 전 FA 미아, 권희동은 어떤 대우 받을까",
+   "url": "https://www.mt.co.kr/sports/2026/12/31/202612310853776152O",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2026-12-30T20:10+09:00",
+   "summary": "[OSEN=조형래 기자] 프로야구 NC 다이노스가 화끈하게 집토끼들을 단속했다. 김주원과 박건우, 팀의 중심 타자 2명에게 도합 370억 원의 다년계약을 안겼다. 하지만 NC의 집토끼 단속을 아직 끝나지 않았다.",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [
+    "권희동"
+   ],
+   "teams": [
+    "NC"
+   ]
+  },
+  {
+   "title": "‘FA 시장서 0원’ NC, 김주원·박건우에만 370억원 안긴 이유",
+   "url": "https://www.dailian.co.kr/news/view/1734168/%E2%80%98FA-%EC%8B%9C%EC%9E%A5%EC%84%9C-0%EC%9B%90%E2%80%99-NC-%EA%B9%80%EC%A3%BC%EC%9B%90%EB%B0%95%EA%B1%B4-2026",
+   "source": "데일리안",
+   "kind": "기사",
+   "published": "2026-12-30T19:38+09:00",
+   "summary": "올겨울 프로야구 FA(자유계약선수) 계약 총액은 30일 현재 998억원. 이 가운데 NC 다이노스가 쓴 돈은 한 푼도 없다. 그런 NC가 일주일 간격으로 발표한 선수 2명의 몸값이 무려 370억원에 달한다.NC는 30일 외야수 박건우(36)와 전날 4",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [],
+   "teams": [
+    "NC"
+   ]
   },
   {
    "title": "김주원에 박건우까지, 비FA 계약으로만 370억…NC의 내실 다지기",
@@ -38,13 +112,13 @@
   },
   {
    "title": "원태인 놓쳤지만 빈손 철수는 안했다? 일주일만에 370억 쏟아부은 대반전",
-   "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177580013181",
-   "source": "스포츠조선",
+   "url": "https://sports.news.nate.com/view/20261231n01397",
+   "source": "네이트 스포츠",
    "kind": "기사",
-   "published": "2026-12-30T16:06+09:00",
-   "summary": "외부 FA 영입은 단 한명도 없었다. 그런데 일주일 만에 무려 370억원짜리 계약을 성사시켰다. NC 다이노스가 확실한 내부 단속에 나섰다. NC는 30일 외야수 박건우와의 비 FA 다년계약을 공식 발표했다.",
+   "published": "2026-12-30T16:07+09:00",
+   "summary": "한눈에 보는 오늘 : 야구 - 뉴스 : 사진=NC 다이노스 [스포츠조선 나유리 기자]외부 FA 영입은 단 한명도 없었다. 그런데 일주일 만에 무려 370억원짜리 계약을 성사시켰다. NC 다이노스가 확실한 내부 단속에 나섰다.NC는 30일 외야수 박건우",
    "via": "bing_news",
-   "collected": "2026-12-31T07:22+09:00",
+   "collected": "2026-12-31T11:54+09:00",
    "players": [
     "원태인"
    ],
@@ -2035,6 +2109,18 @@
    ]
   },
   {
+   "title": "“KBO가면 연봉조정 건너뛰고 조기FA 된다고?”…美현지매체, '마이너FA'의 숨은 위력 조명→“로렌젠, 폰세·켈리처럼 대박 ...",
+   "url": "https://www.msn.com/ko-kr/sports/baseball/kbo%EA%B0%80%EB%A9%B4-%EC%97%B0%EB%B4%89%EC%A1%B0%EC%A0%95-%EA%B1%B4%EB%84%88%EB%9B%B0%EA%B3%A0-%EC%A1%B0%EA%B8%B0fa-%EB%90%9C%EB%8B%A4%EA%B3%A0-%E7%BE%8E%ED%98%84%EC%A7%80%EB%A7%A4%EC%B2%B4-%EB%A7%88%EC%9D%B4%EB%84%88fa-%EC%9D%98-%EC%88%A8%EC%9D%80-%EC%9C%84%EB%A0%A5-%EC%A1%B0%EB%AA%85-%EB%A1%9C%EB%A0%8C%EC%A0%A0-%ED%8F%B0%EC%84%B8-%EC%BC%88%EB%A6%AC%EC%B2%98%EB%9F%BC-%EB%8C%80%EB%B0%95-%ED%84%B0%EB%9C%A8%EB%A6%B4%EC%88%98%EB%8F%84/ar-AA2ko4Ne",
+   "source": "스포츠조선 on MSN",
+   "kind": "기사",
+   "published": "2026-12-26T17:45+09:00",
+   "summary": "[스포츠조선 고재완 기자] 메이저리그(MLB) 직장폐쇄(락아웃) 국면 속에서 한국 KBO리그와 일본 NPB로 향하는 선수들이 늘어나며 현지에서도 관심이 집중되고 있다.",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
    "title": "우승하고 이제 처즘 야구 소식 들었는데 구자욱 이적 뭐냐?",
    "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19610472",
    "source": "디시 삼성 갤러리",
@@ -2113,18 +2199,6 @@
    "teams": [
     "삼성"
    ]
-  },
-  {
-   "title": "\"KBO가면 연봉조정 건너뛰고 조기FA 된다고?\"…美현지매체, '마이너FA'의 숨은 위력 조명→\"로렌젠, 폰세·켈리처럼 대박 터뜨릴수도\"",
-   "url": "https://www.sportschosun.com/baseball/2026-12-27/202612270100152300011468",
-   "source": "스포츠조선",
-   "kind": "기사",
-   "published": "2026-12-26T12:45+09:00",
-   "summary": "[스포츠조선 고재완 기자] 메이저리그 (MLB) 직장폐쇄 (락아웃) 국면 속에서 한국 KBO리그와 일본 NPB로 향하는 선수들이 늘어나며 현지에서도 관심이 집중되고 있다. 표면적으로는 당장의 7자리 수 보장 연봉과 실전 무대 확보가 매력적으로 보이지만",
-   "via": "bing_news",
-   "collected": "2026-12-27T03:22+09:00",
-   "players": [],
-   "teams": []
   },
   {
    "title": "구자욱 1도 관심 없으면 개추",
@@ -5114,6 +5188,23 @@
    "teams": [
     "KT",
     "LG"
+   ]
+  },
+  {
+   "title": "'두산 이적' 박동원, 자필로 작별 인사…\"많은 사랑 받고 간다\"",
+   "url": "https://www.news1.kr/sports/baseball/6394693",
+   "source": "뉴스1",
+   "kind": "기사",
+   "published": "2026-12-22T10:26+09:00",
+   "summary": "두산과 4년 최대 50억 원에 FA 계약\"다시 함께 우승하자는 약속 못 드려 마음 무거워\" 프로야구 LG 트윈스를 떠나 '잠실 라이벌' 두산 베어스로 이적한 박동원(36)이 자필 편지로 LG 팬들에게 작별 인사를 전했다. 박동원은 4년간 자신과 가족에",
+   "via": "bing_news",
+   "collected": "2026-12-31T11:54+09:00",
+   "players": [
+    "박동원"
+   ],
+   "teams": [
+    "LG",
+    "두산"
    ]
   },
   {
@@ -13272,103 +13363,6 @@
    "kind": "기사",
    "published": "2026-12-14T11:20+09:00",
    "summary": "김상수(36)가 KT위즈와의 동행을 이어간다. KT는 “김상수와 2+1년 최대 18억 원(계약금 6억 원, 연봉 총액 9억 원, 인센티브 3억 원)에 FA 계약을 체결했다”고 14일 밝혔다. 2년 최대 13억 원의 계약이며, 옵션 달성에 따라 1년 최",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "[오피셜] KT, 내부 FA 김상수 잡았다! '2+1년 최대 18억' 계약…\"두 번째 우승에 기여하겠다\"",
-   "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025116",
-   "source": "SPOTV NEWS",
-   "kind": "기사",
-   "published": "2026-12-14T11:19+09:00",
-   "summary": "KT 위즈가 14일 자유계약(FA) 신분이었던 베테랑 내야수 김상수(36)와의 재계약 소식을 발표했다. KT는 \"김상수와 2+1년 최대 18억원(계약금 6억원·연봉 총액 9억원·인센티브 3억원)의 FA 계약을 체결했다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "[Full] 원태인 FA 뒷이야기부터 2연패 다짐까지? 삼성 에이스의 진심 인터뷰ㅣTBC뉴스",
-   "url": "https://www.msn.com/ko-kr/news/other/full-%EC%9B%90%ED%83%9C%EC%9D%B8-fa-%EB%92%B7%EC%9D%B4%EC%95%BC%EA%B8%B0%EB%B6%80%ED%84%B0-2%EC%97%B0%ED%8C%A8-%EB%8B%A4%EC%A7%90%EA%B9%8C%EC%A7%80-%EC%82%BC%EC%84%B1-%EC%97%90%EC%9D%B4%EC%8A%A4%EC%9D%98-%EC%A7%84%EC%8B%AC-%EC%9D%B8%ED%84%B0%EB%B7%B0%E3%85%A3tbc%EB%89%B4%EC%8A%A4/vi-AA2jvQ4V",
-   "source": "TBC on MSN",
-   "kind": "기사",
-   "published": "2026-12-14T11:17+09:00",
-   "summary": "6살 야구 신동에서 삼성 라이온즈의 에이스로 FA 협상부터 삼성 잔류를 결심한 순간, 팬들의 응원 메시지와 한국시리즈 우승 뒷이야기까지! 힘들었던 시즌을 버텨낸 원태인이 직접 전하는 이야기. 그리고 팬들에게 약속한 다음 시즌 목표는? [타임라인] 00",
-   "via": "bing_news",
-   "collected": "2026-12-27T10:42+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "[공식발표] 6명 무더기 FA 신청→드디어 1호 계약 떴다! 김상수 2 1년 18억에 KT 잔류 “두 번째 우승 기여하겠다”",
-   "url": "https://www.mt.co.kr/sports/2026/12/14/202612141001779504O",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-12-14T11:08+09:00",
-   "summary": "[OSEN=이후광 기자] 프로야구 KT 위즈의 1호 계약이 떴다. KT 위즈는 14일 오전 \"내야수 김상수(36)와 2 1년 최대 18억 원(계약금 6억 원, 연봉 총액 9억 원, 인센티브 3억 원)의 FA 계약을 체결했다\"라고 공식 발표했다.",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "투수도 야수도 괜찮은 선수 나온다…'100억' 홍창기 보상선수, LG 행복한 고민 될까",
-   "url": "https://www.mt.co.kr/sports/2026/12/14/202612140900778009O",
-   "source": "머니투데이",
-   "kind": "기사",
-   "published": "2026-12-14T10:44+09:00",
-   "summary": "LG 트윈스는 KIA 타이거즈와 4년 총액 100억 원에 FA 계약을 체결한 홍창기의 보상 선수 선택을 앞두고 있다. KIA의 두터운 선수 층 덕분에 LG는 보상금 200%와 함께 20인 보호선수 외 즉시 전력감 선수를 지명할 가능성이 높다. KIA는",
-   "via": "bing_news",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
-   ]
-  },
-  {
-   "title": "김상수 FA총금액",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19585004",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-14T10:43+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-14T20:02+09:00",
-   "players": [
-    "김상수"
-   ],
-   "teams": [
-    "KT"
-   ]
-  },
-  {
-   "title": "'내부 FA 최다' KT, 드디어 첫 계약 나왔다…남은 집토끼는 5명",
-   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EB%82%B4%EB%B6%80-fa-%EC%B5%9C%EB%8B%A4-kt-%EB%93%9C%EB%94%94%EC%96%B4-%EC%B2%AB-%EA%B3%84%EC%95%BD-%EB%82%98%EC%99%94%EB%8B%A4-%EB%82%A8%EC%9D%80-%EC%A7%91%ED%86%A0%EB%81%BC%EB%8A%94-5%EB%AA%85/ar-AA2juDU3",
-   "source": "일간스포츠 on MSN",
-   "kind": "기사",
-   "published": "2026-12-14T09:36+09:00",
-   "summary": "내부 자유계약선수(FA)만 6명이었던 KT 위즈가 마침내 움직이기 시작했다. 시장 개장 후 한 달 가까이 잠잠했던 KT는 베테랑 내야수 김상수의 잔류를 시작으로 '집토끼 단속'에 나설까.KT는 \"김상수와 계약 기간 2+1년, 최대 18억원(계약금 6억",
    "via": "bing_news",
    "collected": "2026-12-14T20:02+09:00",
    "players": [
