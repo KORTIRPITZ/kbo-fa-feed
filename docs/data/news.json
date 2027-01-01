@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T21:36+09:00",
+ "updated": "2027-01-02T05:30+09:00",
  "count": 800,
- "added": 66,
+ "added": 50,
  "naver": false,
  "errors": [
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
@@ -10,6 +10,34 @@
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "프로야구 FA시장 '1000억 시대'... 비FA-초대형 계약도 속출",
+   "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003299281",
+   "source": "오마이스타",
+   "kind": "기사",
+   "published": "2027-01-01T17:58+09:00",
+   "summary": "한국 프로야구(KBO리그) 프로야구 자유계약선수(FA) 시장이 사상 처음으로 1000억원 시대를 열었다. 3년 연속 관중 1000만명을 돌파하면서 역대 최고의 인기를 누리고 있는 프로야구의 상업적 가치가 선수들의 몸값 상승으로 이어졌다는 평가다.",
+   "via": "bing_news",
+   "collected": "2027-01-02T05:30+09:00",
+   "players": [],
+   "teams": []
+  },
+  {
+   "title": "\"2027년에는 또 어떤 시간들이…\" 의미심장했던 최주환, 왜 방출 요청 했나…3억 옵션 불발→연봉 협상 난항",
+   "url": "https://biz.chosun.com/sports/baseball/2027/01/02/GE3DCMRTG5RWMMLDMFRWCYZVGM/",
+   "source": "조선비즈",
+   "kind": "기사",
+   "published": "2027-01-01T17:12+09:00",
+   "summary": "개인 인스타그램을 통해 최주환은 지난달 30일 “돌아보면 2026년은 개인적으로 아쉬움이 참 많이 남는 시즌이었습니다. 기대하고 응원해 주신 팬분들께 그만큼의 모습과 결과로 보답하지 못한 것 같아 죄송한 마음이 큽니다”면서 “어쩌면 다가올 2027년에",
+   "via": "bing_news",
+   "collected": "2027-01-02T05:30+09:00",
+   "players": [
+    "최주환"
+   ],
+   "teams": [
+    "키움"
+   ]
+  },
   {
    "title": "[단독] '옵션 미충족' 최주환, 키움에 자진 방출 요청…7G가 만들어낸 '서운함'",
    "url": "https://www.sportschosun.com/baseball/2027-01-01/202701010100004180000171",
@@ -56,6 +84,22 @@
    ]
   },
   {
+   "title": "“새로운 환경서 뛰고 싶다고”…떠나려는 최주환, 붙잡으려는 키움 “잔류할 수 있도록 대화 나눌 예정”",
+   "url": "https://www.sportsworldi.com/newsView/20270101508577",
+   "source": "스포츠월드",
+   "kind": "기사",
+   "published": "2027-01-01T09:51+09:00",
+   "summary": "기대와는 다른 2년이었다. 최주환은 2024시즌을 마친 뒤 2+1+1년 최대 12억원에 비FA 다년계약을 체결했다. 지난해까지 보장된 2년의 계약 기간을 채웠다. 다만 계약 연장 옵션 충족까지 7경기가 부족했다. 최소 100경기에 출전해야 했으나 지난",
+   "via": "bing_news",
+   "collected": "2027-01-02T05:30+09:00",
+   "players": [
+    "최주환"
+   ],
+   "teams": [
+    "키움"
+   ]
+  },
+  {
    "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
    "url": "https://www.newspim.com/news/view/20270101000191",
    "source": "뉴스핌",
@@ -71,18 +115,6 @@
     "NC",
     "키움"
    ]
-  },
-  {
-   "title": "프로야구 FA시장 '1000억 시대'... 비FA-초대형 계약도 속출",
-   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC-fa%EC%8B%9C%EC%9E%A5-1000%EC%96%B5-%EC%8B%9C%EB%8C%80-%EB%B9%84fa-%EC%B4%88%EB%8C%80%ED%98%95-%EA%B3%84%EC%95%BD%EB%8F%84-%EC%86%8D%EC%B6%9C/ar-AA2kJ9kP",
-   "source": "오마이스타 on MSN",
-   "kind": "기사",
-   "published": "2027-01-01T08:58+09:00",
-   "summary": "한국 프로야구(KBO리그) 프로야구 자유계약선수(FA) 시장이 사상 처음으로 1000억원 시대를 열었다. 3년 연속 관중 1000만명을 돌파하면서 역대 최고의 인기를 누리고 있는 프로야구의 상업적 가치가 선수들의 몸값 상승으로 이어졌다는 평가다.",
-   "via": "bing_news",
-   "collected": "2027-01-01T21:36+09:00",
-   "players": [],
-   "teams": []
   },
   {
    "title": "최주환 방출 요청설에 당혹스러운 키움… 재계약 대상자",
@@ -4030,6 +4062,28 @@
    ],
    "teams": [
     "삼성"
+   ]
+  },
+  {
+   "title": "'고령'에도 대접받는 FA 포수들, 최재훈만 남았다… 양의지 55억, 박동원 50억, 김태군 25억, 최재훈은 얼마?",
+   "url": "https://www.msn.com/ko-kr/sports/%EC%9D%BC%EB%B0%98/%EA%B3%A0%EB%A0%B9-%EC%97%90%EB%8F%84-%EB%8C%80%EC%A0%91%EB%B0%9B%EB%8A%94-fa-%ED%8F%AC%EC%88%98%EB%93%A4-%EC%B5%9C%EC%9E%AC%ED%9B%88%EB%A7%8C-%EB%82%A8%EC%95%98%EB%8B%A4-%EC%96%91%EC%9D%98%EC%A7%80-55%EC%96%B5-%EB%B0%95%EB%8F%99%EC%9B%90-50%EC%96%B5-%EA%B9%80%ED%83%9C%EA%B5%B0-25%EC%96%B5-%EC%B5%9C%EC%9E%AC%ED%9B%88%EC%9D%80-%EC%96%BC%EB%A7%88/ar-AA2ki4k5",
+   "source": "MHN스포츠 on MSN",
+   "kind": "기사",
+   "published": "2026-12-25T05:31+09:00",
+   "summary": "(MHN 이상희 기자) 한국프로야구 FA 시장에서 베테랑 포수들의 몸값이 만만치 않다. 양의지와 박동원, 김태군 등 세 명의 포수가 이번 스토브리그에서 체결한 계약 규모만 최대 130억 원에 달한다. 그런데 한화의 안방을 오랫동안 지켜온 최재훈(37)",
+   "via": "bing_news",
+   "collected": "2027-01-02T05:30+09:00",
+   "players": [
+    "김태군",
+    "박동원",
+    "양의지",
+    "최재훈"
+   ],
+   "teams": [
+    "KIA",
+    "LG",
+    "두산",
+    "한화"
    ]
   },
   {
@@ -13358,51 +13412,6 @@
     "KIA",
     "LG"
    ]
-  },
-  {
-   "title": "7) 구자욱 정도면 입 많이 털고 나간 FA라고 봐야되냐?",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19589613",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-15T21:29+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "KBO 신규 외인 100만 달러 상한액 조정하나···ML 노사협약 최저연봉과 연동",
-   "url": "https://sports.khan.co.kr/article/202612161016003",
-   "source": "스포츠경향",
-   "kind": "기사",
-   "published": "2026-12-15T21:17+09:00",
-   "summary": "올해 KBO리그 스토브리그 빅이슈는 구자욱의 SSG 이적으로 시작된 FA 쟁탈전이었다. 극소수 특급 FA 몸값이 치솟았다. 각 구단이 물밑 싸움을 치열하게 벌이고 있는 또 다른 대상은 외인선수였다. 외인선수 ...",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "SSG",
-    "삼성"
-   ]
-  },
-  {
-   "title": "FA 1300억원 시대, 거품인가 성장인가…프로야구 ‘몸값 폭등’의 두 얼굴",
-   "url": "https://sports.khan.co.kr/article/202612161003003",
-   "source": "스포츠경향",
-   "kind": "기사",
-   "published": "2026-12-15T21:03+09:00",
-   "summary": "프로야구 자유계약선수(FA) 시장이 300억원짜리 선수를 배출하고, FA와 비FA 다년계약을 합쳐 1000억원을 훌쩍 넘어서는 시대에 들어섰다. 천정부지로 치솟는 몸값을 두고 ‘거품’이라는 비판이 나온다.",
-   "via": "bing_news",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [],
-   "teams": []
   }
  ]
 }
