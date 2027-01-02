@@ -1,16 +1,64 @@
 {
- "updated": "2027-01-02T10:35+09:00",
+ "updated": "2027-01-02T17:30+09:00",
  "count": 800,
- "added": 56,
+ "added": 59,
  "naver": false,
  "errors": [
-  "bing \"한유섬\" FA: not well-formed (invalid token): line 1, column 41",
   "dcinside samsunglions_new FA: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 원태인: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 구자욱: HTTP Error 403: Forbidden",
   "dcinside samsunglions_new 전병우: HTTP Error 403: Forbidden"
  ],
  "items": [
+  {
+   "title": "롯데서 사이클링히트 폭발→트레이드→복덩이로 불렸는데, 왜 아직도 FA 미계약인가…35살 겨울이 차디차다",
+   "url": "https://www.mt.co.kr/sports/2027/01/02/202701011744776280O",
+   "source": "머니투데이",
+   "kind": "기사",
+   "published": "2027-01-02T06:42+09:00",
+   "summary": "[OSEN=이후광 기자] 내야 전 포지션이 가능한 트레이드 복덩이가 아직도 FA 미계약이라니. 35살의 겨울이 참으로 차디차다. 지난해 프로야구 KT 위즈 소속으로 뛰었던 유틸리티 내야수 오윤석(35)은 2026시즌 종료 후 생애 첫 FA 권리를 행사",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [
+    "오윤석"
+   ],
+   "teams": [
+    "KT",
+    "롯데"
+   ]
+  },
+  {
+   "title": "'방출 호소' 최주환 FA 미스터리 → FA 포기하고 방출 요청, 무슨 일?",
+   "url": "https://www.sportschosun.com/baseball/2027-01-02/202701020100007140000389",
+   "source": "스포츠조선",
+   "kind": "기사",
+   "published": "2027-01-02T03:37+09:00",
+   "summary": "FA를 신청했으면 될 일 아닌가? 키움 히어로즈 최주환(39)이 방출을 요청해 논란이다. 앞서 최주환은 FA 자격을 포기했다. 새로운 기회를 원했다면 FA를 선언하면 그만이다. 하지만 최주환은 FA를 신청하지 않았다. 키움에 남은 뒤 방출을 시켜달라고",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [
+    "최주환"
+   ],
+   "teams": [
+    "키움"
+   ]
+  },
+  {
+   "title": "키움 최주환, 100경기 조건에 7경기 모자라 옵션 무산되자 이적 의사 내비쳤다",
+   "url": "https://www.wikitree.co.kr/articles/1188444",
+   "source": "위키트리",
+   "kind": "기사",
+   "published": "2027-01-02T03:03+09:00",
+   "summary": "키움 히어로즈가 베테랑 내야수 최주환이 협상 중 다른 팀에서 뛰고 싶다는 뜻을 내비친 사실을 인정했다. 동시에 구단은 최주환이 재계약 대상자라는 점을 분명히 하고, 잔류를 목표로 협상을 계속하겠다고 밝혔다. 키움은 1일 뉴스핌에 “최근 협상 중 최주환",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [
+    "최주환"
+   ],
+   "teams": [
+    "키움"
+   ]
+  },
   {
    "title": "'최악 부진' 최주환이 방출 요청? 이해가 안 되는 건 아니지만… 왜 팬심은 등 돌렸을까",
    "url": "https://www.msn.com/ko-kr/news/news/%EC%B5%9C%EC%95%85-%EB%B6%80%EC%A7%84-%EC%B5%9C%EC%A3%BC%ED%99%98%EC%9D%B4-%EB%B0%A9%EC%B6%9C-%EC%9A%94%EC%B2%AD-%EC%9D%B4%ED%95%B4%EA%B0%80-%EC%95%88-%EB%90%98%EB%8A%94-%EA%B1%B4-%EC%95%84%EB%8B%88%EC%A7%80%EB%A7%8C-%EC%99%9C-%ED%8C%AC%EC%8B%AC%EC%9D%80-%EB%93%B1-%EB%8F%8C%EB%A0%B8%EC%9D%84%EA%B9%8C/ar-AA2kMkKC",
@@ -42,23 +90,6 @@
    ]
   },
   {
-   "title": "롯데서 사이클링히트 폭발→트레이드→복덩이로 불렸는데, 왜 아직도 FA 미계약인가…35살 겨울이 차디차다",
-   "url": "https://www.osen.co.kr/article/G1112931181",
-   "source": "OSEN",
-   "kind": "기사",
-   "published": "2027-01-02T01:00+09:00",
-   "summary": "지난해 프로야구 KT 위즈 소속으로 뛰었던 유틸리티 내야수 오윤석 (35)은 2026시즌 종료 후 생애 첫 FA 권리를 행사했다. 예비 FA 시즌을 맞아 113경기 타율 2할8푼5리 55안타 1홈런 28타점 28득점 OPS .701의 준수한 기록을 남",
-   "via": "bing_news",
-   "collected": "2027-01-02T10:35+09:00",
-   "players": [
-    "오윤석"
-   ],
-   "teams": [
-    "KT",
-    "롯데"
-   ]
-  },
-  {
    "title": "\"저는 한 번 더(KIA와 계약)하고 싶습니다\" 김태군이 털어놓은 진심…6년 50억원이 끝 아니다? 또 우승포수를 위해",
    "url": "https://sports.news.nate.com/view/20270102n01228",
    "source": "네이트 스포츠",
@@ -74,6 +105,18 @@
     "KIA",
     "삼성"
    ]
+  },
+  {
+   "title": "국대 포수, 필승조, 가성비 외야수 전부 미계약이라니…2027년 시작, 집 못 들어간 FA 6명 언제 도장 찍게 될까",
+   "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831844",
+   "source": "스포탈코리아",
+   "kind": "기사",
+   "published": "2027-01-01T23:00+09:00",
+   "summary": "KBO는 지난해 11월 16일 FA 승인 선수 22명의 명단을 공시했다. 이 선수들은 이튿날인 17일부터 FA 시장에 풀렸고, 12월 31일까지 16명의 선수가 계약을 마쳤다. 2027년이 밝은 시점에서 아직 시장에 남은 선수는 6명이다.",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [],
+   "teams": []
   },
   {
    "title": "프로야구 FA 시장 총액 1000억원 돌파…B등급 6명 미계약",
@@ -122,6 +165,18 @@
     "두산",
     "한화"
    ]
+  },
+  {
+   "title": "KBO 리그 FA 총액 998억 돌파…역대 최고액 경신",
+   "url": "https://news.jkn.co.kr/post/1221712",
+   "source": "재경일보",
+   "kind": "기사",
+   "published": "2027-01-01T21:25+09:00",
+   "summary": "2026-2027 KBO 리그 자유계약선수 시장에서 계약 총액이 사상 처음으로 990억 원을 돌파하며 역대 최고치를 기록했다. 연평균 30억 원 이상의 대형 계약이 잇따르면서 선수들의 몸값 기준이 높아졌고, 샐러리캡 제도 완화와 상한액 인상이 맞물려 ",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [],
+   "teams": []
   },
   {
    "title": "'구단에 방출 요청' 1611G 베테랑 내야수…\"어떤 시간 기다릴지 모르지만\" 의미심장했던 한마디였네",
@@ -9193,6 +9248,23 @@
    ]
   },
   {
+   "title": "돈 없는 구단 아니다. 깜짝 트레이드→12억 좌완→55억 구단 역대 최고액 FA…왜 키움은 갑자기 지갑을 활짝 열었을까",
+   "url": "https://www.osen.co.kr/article/G1112925561",
+   "source": "OSEN",
+   "kind": "기사",
+   "published": "2026-12-20T23:12+09:00",
+   "summary": "4년 연속 최하위를 기록한 프로야구 키움 히어로즈가 올 겨울 공격적으로 투자하고 있다. 깜짝 트레이드로 불펜투수 정철원을 데려왔고, 베테랑 고종욱도 다시 돌아왔다. 옵트 아웃으로 자유계약선수가 된 불펜투수 함덕주에 이어 FA 외야수 김호령까지 영입했다",
+   "via": "bing_news",
+   "collected": "2027-01-02T17:30+09:00",
+   "players": [
+    "김호령"
+   ],
+   "teams": [
+    "KIA",
+    "키움"
+   ]
+  },
+  {
    "title": "프로야구 FA 배정대, kt와 사인 앤드 트레이드로 두산 합류",
    "url": "https://www.joongangenews.com/news/articleView.html?idxno=572502",
    "source": "joongangenews",
@@ -13338,87 +13410,6 @@
    "teams": [
     "KIA",
     "키움"
-   ]
-  },
-  {
-   "title": "박동원도 최재훈도 갈 곳이 없다? FA 포수 대이동은 신기루였나…20대 포수 득세 ‘아, 세월이여’",
-   "url": "https://mydaily.co.kr/page/view/2026121609304440968",
-   "source": "마이데일리",
-   "kind": "기사",
-   "published": "2026-12-16T10:30+09:00",
-   "summary": "2026년 6월 4일 오후 경기도 수원KT위즈파크에서 열린 '2026 신한 SOL KBO리그' LG 트윈스와 KT 위즈의 경기. LG 김진수가 6회말 구원등판해 KT 선두타자 오윤석의 타구에 오른쪽 어깨를 맞고 공을 놓치자 ...",
-   "via": "bing_news",
-   "collected": "2026-12-29T06:33+09:00",
-   "players": [
-    "오윤석",
-    "박동원",
-    "최재훈"
-   ],
-   "teams": [
-    "KT",
-    "LG",
-    "한화"
-   ]
-  },
-  {
-   "title": "프로야구 몸값 20배 뛴 27년…스타와 저연봉 선수 격차는 148배",
-   "url": "https://news.jkn.co.kr/post/1168914",
-   "source": "재경일보",
-   "kind": "기사",
-   "published": "2026-12-16T08:24+09:00",
-   "summary": "프로야구 자유계약선수(FA)와 비FA 다년계약을 합친 2027시즌 스토브리그 계약 규모가 1302억원으로 불어났다. 2000년 첫 FA 시장과 비교하면 최상위 선수의 몸값은 약 20배 커졌지만, 최저연봉 상승 폭은 법정 최저임금에 미치지 못했다.",
-   "via": "bing_news",
-   "collected": "2026-12-17T07:42+09:00",
-   "players": [],
-   "teams": []
-  },
-  {
-   "title": "FA '1천억 시대' 거품일까…27년간 몸값도, 시장도 20배 팽창",
-   "url": "https://www.fnnews.com/news/202612160700493909",
-   "source": "파이낸셜뉴스",
-   "kind": "기사",
-   "published": "2026-12-16T08:00+09:00",
-   "summary": "FA '1천억 시대' 거품일까…27년간 몸값도, 시장도 20배 팽창 최고 연평균 이강철·김동수 2.67억→원태인 48.75억 '18.3배' KBO 최저연봉 상승 폭은 근로자 최저임금 절반 수준 (서울=연합뉴스) 이대호 기자 = 프로야구 자유계약선수(F",
-   "via": "bing_news",
-   "collected": "2026-12-20T20:15+09:00",
-   "players": [
-    "원태인"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "와 구자욱 박성한한테 FA 시장 나가면 힘들다고 조언 했다네",
-   "url": "https://gall.dcinside.com/board/view/?id=samsunglions_new&no=19590367",
-   "source": "디시 삼성 갤러리",
-   "kind": "커뮤니티",
-   "published": "2026-12-16T07:48+09:00",
-   "summary": "",
-   "via": "dcinside",
-   "collected": "2026-12-16T12:57+09:00",
-   "players": [
-    "구자욱"
-   ],
-   "teams": [
-    "삼성"
-   ]
-  },
-  {
-   "title": "FA 보상선수 투수 뽑아 재미 못 본 LG 홍창기 보상선수 이번에도 투수? 볼 빠른 투수 제법 풀리긴 했다는데",
-   "url": "https://www.msn.com/ko-kr/sports/baseball/fa-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%ED%88%AC%EC%88%98-%EB%BD%91%EC%95%84-%EC%9E%AC%EB%AF%B8-%EB%AA%BB-%EB%B3%B8-lg-%ED%99%8D%EC%B0%BD%EA%B8%B0-%EB%B3%B4%EC%83%81%EC%84%A0%EC%88%98-%EC%9D%B4%EB%B2%88%EC%97%90%EB%8F%84-%ED%88%AC%EC%88%98-%EB%B3%BC-%EB%B9%A0%EB%A5%B8-%ED%88%AC%EC%88%98-%EC%A0%9C%EB%B2%95-%ED%92%80%EB%A6%AC%EA%B8%B4-%ED%96%88%EB%8B%A4%EB%8A%94%EB%8D%B0/ar-AA2jDhZk",
-   "source": "MHN스포츠 on MSN",
-   "kind": "기사",
-   "published": "2026-12-16T06:18+09:00",
-   "summary": "KIA 보호선수 20인 명단 받아 든 LG, 사흘간의 고민 시작 김유영·윤호솔·최지명까지 이어진 보상선수 투수 영입, 성과는 미미 빠른 공 갖춘 미완성 투수냐, 당장 전력에 보탬이 될 즉시 전력감이냐 (MHN 정철우 기자) LG 트윈스가 또 한 번 투",
-   "via": "bing_news",
-   "collected": "2026-12-18T08:47+09:00",
-   "players": [
-    "홍창기"
-   ],
-   "teams": [
-    "KIA",
-    "LG"
    ]
   }
  ]
